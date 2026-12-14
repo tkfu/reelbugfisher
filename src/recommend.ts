@@ -1,4 +1,5 @@
 import poolInstances from "./pool-instances.json";
+import spotPins from "./spot-pins.json";
 import type { Drop, GameData, Location, LureId, PlayerState, SpotHit } from "./types";
 
 /** Pool ids that have at least one castable surface-water/lava instance in-game. */
@@ -8,12 +9,17 @@ const FISHABLE_POOLS = new Set(
   ),
 );
 
+/** Pools that appear as pins on the map. */
+const MAPPED_POOLS = new Set(
+  ((spotPins as { spots?: { pool: string }[] }).spots ?? []).map((s) => s.pool),
+);
+
 /**
- * True when the location is a real cast site (has pool instances).
- * Drops placeholder/aggregate tables like "Pharloom Generic".
+ * True when the location is a real cast site on the map
+ * (has pool instances and a placed pin).
  */
 export function isFishableLocation(loc: Location): boolean {
-  return FISHABLE_POOLS.has(loc.id);
+  return FISHABLE_POOLS.has(loc.id) && MAPPED_POOLS.has(loc.id);
 }
 
 /** Lures the player can actually cast with for a given body. */
