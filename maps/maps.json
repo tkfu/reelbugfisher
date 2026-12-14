@@ -1,0 +1,1204 @@
+{
+  "world": {
+    "file": "maps/world.png",
+    "width": 2833,
+    "height": 1663,
+    "pxPerUnit": 40,
+    "pad": 48,
+    "minLeft": -417.74589506149294,
+    "maxTop": 82.96352142333984
+  },
+  "regions": [
+    {
+      "id": "bay_islands",
+      "name": "Bay Islands",
+      "x": 2125,
+      "y": 542,
+      "width": 659,
+      "height": 309,
+      "pinCount": 10
+    },
+    {
+      "id": "bellhart",
+      "name": "Bellhart",
+      "x": 869,
+      "y": 756,
+      "width": 165,
+      "height": 307,
+      "pinCount": 0
+    },
+    {
+      "id": "bilewater",
+      "name": "Bilewater",
+      "x": 1448,
+      "y": 424,
+      "width": 525,
+      "height": 326,
+      "pinCount": 7
+    },
+    {
+      "id": "bonegrave",
+      "name": "Bonegrave",
+      "x": 155,
+      "y": 1106,
+      "width": 299,
+      "height": 58,
+      "pinCount": 1
+    },
+    {
+      "id": "deep_docks",
+      "name": "Deep Docks",
+      "x": 1019,
+      "y": 1098,
+      "width": 463,
+      "height": 231,
+      "pinCount": 1
+    },
+    {
+      "id": "bay_kelp",
+      "name": "Drowned Depths",
+      "x": 2096,
+      "y": 649,
+      "width": 658,
+      "height": 273,
+      "pinCount": 7
+    },
+    {
+      "id": "far_fields",
+      "name": "Far Fields",
+      "x": 1113,
+      "y": 898,
+      "width": 872,
+      "height": 338,
+      "pinCount": 4
+    },
+    {
+      "id": "greymoor",
+      "name": "Greymoor",
+      "x": 1034,
+      "y": 788,
+      "width": 702,
+      "height": 184,
+      "pinCount": 3
+    },
+    {
+      "id": "high_halls",
+      "name": "High Halls",
+      "x": 829,
+      "y": 196,
+      "width": 247,
+      "height": 182,
+      "pinCount": 3
+    },
+    {
+      "id": "memorium",
+      "name": "Memorium",
+      "x": 1145,
+      "y": 233,
+      "width": 296,
+      "height": 123,
+      "pinCount": 2
+    },
+    {
+      "id": "moss_grotto",
+      "name": "Moss Grotto",
+      "x": 341,
+      "y": 1151,
+      "width": 176,
+      "height": 85,
+      "pinCount": 1
+    },
+    {
+      "id": "mosshome",
+      "name": "Mosshome",
+      "x": 463,
+      "y": 978,
+      "width": 205,
+      "height": 91,
+      "pinCount": 1
+    },
+    {
+      "id": "mount_fay",
+      "name": "Mount Fay",
+      "x": 98,
+      "y": 152,
+      "width": 434,
+      "height": 362,
+      "pinCount": 4
+    },
+    {
+      "id": "bay",
+      "name": "Pharloom Bay",
+      "x": 1660,
+      "y": 415,
+      "width": 439,
+      "height": 265,
+      "pinCount": 4
+    },
+    {
+      "id": "putrified_ducts",
+      "name": "Putrified Ducts",
+      "x": 1449,
+      "y": 305,
+      "width": 576,
+      "height": 113,
+      "pinCount": 3
+    },
+    {
+      "id": "bay_mansion",
+      "name": "Saltbreak Manor",
+      "x": 2201,
+      "y": 559,
+      "width": 245,
+      "height": 120,
+      "pinCount": 1
+    },
+    {
+      "id": "bay_fort",
+      "name": "Scourer's Fort",
+      "x": 2159,
+      "y": 404,
+      "width": 469,
+      "height": 274,
+      "pinCount": 2
+    },
+    {
+      "id": "shellwood",
+      "name": "Shellwood",
+      "x": 481,
+      "y": 736,
+      "width": 421,
+      "height": 226,
+      "pinCount": 2
+    },
+    {
+      "id": "sinners_road",
+      "name": "Sinner's Road",
+      "x": 1270,
+      "y": 675,
+      "width": 381,
+      "height": 164,
+      "pinCount": 3
+    },
+    {
+      "id": "the_abyss",
+      "name": "The Abyss",
+      "x": 899,
+      "y": 1029,
+      "width": 412,
+      "height": 585,
+      "pinCount": 2
+    },
+    {
+      "id": "citadel",
+      "name": "The Citadel",
+      "x": 700,
+      "y": 182,
+      "width": 675,
+      "height": 483,
+      "pinCount": 1
+    },
+    {
+      "id": "the_cradle",
+      "name": "The Cradle",
+      "x": 1015,
+      "y": 48,
+      "width": 112,
+      "height": 128,
+      "pinCount": 0
+    },
+    {
+      "id": "the_marrow",
+      "name": "The Marrow",
+      "x": 124,
+      "y": 1004,
+      "width": 894,
+      "height": 172,
+      "pinCount": 2
+    },
+    {
+      "id": "the_slab",
+      "name": "The Slab",
+      "x": 532,
+      "y": 299,
+      "width": 282,
+      "height": 243,
+      "pinCount": 1
+    },
+    {
+      "id": "underworks",
+      "name": "Underworks",
+      "x": 659,
+      "y": 582,
+      "width": 563,
+      "height": 200,
+      "pinCount": 3
+    },
+    {
+      "id": "weavenest",
+      "name": "Weavenest Atla",
+      "x": 405,
+      "y": 1186,
+      "width": 327,
+      "height": 100,
+      "pinCount": 3
+    },
+    {
+      "id": "wisp_thicket",
+      "name": "Wisp Thicket",
+      "x": 967,
+      "y": 724,
+      "width": 323,
+      "height": 151,
+      "pinCount": 1
+    }
+  ],
+  "pins": [
+    {
+      "pool": "Bay Blue Island",
+      "label": "Bay Blue Island",
+      "x": 2370,
+      "y": 602,
+      "piece": "Bay_Island",
+      "mapZoneName": "Pharloom Bay",
+      "body": "water"
+    },
+    {
+      "pool": "Bay Blue Island Basement",
+      "label": "Bay Blue Island Basement",
+      "x": 2292,
+      "y": 763,
+      "piece": "Bay_Island_Basement",
+      "mapZoneName": "Pharloom Bay",
+      "body": "water"
+    },
+    {
+      "pool": "Bay Blue Island Left",
+      "label": "Bay Blue Island Left",
+      "x": 2380,
+      "y": 619,
+      "piece": "Bay_Island",
+      "mapZoneName": "Pharloom Bay",
+      "body": "water"
+    },
+    {
+      "pool": "Bay Blue Island Right",
+      "label": "Bay Blue Island Right",
+      "x": 2360,
+      "y": 620,
+      "piece": "Bay_Island",
+      "mapZoneName": "Pharloom Bay",
+      "body": "water"
+    },
+    {
+      "pool": "Bay Clam",
+      "label": "Bay Clam",
+      "x": 2299,
+      "y": 598,
+      "piece": "Bay_Island_Clam",
+      "mapZoneName": "Pharloom Bay",
+      "body": "water"
+    },
+    {
+      "pool": "Bay Fort",
+      "label": "Bay Fort",
+      "x": 2184,
+      "y": 659,
+      "piece": "Bay_Fort_01",
+      "mapZoneName": "Scourer\u2019s Fort",
+      "body": "water"
+    },
+    {
+      "pool": "Bay Fort Inside",
+      "label": "Bay Fort Inside",
+      "x": 2343,
+      "y": 628,
+      "piece": "Bay_Fort_02",
+      "mapZoneName": "Scourer\u2019s Fort",
+      "body": "water"
+    },
+    {
+      "pool": "Bay Kelp Deep",
+      "label": "Bay Kelp Deep",
+      "x": 2456,
+      "y": 875,
+      "piece": "Bay_Cave_10",
+      "mapZoneName": "Drowned Depths",
+      "body": "water"
+    },
+    {
+      "pool": "Bay Kelp Deep Boss",
+      "label": "Bay Kelp Deep Boss",
+      "x": 2456,
+      "y": 899,
+      "piece": "Bay_Cave_10",
+      "mapZoneName": "Drowned Depths",
+      "body": "water"
+    },
+    {
+      "pool": "Bay Kelp East",
+      "label": "Bay Kelp East",
+      "x": 2576,
+      "y": 737,
+      "piece": "Bay_Cave_02",
+      "mapZoneName": "Drowned Depths",
+      "body": "water"
+    },
+    {
+      "pool": "Bay Kelp Entrance",
+      "label": "Bay Kelp Entrance",
+      "x": 2314,
+      "y": 648,
+      "piece": "Bay_Cave_01",
+      "mapZoneName": "Drowned Depths",
+      "body": "water"
+    },
+    {
+      "pool": "Bay Kelp Lower",
+      "label": "Bay Kelp Lower",
+      "x": 2583,
+      "y": 809,
+      "piece": "Bay_Cave_07",
+      "mapZoneName": "Drowned Depths",
+      "body": "water"
+    },
+    {
+      "pool": "Bay Kelp Upper",
+      "label": "Bay Kelp Upper",
+      "x": 2314,
+      "y": 672,
+      "piece": "Bay_Cave_01",
+      "mapZoneName": "Drowned Depths",
+      "body": "water"
+    },
+    {
+      "pool": "Bay Kelp West",
+      "label": "Bay Kelp West",
+      "x": 2247,
+      "y": 786,
+      "piece": "Bay_Cave_03",
+      "mapZoneName": "Drowned Depths",
+      "body": "water"
+    },
+    {
+      "pool": "Bay Left",
+      "label": "Bay Left",
+      "x": 1966,
+      "y": 635,
+      "piece": "Bay_01",
+      "mapZoneName": "Pharloom Bay",
+      "body": "water"
+    },
+    {
+      "pool": "Bay Mansion",
+      "label": "Bay Mansion",
+      "x": 2273,
+      "y": 617,
+      "piece": "Bay_Mansion",
+      "mapZoneName": "Pharloom Bay",
+      "body": "water"
+    },
+    {
+      "pool": "Bay Reef Left",
+      "label": "Bay Reef Left",
+      "x": 2455,
+      "y": 622,
+      "piece": "Bay_Island_Test",
+      "mapZoneName": "Pharloom Bay",
+      "body": "water"
+    },
+    {
+      "pool": "Bay Reef Mid",
+      "label": "Bay Reef Mid",
+      "x": 2465,
+      "y": 639,
+      "piece": "Bay_Island_Test",
+      "mapZoneName": "Pharloom Bay",
+      "body": "water"
+    },
+    {
+      "pool": "Bay Reef Right",
+      "label": "Bay Reef Right",
+      "x": 2445,
+      "y": 640,
+      "piece": "Bay_Island_Test",
+      "mapZoneName": "Pharloom Bay",
+      "body": "water"
+    },
+    {
+      "pool": "Bay Tavern",
+      "label": "Bay Tavern",
+      "x": 2317,
+      "y": 626,
+      "piece": "Bay_Island_Tavern",
+      "mapZoneName": "Pharloom Bay",
+      "body": "water"
+    },
+    {
+      "pool": "Bay Town",
+      "label": "Bay Town",
+      "x": 1966,
+      "y": 659,
+      "piece": "Bay_01",
+      "mapZoneName": "Pharloom Bay",
+      "body": "water"
+    },
+    {
+      "pool": "Bay Twins",
+      "label": "Bay Twins",
+      "x": 2390,
+      "y": 629,
+      "piece": "Bay_Island_Twins",
+      "mapZoneName": "Pharloom Bay",
+      "body": "water"
+    },
+    {
+      "pool": "Bonegrave",
+      "label": "Bonegrave",
+      "x": 217,
+      "y": 1135,
+      "piece": "Bonegrave",
+      "mapZoneName": "Bonegrave",
+      "body": "water"
+    },
+    {
+      "pool": "Citadel Fountain",
+      "label": "Citadel Fountain",
+      "x": 873,
+      "y": 610,
+      "piece": "Under_07b",
+      "mapZoneName": "The Citadel",
+      "body": "water"
+    },
+    {
+      "pool": "Citadel Junk Only",
+      "label": "Citadel Junk Only",
+      "x": 844,
+      "y": 348,
+      "piece": "Hang_01",
+      "mapZoneName": "The Citadel",
+      "body": "water"
+    },
+    {
+      "pool": "Citadel Spa",
+      "label": "Citadel Spa",
+      "x": 900,
+      "y": 484,
+      "piece": "Song_10",
+      "mapZoneName": "Citadel Spa",
+      "body": "water"
+    },
+    {
+      "pool": "Citadel Towers High",
+      "label": "Citadel Towers High",
+      "x": 974,
+      "y": 288,
+      "piece": "Hang_09",
+      "mapZoneName": "High Halls",
+      "body": "water"
+    },
+    {
+      "pool": "Citadel Towers Low",
+      "label": "Citadel Towers Low",
+      "x": 895,
+      "y": 312,
+      "piece": "Hang_02",
+      "mapZoneName": "Choral Chambers",
+      "body": "water"
+    },
+    {
+      "pool": "Greymoor Craw",
+      "label": "Greymoor Craw",
+      "x": 1622,
+      "y": 889,
+      "piece": "Greymoor_15",
+      "mapZoneName": "Craw Lake",
+      "body": "water"
+    },
+    {
+      "pool": "Greymoor High",
+      "label": "Greymoor High",
+      "x": 1290,
+      "y": 861,
+      "piece": "Greymoor_03",
+      "mapZoneName": "Greymoor",
+      "body": "water"
+    },
+    {
+      "pool": "Greymoor Low",
+      "label": "Greymoor Low",
+      "x": 1080,
+      "y": 950,
+      "piece": "Greymoor_08",
+      "mapZoneName": "Greymoor",
+      "body": "water"
+    },
+    {
+      "pool": "Greymoor Wisp",
+      "label": "Greymoor Wisp",
+      "x": 1047,
+      "y": 790,
+      "piece": "Wisp_02",
+      "mapZoneName": "Wisp Thicket",
+      "body": "water"
+    },
+    {
+      "pool": "Lava",
+      "label": "Lava",
+      "x": 1284,
+      "y": 1399,
+      "piece": "Abyss_03",
+      "mapZoneName": "Deep Docks",
+      "body": "lava"
+    },
+    {
+      "pool": "Lava Cauldron",
+      "label": "Lava Cauldron",
+      "x": 1092,
+      "y": 679,
+      "piece": "Under_13",
+      "mapZoneName": "The Cauldron",
+      "body": "lava"
+    },
+    {
+      "pool": "Lava Cauldron Core",
+      "label": "Lava Cauldron Core",
+      "x": 1161,
+      "y": 674,
+      "piece": "Under_18",
+      "mapZoneName": "The Cauldron",
+      "body": "lava"
+    },
+    {
+      "pool": "Lava Dock High",
+      "label": "Lava Dock High",
+      "x": 1127,
+      "y": 1143,
+      "piece": "Bone_East_01",
+      "mapZoneName": "Deep Docks",
+      "body": "lava"
+    },
+    {
+      "pool": "Lava Dock Low",
+      "label": "Lava Dock Low",
+      "x": 1092,
+      "y": 1046,
+      "piece": "Abyss_09",
+      "mapZoneName": "Deep Docks",
+      "body": "lava"
+    },
+    {
+      "pool": "Lava Dock Mid",
+      "label": "Lava Dock Mid",
+      "x": 1271,
+      "y": 1218,
+      "piece": "Dock_02",
+      "mapZoneName": "Deep Docks",
+      "body": "lava"
+    },
+    {
+      "pool": "Lava Fields Left",
+      "label": "Lava Fields Left",
+      "x": 1319,
+      "y": 1155,
+      "piece": "Bone_East_02",
+      "mapZoneName": "Far Fields",
+      "body": "lava"
+    },
+    {
+      "pool": "Lava Fields Right",
+      "label": "Lava Fields Right",
+      "x": 1722,
+      "y": 1188,
+      "piece": "Bone_East_14",
+      "mapZoneName": "Far Fields",
+      "body": "lava"
+    },
+    {
+      "pool": "Lava Fields_Mid",
+      "label": "Lava Fields_Mid",
+      "x": 1560,
+      "y": 1188,
+      "piece": "Bone_East_08",
+      "mapZoneName": "Far Fields",
+      "body": "lava"
+    },
+    {
+      "pool": "Lava Marrow Left",
+      "label": "Lava Marrow Left",
+      "x": 763,
+      "y": 1141,
+      "piece": "Bone_02",
+      "mapZoneName": "The Marrow",
+      "body": "lava"
+    },
+    {
+      "pool": "Lava Marrow Right",
+      "label": "Lava Marrow Right",
+      "x": 962,
+      "y": 1140,
+      "piece": "Bone_09",
+      "mapZoneName": "The Marrow",
+      "body": "lava"
+    },
+    {
+      "pool": "Lava Marrow Weave",
+      "label": "Lava Marrow Weave",
+      "x": 693,
+      "y": 1214,
+      "piece": "Weave_05b",
+      "mapZoneName": "Weavenest Atla",
+      "body": "lava"
+    },
+    {
+      "pool": "Memorium Shellwood",
+      "label": "Memorium Shellwood",
+      "x": 1246,
+      "y": 310,
+      "piece": "Arborium_05",
+      "mapZoneName": "Memorium",
+      "body": "water"
+    },
+    {
+      "pool": "Memorium Verdania",
+      "label": "Memorium Verdania",
+      "x": 1160,
+      "y": 323,
+      "piece": "Arborium_09",
+      "mapZoneName": "Memorium",
+      "body": "water"
+    },
+    {
+      "pool": "Moss",
+      "label": "Moss",
+      "x": 387,
+      "y": 1216,
+      "piece": "Tut_02",
+      "mapZoneName": "Moss Grotto",
+      "body": "water"
+    },
+    {
+      "pool": "Moss Weave",
+      "label": "Moss Weave",
+      "x": 554,
+      "y": 1225,
+      "piece": "Weave_11",
+      "mapZoneName": "Weavenest Atla",
+      "body": "water"
+    },
+    {
+      "pool": "Moss Weave Low",
+      "label": "Moss Weave Low",
+      "x": 461,
+      "y": 1248,
+      "piece": "Weave_03",
+      "mapZoneName": "Weavenest Atla",
+      "body": "water"
+    },
+    {
+      "pool": "No Reelbugs",
+      "label": "No Reelbugs",
+      "x": 610,
+      "y": 1043,
+      "piece": "Mosstown_02c",
+      "mapZoneName": null,
+      "body": null
+    },
+    {
+      "pool": "Peak Core",
+      "label": "Peak Core",
+      "x": 411,
+      "y": 342,
+      "piece": "Peak_06",
+      "mapZoneName": "Brightvein",
+      "body": "water"
+    },
+    {
+      "pool": "Peak High",
+      "label": "Peak High",
+      "x": 358,
+      "y": 363,
+      "piece": "Peak_05e",
+      "mapZoneName": "Mount Fay",
+      "body": "water"
+    },
+    {
+      "pool": "Peak Low",
+      "label": "Peak Low",
+      "x": 430,
+      "y": 438,
+      "piece": "Peak_02",
+      "mapZoneName": "Mount Fay",
+      "body": "water"
+    },
+    {
+      "pool": "Peak Mid",
+      "label": "Peak Mid",
+      "x": 207,
+      "y": 436,
+      "piece": "Peak_04",
+      "mapZoneName": "Mount Fay",
+      "body": "water"
+    },
+    {
+      "pool": "Shakra Master Cave",
+      "label": "Shakra Master Cave",
+      "x": 1906,
+      "y": 423,
+      "piece": "Shadow_24",
+      "mapZoneName": "Frontier",
+      "body": "water"
+    },
+    {
+      "pool": "Shakra Master Cave Outer",
+      "label": "Shakra Master Cave Outer",
+      "x": 1906,
+      "y": 447,
+      "piece": "Shadow_24",
+      "mapZoneName": "Frontier",
+      "body": "water"
+    },
+    {
+      "pool": "Shellwood High",
+      "label": "Shellwood High",
+      "x": 639,
+      "y": 830,
+      "piece": "Shellwood_11",
+      "mapZoneName": "Shellwood",
+      "body": "water"
+    },
+    {
+      "pool": "Shellwood Low",
+      "label": "Shellwood Low",
+      "x": 825,
+      "y": 931,
+      "piece": "Shellwood_01",
+      "mapZoneName": "Shellwood",
+      "body": "water"
+    },
+    {
+      "pool": "Slab",
+      "label": "Slab",
+      "x": 609,
+      "y": 437,
+      "piece": "Slab_03",
+      "mapZoneName": "The Slab",
+      "body": "water"
+    },
+    {
+      "pool": "Swamp Aqueduct High",
+      "label": "Swamp Aqueduct High",
+      "x": 1534,
+      "y": 340,
+      "piece": "Aqueduct_01",
+      "mapZoneName": "Putrified Ducts",
+      "body": "water"
+    },
+    {
+      "pool": "Swamp Aqueduct Low",
+      "label": "Swamp Aqueduct Low",
+      "x": 1729,
+      "y": 395,
+      "piece": "Aqueduct_03",
+      "mapZoneName": "Putrified Ducts",
+      "body": "water"
+    },
+    {
+      "pool": "Swamp Bilewater High",
+      "label": "Swamp Bilewater High",
+      "x": 1601,
+      "y": 478,
+      "piece": "Shadow_01",
+      "mapZoneName": "Bilewater",
+      "body": "water"
+    },
+    {
+      "pool": "Swamp Bilewater Low",
+      "label": "Swamp Bilewater Low",
+      "x": 1760,
+      "y": 632,
+      "piece": "Bay_04",
+      "mapZoneName": "Bilewater",
+      "body": "water"
+    },
+    {
+      "pool": "Swamp Bilewater Pens",
+      "label": "Swamp Bilewater Pens",
+      "x": 1761,
+      "y": 563,
+      "piece": "Shadow_13",
+      "mapZoneName": "Sinner\u2019s Road",
+      "body": "water"
+    },
+    {
+      "pool": "Swamp Bilewater Pens Outer",
+      "label": "Swamp Bilewater Pens Outer",
+      "x": 1812,
+      "y": 514,
+      "piece": "Shadow_08",
+      "mapZoneName": "Sinner\u2019s Road",
+      "body": "water"
+    },
+    {
+      "pool": "Swamp Bilewater Weavehome",
+      "label": "Swamp Bilewater Weavehome",
+      "x": 1873,
+      "y": 726,
+      "piece": "Shadow_Weavehome",
+      "mapZoneName": "Weavenest Atla",
+      "body": "water"
+    },
+    {
+      "pool": "Swamp Bilewater Weavehome Salt",
+      "label": "Swamp Bilewater Weavehome Salt",
+      "x": 1873,
+      "y": 750,
+      "piece": "Shadow_Weavehome",
+      "mapZoneName": "Weavenest Atla",
+      "body": "water"
+    },
+    {
+      "pool": "Swamp Sinners High",
+      "label": "Swamp Sinners High",
+      "x": 1441,
+      "y": 743,
+      "piece": "Dust_05",
+      "mapZoneName": "Sinner\u2019s Road",
+      "body": "water"
+    },
+    {
+      "pool": "Swamp Sinners Low",
+      "label": "Swamp Sinners Low",
+      "x": 1431,
+      "y": 796,
+      "piece": "Dust_02",
+      "mapZoneName": "Sinner\u2019s Road",
+      "body": "water"
+    },
+    {
+      "pool": "Swamp Sinners Mid",
+      "label": "Swamp Sinners Mid",
+      "x": 1479,
+      "y": 784,
+      "piece": "Dust_04",
+      "mapZoneName": "Sinner\u2019s Road",
+      "body": "water"
+    },
+    {
+      "pool": "White Lake",
+      "label": "White Lake",
+      "x": 1919,
+      "y": 377,
+      "piece": "Aqueduct_05",
+      "mapZoneName": "Pale Lake",
+      "body": "water"
+    },
+    {
+      "pool": "White Lake Descent",
+      "label": "White Lake Descent",
+      "x": 2067,
+      "y": 443,
+      "piece": "Bay_05",
+      "mapZoneName": "Pale Lake",
+      "body": "water"
+    }
+  ],
+  "poolToPieces": {
+    "Lava": [
+      "Abyss_03",
+      "Dock_05",
+      "Dock_08",
+      "Dock_09",
+      "Weave_08"
+    ],
+    "Lava Dock Low": [
+      "Abyss_09",
+      "Dock_11",
+      "Dock_12",
+      "Dock_13",
+      "Dock_15"
+    ],
+    "Swamp Aqueduct High": [
+      "Aqueduct_01",
+      "Aqueduct_05",
+      "Aqueduct_06"
+    ],
+    "Swamp Aqueduct Low": [
+      "Aqueduct_03",
+      "Aqueduct_04",
+      "Aqueduct_08"
+    ],
+    "White Lake": [
+      "Aqueduct_05"
+    ],
+    "Memorium Shellwood": [
+      "Arborium_05"
+    ],
+    "Memorium Verdania": [
+      "Arborium_09"
+    ],
+    "Bay Left": [
+      "Bay_01",
+      "Bay_03",
+      "Bay_04"
+    ],
+    "Bay Town": [
+      "Bay_01"
+    ],
+    "Swamp Bilewater Low": [
+      "Bay_04",
+      "Dust_09",
+      "Shadow_02",
+      "Shadow_03",
+      "Shadow_04",
+      "Shadow_04b",
+      "Shadow_05",
+      "Shadow_09",
+      "Shadow_21",
+      "Shadow_28"
+    ],
+    "White Lake Descent": [
+      "Bay_05"
+    ],
+    "Swamp Bilewater Pens Outer": [
+      "Shadow_08",
+      "Shadow_11",
+      "Shadow_27"
+    ],
+    "Bay Kelp Entrance": [
+      "Bay_Cave_01"
+    ],
+    "Bay Kelp Upper": [
+      "Bay_Cave_01",
+      "Bay_Cave_04",
+      "Bay_Cave_05"
+    ],
+    "Bay Kelp East": [
+      "Bay_Cave_02",
+      "Bay_Cave_11"
+    ],
+    "Bay Kelp West": [
+      "Bay_Cave_03",
+      "Bay_Cave_06",
+      "Bay_Cave_08"
+    ],
+    "Bay Kelp Lower": [
+      "Bay_Cave_07",
+      "Bay_Cave_12",
+      "Bay_Cave_Sub"
+    ],
+    "Bay Kelp Deep Boss": [
+      "Bay_Cave_10"
+    ],
+    "Bay Kelp Deep": [
+      "Bay_Cave_10"
+    ],
+    "Bay Fort": [
+      "Bay_Fort_01",
+      "Bay_Fort_07"
+    ],
+    "Bay Fort Inside": [
+      "Bay_Fort_02"
+    ],
+    "Bay Blue Island Right": [
+      "Bay_Island"
+    ],
+    "Bay Blue Island": [
+      "Bay_Island"
+    ],
+    "Bay Blue Island Left": [
+      "Bay_Island"
+    ],
+    "Bay Blue Island Basement": [
+      "Bay_Island_Basement",
+      "Bay_Island_Basement_03"
+    ],
+    "Bay Clam": [
+      "Bay_Island_Clam"
+    ],
+    "Bay Tavern": [
+      "Bay_Island_Tavern"
+    ],
+    "Bay Reef Mid": [
+      "Bay_Island_Test"
+    ],
+    "Bay Reef Right": [
+      "Bay_Island_Test"
+    ],
+    "Bay Reef Left": [
+      "Bay_Island_Test"
+    ],
+    "Bay Twins": [
+      "Bay_Island_Twins"
+    ],
+    "Bay Mansion": [
+      "Bay_Mansion"
+    ],
+    "No Reelbugs": [
+      "Mosstown_02c"
+    ],
+    "Lava Marrow Left": [
+      "Bone_02",
+      "Bone_16"
+    ],
+    "Lava Marrow Right": [
+      "Bone_09",
+      "Dock_16"
+    ],
+    "Lava Dock High": [
+      "Bone_East_01",
+      "Bone_East_12"
+    ],
+    "Lava Fields Left": [
+      "Bone_East_02",
+      "Bone_East_02b",
+      "Bone_East_07"
+    ],
+    "Lava Fields_Mid": [
+      "Bone_East_08",
+      "Bone_East_09"
+    ],
+    "Lava Fields Right": [
+      "Bone_East_14",
+      "Bone_East_14b"
+    ],
+    "Bonegrave": [
+      "Bonegrave"
+    ],
+    "Lava Dock Mid": [
+      "Dock_02",
+      "Dock_02b",
+      "Dock_03c",
+      "Dock_04",
+      "Room_Forge"
+    ],
+    "Swamp Sinners Low": [
+      "Dust_02",
+      "Dust_11"
+    ],
+    "Swamp Sinners Mid": [
+      "Dust_04",
+      "Dust_10"
+    ],
+    "Swamp Sinners High": [
+      "Dust_05",
+      "Dust_06",
+      "Wisp_07"
+    ],
+    "Greymoor High": [
+      "Greymoor_03",
+      "Greymoor_12",
+      "Greymoor_13",
+      "Greymoor_24"
+    ],
+    "Greymoor Low": [
+      "Greymoor_08",
+      "Greymoor_16"
+    ],
+    "Greymoor Craw": [
+      "Greymoor_15",
+      "Greymoor_15b"
+    ],
+    "Citadel Junk Only": [
+      "Hang_01",
+      "Song_07"
+    ],
+    "Citadel Towers Low": [
+      "Hang_02",
+      "Hang_03",
+      "Hang_10"
+    ],
+    "Citadel Towers High": [
+      "Hang_09",
+      "Hang_13"
+    ],
+    "Peak Low": [
+      "Peak_02"
+    ],
+    "Peak Mid": [
+      "Peak_04",
+      "Peak_05c",
+      "Peak_05e"
+    ],
+    "Peak High": [
+      "Peak_05e"
+    ],
+    "Peak Core": [
+      "Peak_06"
+    ],
+    "Swamp Bilewater High": [
+      "Shadow_01",
+      "Shadow_10",
+      "Shadow_12",
+      "Shadow_16",
+      "Shadow_18",
+      "Shadow_19",
+      "Shadow_22"
+    ],
+    "Swamp Bilewater Pens": [
+      "Shadow_13"
+    ],
+    "Shakra Master Cave": [
+      "Shadow_24"
+    ],
+    "Shakra Master Cave Outer": [
+      "Shadow_24"
+    ],
+    "Swamp Bilewater Weavehome Salt": [
+      "Shadow_Weavehome"
+    ],
+    "Swamp Bilewater Weavehome": [
+      "Shadow_Weavehome"
+    ],
+    "Shellwood Low": [
+      "Shellwood_01",
+      "Shellwood_02",
+      "Shellwood_04b",
+      "Shellwood_16"
+    ],
+    "Shellwood High": [
+      "Shellwood_11",
+      "Shellwood_13",
+      "Shellwood_14",
+      "Shellwood_18",
+      "Shellwood_19",
+      "Shellwood_20",
+      "Shellwood_26"
+    ],
+    "Slab": [
+      "Slab_03",
+      "Slab_07",
+      "Slab_12"
+    ],
+    "Citadel Spa": [
+      "Song_10"
+    ],
+    "Moss": [
+      "Tut_02"
+    ],
+    "Citadel Fountain": [
+      "Under_07b"
+    ],
+    "Lava Cauldron": [
+      "Under_13",
+      "Under_19",
+      "Under_19b"
+    ],
+    "Lava Cauldron Core": [
+      "Under_18"
+    ],
+    "Moss Weave Low": [
+      "Weave_03",
+      "Weave_07"
+    ],
+    "Lava Marrow Weave": [
+      "Weave_05b"
+    ],
+    "Moss Weave": [
+      "Weave_11"
+    ],
+    "Greymoor Wisp": [
+      "Wisp_02"
+    ]
+  }
+}

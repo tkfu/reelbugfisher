@@ -1,0 +1,5301 @@
+{
+  "meta": {
+    "reelbugCount": 60,
+    "notes": [
+      "Lava lure is a cast gate for lava bodies; spawn weights usually match Basic.",
+      "Lifeblood (Locket) lure re-rolls until the catch is Plasmium-attracted \u2014 effective odds are only among Lifeblood-required fish at that hole (often with long waits / no nibbles).",
+      "Each water hole has a finite bite stock (width \u00d7 random density); restocks on bench when empty. Depleted holes stop nibbling.",
+      "Affinity/disaffinity tools affect bite interest after the roll, not spawn odds.",
+      "Tables are normalized weights from ReelbugGroup assets; pity/edge multipliers not applied.",
+      "catalogueOrder matches Scratch\u2019s in-game collection board."
+    ],
+    "catalogueOrder": [
+      "Spindle",
+      "Sea Slug",
+      "Prawn Baby",
+      "Flit",
+      "Sea Crab",
+      "Urchin",
+      "Cucumber",
+      "Hermit Basic",
+      "Hermit Pod",
+      "Hermit Point",
+      "Red Crab",
+      "Blue Prawn",
+      "Blue Tock",
+      "Deep Jelly",
+      "Seahorse",
+      "Worm",
+      "Kelp Jelly",
+      "Jelly",
+      "Blue Jelly",
+      "Deep Worm",
+      "Grand Jelly",
+      "Deep Fly",
+      "Moss",
+      "Dragonfly",
+      "Bone Worm Tiny",
+      "Bone Basic",
+      "Bone Worm",
+      "Rock",
+      "Rock Glow",
+      "Tarslug",
+      "Bone Urchin",
+      "Sail",
+      "Redleaf",
+      "Greyrag",
+      "Chunky",
+      "Wispcroak",
+      "Pondskater",
+      "Stick",
+      "Kite",
+      "Servitor",
+      "Spindle Gold",
+      "Angel",
+      "Cauldron Bug",
+      "Shardswimmer",
+      "Coral Nut",
+      "Iceshard",
+      "Iceflake",
+      "Grand Iceflake",
+      "Scuttler",
+      "Mucklip",
+      "Mosquito Larva",
+      "Swamp Worm",
+      "Muckbaby",
+      "Goldsack",
+      "Mosquito Larva Spit",
+      "Gourd",
+      "Redwing",
+      "White Flit",
+      "Long Kite",
+      "Cloverleaf"
+    ]
+  },
+  "lures": [
+    {
+      "id": "Basic",
+      "displayName": "Linecaster Lure",
+      "defaultOwned": true
+    },
+    {
+      "id": "Lava",
+      "displayName": "Lava Lure",
+      "defaultOwned": false
+    },
+    {
+      "id": "Lifeblood",
+      "displayName": "Lifeblood Lure",
+      "defaultOwned": false
+    }
+  ],
+  "tools": [
+    {
+      "id": "Deep Pearl",
+      "displayName": "Deep Pearl"
+    },
+    {
+      "id": "Maggot Charm",
+      "displayName": "Wreath of Purity"
+    },
+    {
+      "id": "Mosscreep Tool 1",
+      "displayName": "Druid\u2019s Eye"
+    },
+    {
+      "id": "Mosscreep Tool 2",
+      "displayName": "Druid\u2019s Eyes"
+    },
+    {
+      "id": "Revenge Crystal",
+      "displayName": "Memory Crystal"
+    },
+    {
+      "id": "White Ring",
+      "displayName": "Weavelight"
+    },
+    {
+      "id": "Zap Imbuement",
+      "displayName": "Volt Filament"
+    }
+  ],
+  "items": {
+    "Junk Grey 3": {
+      "id": "Junk Grey 3",
+      "displayName": "Junk Grey 3",
+      "kind": "junk",
+      "behaviour": "Junk",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Junk Bay Kelp Cave 2": {
+      "id": "Junk Bay Kelp Cave 2",
+      "displayName": "Junk Bay Kelp Cave 2",
+      "kind": "junk",
+      "behaviour": "Junk",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Junk Citadel 1": {
+      "id": "Junk Citadel 1",
+      "displayName": "Junk Citadel 1",
+      "kind": "junk",
+      "behaviour": "Junk",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Junk Shakra Master Bead": {
+      "id": "Junk Shakra Master Bead",
+      "displayName": "Junk Shakra Master Bead",
+      "kind": "junk",
+      "behaviour": "Junk",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Junk Swamp 3": {
+      "id": "Junk Swamp 3",
+      "displayName": "Junk Swamp 3",
+      "kind": "junk",
+      "behaviour": "Junk",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Redleaf": {
+      "id": "Redleaf",
+      "displayName": "Greyleaf",
+      "kind": "reelbug",
+      "behaviour": "Flip",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Junk Grey 1": {
+      "id": "Junk Grey 1",
+      "displayName": "Junk Grey 1",
+      "kind": "junk",
+      "behaviour": "Junk",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Wispcroak": {
+      "id": "Wispcroak",
+      "displayName": "Ooglig",
+      "kind": "reelbug",
+      "behaviour": "Plop",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Swamp Worm": {
+      "id": "Swamp Worm",
+      "displayName": "Morg",
+      "kind": "reelbug",
+      "behaviour": "Flop",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Blue Prawn": {
+      "id": "Blue Prawn",
+      "displayName": "Plasmified Squibble",
+      "kind": "reelbug",
+      "behaviour": "Flip",
+      "requiredLure": "Lifeblood",
+      "affinityTools": [
+        "Deep Pearl"
+      ],
+      "disaffinityTools": []
+    },
+    "Junk Bay Deep Cave 1": {
+      "id": "Junk Bay Deep Cave 1",
+      "displayName": "Junk Bay Deep Cave 1",
+      "kind": "junk",
+      "behaviour": "Junk",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Redwing": {
+      "id": "Redwing",
+      "displayName": "Whitewing",
+      "kind": "reelbug",
+      "behaviour": "Flop",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Gourd": {
+      "id": "Gourd",
+      "displayName": "Gorrag",
+      "kind": "reelbug",
+      "behaviour": "Flop",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Blue Jelly": {
+      "id": "Blue Jelly",
+      "displayName": "Plasmified Gel",
+      "kind": "reelbug",
+      "behaviour": "Plop",
+      "requiredLure": "Lifeblood",
+      "affinityTools": [
+        "Deep Pearl"
+      ],
+      "disaffinityTools": []
+    },
+    "Sea Crab": {
+      "id": "Sea Crab",
+      "displayName": "Sea Criggle",
+      "kind": "reelbug",
+      "behaviour": "Plop",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Grand Iceflake": {
+      "id": "Grand Iceflake",
+      "displayName": "Mnemonodite",
+      "kind": "reelbug",
+      "behaviour": "Coral",
+      "requiredLure": null,
+      "affinityTools": [
+        "Revenge Crystal"
+      ],
+      "disaffinityTools": []
+    },
+    "Junk Bay 1": {
+      "id": "Junk Bay 1",
+      "displayName": "Junk Bay 1",
+      "kind": "junk",
+      "behaviour": "Junk",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Junk Grey 5": {
+      "id": "Junk Grey 5",
+      "displayName": "Junk Grey 5",
+      "kind": "junk",
+      "behaviour": "Junk",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Iceflake": {
+      "id": "Iceflake",
+      "displayName": "Mneminite",
+      "kind": "reelbug",
+      "behaviour": "Coral",
+      "requiredLure": null,
+      "affinityTools": [
+        "Revenge Crystal"
+      ],
+      "disaffinityTools": []
+    },
+    "Junk Bay Deep Cave 2": {
+      "id": "Junk Bay Deep Cave 2",
+      "displayName": "Junk Bay Deep Cave 2",
+      "kind": "junk",
+      "behaviour": "Junk",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Goldsack": {
+      "id": "Goldsack",
+      "displayName": "Golsac",
+      "kind": "reelbug",
+      "behaviour": "Flop",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Junk Lava Rock": {
+      "id": "Junk Lava Rock",
+      "displayName": "Junk Lava Rock",
+      "kind": "junk",
+      "behaviour": "Currency",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Junk Shellwood 2": {
+      "id": "Junk Shellwood 2",
+      "displayName": "Junk Shellwood 2",
+      "kind": "junk",
+      "behaviour": "Junk",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Junk Moss 2": {
+      "id": "Junk Moss 2",
+      "displayName": "Junk Moss 2",
+      "kind": "junk",
+      "behaviour": "Junk",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Junk Bay Kelp Cave 1": {
+      "id": "Junk Bay Kelp Cave 1",
+      "displayName": "Junk Bay Kelp Cave 1",
+      "kind": "junk",
+      "behaviour": "Junk",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Hermit Point": {
+      "id": "Hermit Point",
+      "displayName": "Cone Hermit",
+      "kind": "reelbug",
+      "behaviour": "Flip",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Hermit Basic": {
+      "id": "Hermit Basic",
+      "displayName": "Shell Hermit",
+      "kind": "reelbug",
+      "behaviour": "Flip",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Junk Grey 4": {
+      "id": "Junk Grey 4",
+      "displayName": "Junk Grey 4",
+      "kind": "junk",
+      "behaviour": "Junk",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Rosary String Large": {
+      "id": "Rosary String Large",
+      "displayName": "Heavy Rosary Necklace",
+      "kind": "currency",
+      "behaviour": "Item",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Chunky": {
+      "id": "Chunky",
+      "displayName": "Squarb",
+      "kind": "reelbug",
+      "behaviour": "Flop",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Pristine Core": {
+      "id": "Pristine Core",
+      "displayName": "Pristine Core",
+      "kind": "item",
+      "behaviour": "Item",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Mosquito Larva Spit": {
+      "id": "Mosquito Larva Spit",
+      "displayName": "Spit Squittle",
+      "kind": "reelbug",
+      "behaviour": "Flip",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Bay Kelp Psalm Cylinder": {
+      "id": "Bay Kelp Psalm Cylinder",
+      "displayName": "Sacred Cylinder",
+      "kind": "special",
+      "behaviour": "SnaggedItem",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Junk Citadel 2": {
+      "id": "Junk Citadel 2",
+      "displayName": "Junk Citadel 2",
+      "kind": "junk",
+      "behaviour": "Junk",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Angel": {
+      "id": "Angel",
+      "displayName": "Engel",
+      "kind": "reelbug",
+      "behaviour": "Flop",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Rosary String Huge": {
+      "id": "Rosary String Huge",
+      "displayName": "Pale Rosary Necklace",
+      "kind": "currency",
+      "behaviour": "Item",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Junk Pilgrim 1": {
+      "id": "Junk Pilgrim 1",
+      "displayName": "Junk Pilgrim 1",
+      "kind": "junk",
+      "behaviour": "Junk",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Junk Peak 2": {
+      "id": "Junk Peak 2",
+      "displayName": "Junk Peak 2",
+      "kind": "junk",
+      "behaviour": "Junk",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Junk Citadel 3": {
+      "id": "Junk Citadel 3",
+      "displayName": "Junk Citadel 3",
+      "kind": "junk",
+      "behaviour": "Junk",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Rosary Medium": {
+      "id": "Rosary Medium",
+      "displayName": "Shell Rosaries",
+      "kind": "currency",
+      "behaviour": "Currency",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Cloverleaf": {
+      "id": "Cloverleaf",
+      "displayName": "Greenleaf",
+      "kind": "reelbug",
+      "behaviour": "Flip",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Greyrag": {
+      "id": "Greyrag",
+      "displayName": "Raggle",
+      "kind": "reelbug",
+      "behaviour": "Flip",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Junk Bay 2": {
+      "id": "Junk Bay 2",
+      "displayName": "Junk Bay 2",
+      "kind": "junk",
+      "behaviour": "Junk",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Rosary String Frayed": {
+      "id": "Rosary String Frayed",
+      "displayName": "Frayed Rosary String",
+      "kind": "currency",
+      "behaviour": "Item",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Pondskater": {
+      "id": "Pondskater",
+      "displayName": "Pondpollo",
+      "kind": "reelbug",
+      "behaviour": "Flip",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Rosary Pearl": {
+      "id": "Rosary Pearl",
+      "displayName": "Pearl",
+      "kind": "currency",
+      "behaviour": "Currency",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Junk Citadel Cauldron 1": {
+      "id": "Junk Citadel Cauldron 1",
+      "displayName": "Junk Citadel Cauldron 1",
+      "kind": "junk",
+      "behaviour": "Junk",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Sea Slug": {
+      "id": "Sea Slug",
+      "displayName": "Slig",
+      "kind": "reelbug",
+      "behaviour": "Flip",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Scuttler": {
+      "id": "Scuttler",
+      "displayName": "Scutter",
+      "kind": "reelbug",
+      "behaviour": "Flip",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Iceshard": {
+      "id": "Iceshard",
+      "displayName": "Okara-kara",
+      "kind": "reelbug",
+      "behaviour": "Flip",
+      "requiredLure": null,
+      "affinityTools": [
+        "Revenge Crystal"
+      ],
+      "disaffinityTools": []
+    },
+    "Kelp Jelly": {
+      "id": "Kelp Jelly",
+      "displayName": "Laoma",
+      "kind": "reelbug",
+      "behaviour": "Plop",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Spindle Gold": {
+      "id": "Spindle Gold",
+      "displayName": "Gildspindle",
+      "kind": "reelbug",
+      "behaviour": "Flip",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Dragonfly": {
+      "id": "Dragonfly",
+      "displayName": "Pendralin",
+      "kind": "reelbug",
+      "behaviour": "Flip",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Junk Pilgrim 3": {
+      "id": "Junk Pilgrim 3",
+      "displayName": "Junk Pilgrim 3",
+      "kind": "junk",
+      "behaviour": "Junk",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Beast Shard": {
+      "id": "Beast Shard",
+      "displayName": "Beast Shard",
+      "kind": "item",
+      "behaviour": "Item",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Junk Shellwood 1": {
+      "id": "Junk Shellwood 1",
+      "displayName": "Junk Shellwood 1",
+      "kind": "junk",
+      "behaviour": "Junk",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Bone Urchin": {
+      "id": "Bone Urchin",
+      "displayName": "Skurklin",
+      "kind": "reelbug",
+      "behaviour": "Roll",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Bone Worm": {
+      "id": "Bone Worm",
+      "displayName": "Borne",
+      "kind": "reelbug",
+      "behaviour": "Flip",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Servitor": {
+      "id": "Servitor",
+      "displayName": "Servitor Lis",
+      "kind": "reelbug",
+      "behaviour": "Flip",
+      "requiredLure": null,
+      "affinityTools": [
+        "White Ring"
+      ],
+      "disaffinityTools": []
+    },
+    "White Flit": {
+      "id": "White Flit",
+      "displayName": "Fleur",
+      "kind": "reelbug",
+      "behaviour": "Flip",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Spindle": {
+      "id": "Spindle",
+      "displayName": "Spindlefin",
+      "kind": "reelbug",
+      "behaviour": "Flip",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Shard Pouch": {
+      "id": "Shard Pouch",
+      "displayName": "Shard Bundle",
+      "kind": "item",
+      "behaviour": "Item",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Junk Shellwood 3": {
+      "id": "Junk Shellwood 3",
+      "displayName": "Junk Shellwood 3",
+      "kind": "junk",
+      "behaviour": "Junk",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Junk Peak 1": {
+      "id": "Junk Peak 1",
+      "displayName": "Junk Peak 1",
+      "kind": "junk",
+      "behaviour": "Junk",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Junk Moss 1": {
+      "id": "Junk Moss 1",
+      "displayName": "Junk Moss 1",
+      "kind": "junk",
+      "behaviour": "Junk",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Flit": {
+      "id": "Flit",
+      "displayName": "Flinnlin",
+      "kind": "reelbug",
+      "behaviour": "Flip",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Stick": {
+      "id": "Stick",
+      "displayName": "Splinterswim",
+      "kind": "reelbug",
+      "behaviour": "Flop",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Blue Tock": {
+      "id": "Blue Tock",
+      "displayName": "Watertokk",
+      "kind": "reelbug",
+      "behaviour": "Flop",
+      "requiredLure": "Lifeblood",
+      "affinityTools": [
+        "Deep Pearl"
+      ],
+      "disaffinityTools": []
+    },
+    "Moss": {
+      "id": "Moss",
+      "displayName": "Mosspuggle",
+      "kind": "reelbug",
+      "behaviour": "Flip",
+      "requiredLure": null,
+      "affinityTools": [
+        "Mosscreep Tool 1",
+        "Mosscreep Tool 2"
+      ],
+      "disaffinityTools": []
+    },
+    "Junk Pilgrim 2": {
+      "id": "Junk Pilgrim 2",
+      "displayName": "Junk Pilgrim 2",
+      "kind": "junk",
+      "behaviour": "Junk",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Junk Citadel Cauldron 2": {
+      "id": "Junk Citadel Cauldron 2",
+      "displayName": "Junk Citadel Cauldron 2",
+      "kind": "junk",
+      "behaviour": "Junk",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Grand Jelly": {
+      "id": "Grand Jelly",
+      "displayName": "Grand Sea Gel",
+      "kind": "reelbug",
+      "behaviour": "Plop",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Seahorse": {
+      "id": "Seahorse",
+      "displayName": "Sorsha",
+      "kind": "reelbug",
+      "behaviour": "Flop",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Rosary Small": {
+      "id": "Rosary Small",
+      "displayName": "Rosaries",
+      "kind": "currency",
+      "behaviour": "Currency",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Worm": {
+      "id": "Worm",
+      "displayName": "Lydra",
+      "kind": "reelbug",
+      "behaviour": "Flop",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Bone Basic": {
+      "id": "Bone Basic",
+      "displayName": "Marrowmunda",
+      "kind": "reelbug",
+      "behaviour": "Flip",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Junk Bell 2": {
+      "id": "Junk Bell 2",
+      "displayName": "Junk Bell 2",
+      "kind": "junk",
+      "behaviour": "Junk",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Deep Worm": {
+      "id": "Deep Worm",
+      "displayName": "Plasmamor",
+      "kind": "reelbug",
+      "behaviour": "Flop",
+      "requiredLure": "Lifeblood",
+      "affinityTools": [
+        "Zap Imbuement"
+      ],
+      "disaffinityTools": []
+    },
+    "Jelly": {
+      "id": "Jelly",
+      "displayName": "Sea Gel",
+      "kind": "reelbug",
+      "behaviour": "Plop",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Rosary String Medium": {
+      "id": "Rosary String Medium",
+      "displayName": "Rosary Necklace",
+      "kind": "currency",
+      "behaviour": "Item",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Hermit Pod": {
+      "id": "Hermit Pod",
+      "displayName": "Pod Hermit",
+      "kind": "reelbug",
+      "behaviour": "Flip",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "No Reelbugs": {
+      "id": "No Reelbugs",
+      "displayName": "No Reelbugs",
+      "kind": "empty",
+      "behaviour": "NoReelbugs",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Junk Grey 2": {
+      "id": "Junk Grey 2",
+      "displayName": "Junk Grey 2",
+      "kind": "junk",
+      "behaviour": "Junk",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Junk Swamp 2": {
+      "id": "Junk Swamp 2",
+      "displayName": "Junk Swamp 2",
+      "kind": "junk",
+      "behaviour": "Junk",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Rock": {
+      "id": "Rock",
+      "displayName": "Chuttle",
+      "kind": "reelbug",
+      "behaviour": "Flip",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Junk Pilgrim 4": {
+      "id": "Junk Pilgrim 4",
+      "displayName": "Junk Pilgrim 4",
+      "kind": "junk",
+      "behaviour": "Junk",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Rock Glow": {
+      "id": "Rock Glow",
+      "displayName": "Gem Chuttle",
+      "kind": "reelbug",
+      "behaviour": "Flop",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Prawn Baby": {
+      "id": "Prawn Baby",
+      "displayName": "Squibble",
+      "kind": "reelbug",
+      "behaviour": "Flip",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Cauldron Bug": {
+      "id": "Cauldron Bug",
+      "displayName": "Smelg",
+      "kind": "reelbug",
+      "behaviour": "Roll",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Coral Nut": {
+      "id": "Coral Nut",
+      "displayName": "Crust Urchin",
+      "kind": "reelbug",
+      "behaviour": "Roll",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Rosary Large": {
+      "id": "Rosary Large",
+      "displayName": "Pearl Rosaries",
+      "kind": "currency",
+      "behaviour": "Currency",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Mosquito Larva": {
+      "id": "Mosquito Larva",
+      "displayName": "Squittle",
+      "kind": "reelbug",
+      "behaviour": "Flop",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Sail": {
+      "id": "Sail",
+      "displayName": "Salornia",
+      "kind": "reelbug",
+      "behaviour": "Flop",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Cucumber": {
+      "id": "Cucumber",
+      "displayName": "Cuegong",
+      "kind": "reelbug",
+      "behaviour": "Flop",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Junk Shellwood 4": {
+      "id": "Junk Shellwood 4",
+      "displayName": "Junk Shellwood 4",
+      "kind": "junk",
+      "behaviour": "Junk",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Long Kite": {
+      "id": "Long Kite",
+      "displayName": "Floonid",
+      "kind": "reelbug",
+      "behaviour": "Flop",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Junk Lava 1": {
+      "id": "Junk Lava 1",
+      "displayName": "Junk Lava 1",
+      "kind": "junk",
+      "behaviour": "Junk",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Red Crab": {
+      "id": "Red Crab",
+      "displayName": "Red Grendis",
+      "kind": "reelbug",
+      "behaviour": "Plop",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Shardswimmer": {
+      "id": "Shardswimmer",
+      "displayName": "Shardfin",
+      "kind": "reelbug",
+      "behaviour": "Flip",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Urchin": {
+      "id": "Urchin",
+      "displayName": "Salt Urchin",
+      "kind": "reelbug",
+      "behaviour": "Roll",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Tarslug": {
+      "id": "Tarslug",
+      "displayName": "Lavaslig",
+      "kind": "reelbug",
+      "behaviour": "Plop",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Bone Worm Tiny": {
+      "id": "Bone Worm Tiny",
+      "displayName": "Chask",
+      "kind": "reelbug",
+      "behaviour": "Flip",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Kite": {
+      "id": "Kite",
+      "displayName": "Mandara",
+      "kind": "reelbug",
+      "behaviour": "Flop",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Deep Jelly": {
+      "id": "Deep Jelly",
+      "displayName": "Plasmella",
+      "kind": "reelbug",
+      "behaviour": "Flop",
+      "requiredLure": "Lifeblood",
+      "affinityTools": [
+        "Deep Pearl"
+      ],
+      "disaffinityTools": []
+    },
+    "Junk Swamp 1": {
+      "id": "Junk Swamp 1",
+      "displayName": "Junk Swamp 1",
+      "kind": "junk",
+      "behaviour": "Junk",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Junk Citadel Automaton": {
+      "id": "Junk Citadel Automaton",
+      "displayName": "Junk Citadel Automaton",
+      "kind": "junk",
+      "behaviour": "Junk",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Deep Fly": {
+      "id": "Deep Fly",
+      "displayName": "Lady\u2019s Veil",
+      "kind": "reelbug",
+      "behaviour": "Plop",
+      "requiredLure": null,
+      "affinityTools": [
+        "Zap Imbuement"
+      ],
+      "disaffinityTools": []
+    },
+    "Muckbaby": {
+      "id": "Muckbaby",
+      "displayName": "Scradlug",
+      "kind": "reelbug",
+      "behaviour": "Flip",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": [
+        "Maggot Charm"
+      ]
+    },
+    "Mucklip": {
+      "id": "Mucklip",
+      "displayName": "Mucklip",
+      "kind": "reelbug",
+      "behaviour": "Flip",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Junk Bell 1": {
+      "id": "Junk Bell 1",
+      "displayName": "Junk Bell 1",
+      "kind": "junk",
+      "behaviour": "Junk",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Boss Blue Angel": {
+      "id": "Boss Blue Angel",
+      "displayName": "Plasmidia",
+      "kind": "boss",
+      "behaviour": "Boss",
+      "requiredLure": "Lifeblood",
+      "affinityTools": [],
+      "disaffinityTools": []
+    },
+    "Junk": {
+      "id": "Junk",
+      "displayName": "Junk",
+      "kind": "junk",
+      "behaviour": "Junk",
+      "requiredLure": null,
+      "affinityTools": [],
+      "disaffinityTools": []
+    }
+  },
+  "locations": [
+    {
+      "id": "Bay Blue Island Basement",
+      "spotName": "Bay Blue Island Basement",
+      "mapZone": "PHARLOOM_BAY",
+      "mapZoneName": "Pharloom Bay",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Junk Bay Deep Cave 1",
+            "pct": 50.0
+          },
+          {
+            "id": "Junk Bay Deep Cave 2",
+            "pct": 50.0
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Junk Bay Deep Cave 1",
+            "pct": 50.0
+          },
+          {
+            "id": "Junk Bay Deep Cave 2",
+            "pct": 50.0
+          }
+        ],
+        "Lifeblood": [
+          {
+            "id": "Blue Prawn",
+            "pct": 55.5556
+          },
+          {
+            "id": "Blue Tock",
+            "pct": 27.7778
+          },
+          {
+            "id": "Deep Jelly",
+            "pct": 16.6667
+          }
+        ]
+      }
+    },
+    {
+      "id": "Bay Blue Island Left",
+      "spotName": "Bay Blue Island Left",
+      "mapZone": "PHARLOOM_BAY",
+      "mapZoneName": "Pharloom Bay",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Junk Bay Deep Cave 1",
+            "pct": 50.0
+          },
+          {
+            "id": "Junk Bay Deep Cave 2",
+            "pct": 50.0
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Junk Bay Deep Cave 1",
+            "pct": 50.0
+          },
+          {
+            "id": "Junk Bay Deep Cave 2",
+            "pct": 50.0
+          }
+        ],
+        "Lifeblood": [
+          {
+            "id": "Blue Prawn",
+            "pct": 50.0
+          },
+          {
+            "id": "Blue Tock",
+            "pct": 30.0
+          },
+          {
+            "id": "Deep Jelly",
+            "pct": 20.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "Bay Blue Island Right",
+      "spotName": "Bay Blue Island Right",
+      "mapZone": "PHARLOOM_BAY",
+      "mapZoneName": "Pharloom Bay",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Junk Bay Deep Cave 1",
+            "pct": 50.0
+          },
+          {
+            "id": "Junk Bay Deep Cave 2",
+            "pct": 50.0
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Junk Bay Deep Cave 1",
+            "pct": 50.0
+          },
+          {
+            "id": "Junk Bay Deep Cave 2",
+            "pct": 50.0
+          }
+        ],
+        "Lifeblood": [
+          {
+            "id": "Blue Prawn",
+            "pct": 42.1053
+          },
+          {
+            "id": "Deep Jelly",
+            "pct": 36.8421
+          },
+          {
+            "id": "Blue Tock",
+            "pct": 21.0526
+          }
+        ]
+      }
+    },
+    {
+      "id": "Bay Clam",
+      "spotName": "Bay Clam",
+      "mapZone": "PHARLOOM_BAY",
+      "mapZoneName": "Pharloom Bay",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Sea Crab",
+            "pct": 32.2581
+          },
+          {
+            "id": "Urchin",
+            "pct": 32.2581
+          },
+          {
+            "id": "Red Crab",
+            "pct": 16.129
+          },
+          {
+            "id": "Junk Bay 1",
+            "pct": 9.6774
+          },
+          {
+            "id": "Junk Bay 2",
+            "pct": 9.6774
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Sea Crab",
+            "pct": 32.2581
+          },
+          {
+            "id": "Urchin",
+            "pct": 32.2581
+          },
+          {
+            "id": "Red Crab",
+            "pct": 16.129
+          },
+          {
+            "id": "Junk Bay 1",
+            "pct": 9.6774
+          },
+          {
+            "id": "Junk Bay 2",
+            "pct": 9.6774
+          }
+        ]
+      }
+    },
+    {
+      "id": "Bay Fort",
+      "spotName": "Bay Fort",
+      "mapZone": "BAY_FORT",
+      "mapZoneName": "Scourer\u2019s Fort",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Prawn Baby",
+            "pct": 34.4828
+          },
+          {
+            "id": "Flit",
+            "pct": 20.6897
+          },
+          {
+            "id": "Junk Bay 1",
+            "pct": 17.2414
+          },
+          {
+            "id": "Junk Bay 2",
+            "pct": 17.2414
+          },
+          {
+            "id": "Sea Slug",
+            "pct": 10.3448
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Prawn Baby",
+            "pct": 34.4828
+          },
+          {
+            "id": "Flit",
+            "pct": 20.6897
+          },
+          {
+            "id": "Junk Bay 1",
+            "pct": 17.2414
+          },
+          {
+            "id": "Junk Bay 2",
+            "pct": 17.2414
+          },
+          {
+            "id": "Sea Slug",
+            "pct": 10.3448
+          }
+        ]
+      }
+    },
+    {
+      "id": "Bay Fort Inside",
+      "spotName": "Bay Fort Inside",
+      "mapZone": "BAY_FORT",
+      "mapZoneName": "Scourer\u2019s Fort",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Prawn Baby",
+            "pct": 40.0
+          },
+          {
+            "id": "Junk Bay 1",
+            "pct": 20.0
+          },
+          {
+            "id": "Junk Bay 2",
+            "pct": 20.0
+          },
+          {
+            "id": "Sea Slug",
+            "pct": 20.0
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Prawn Baby",
+            "pct": 40.0
+          },
+          {
+            "id": "Junk Bay 1",
+            "pct": 20.0
+          },
+          {
+            "id": "Junk Bay 2",
+            "pct": 20.0
+          },
+          {
+            "id": "Sea Slug",
+            "pct": 20.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "Bay Kelp Deep",
+      "spotName": "Bay Kelp Deep",
+      "mapZone": "KELP_FOREST",
+      "mapZoneName": "Drowned Depths",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Deep Fly",
+            "pct": 42.1053
+          },
+          {
+            "id": "Grand Jelly",
+            "pct": 26.3158
+          },
+          {
+            "id": "Junk Bay Deep Cave 1",
+            "pct": 15.7895
+          },
+          {
+            "id": "Junk Bay Deep Cave 2",
+            "pct": 15.7895
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Deep Fly",
+            "pct": 42.1053
+          },
+          {
+            "id": "Grand Jelly",
+            "pct": 26.3158
+          },
+          {
+            "id": "Junk Bay Deep Cave 1",
+            "pct": 15.7895
+          },
+          {
+            "id": "Junk Bay Deep Cave 2",
+            "pct": 15.7895
+          }
+        ],
+        "Lifeblood": [
+          {
+            "id": "Deep Worm",
+            "pct": 100.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "Bay Kelp East",
+      "spotName": "Bay Kelp East",
+      "mapZone": "KELP_FOREST",
+      "mapZoneName": "Drowned Depths",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Kelp Jelly",
+            "pct": 22.7273
+          },
+          {
+            "id": "Seahorse",
+            "pct": 22.7273
+          },
+          {
+            "id": "Worm",
+            "pct": 22.7273
+          },
+          {
+            "id": "Jelly",
+            "pct": 18.1818
+          },
+          {
+            "id": "Junk Bay Kelp Cave 1",
+            "pct": 6.8182
+          },
+          {
+            "id": "Junk Bay Kelp Cave 2",
+            "pct": 6.8182
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Kelp Jelly",
+            "pct": 22.7273
+          },
+          {
+            "id": "Seahorse",
+            "pct": 22.7273
+          },
+          {
+            "id": "Worm",
+            "pct": 22.7273
+          },
+          {
+            "id": "Jelly",
+            "pct": 18.1818
+          },
+          {
+            "id": "Junk Bay Kelp Cave 1",
+            "pct": 6.8182
+          },
+          {
+            "id": "Junk Bay Kelp Cave 2",
+            "pct": 6.8182
+          }
+        ],
+        "Lifeblood": [
+          {
+            "id": "Blue Jelly",
+            "pct": 66.6667
+          },
+          {
+            "id": "Deep Worm",
+            "pct": 33.3333
+          }
+        ]
+      }
+    },
+    {
+      "id": "Bay Kelp Entrance",
+      "spotName": "Bay Kelp Entrance",
+      "mapZone": "KELP_FOREST",
+      "mapZoneName": "Drowned Depths",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Sea Slug",
+            "pct": 26.3158
+          },
+          {
+            "id": "Seahorse",
+            "pct": 26.3158
+          },
+          {
+            "id": "Worm",
+            "pct": 26.3158
+          },
+          {
+            "id": "Junk Bay Kelp Cave 1",
+            "pct": 7.8947
+          },
+          {
+            "id": "Junk Bay Kelp Cave 2",
+            "pct": 7.8947
+          },
+          {
+            "id": "Kelp Jelly",
+            "pct": 5.2632
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Sea Slug",
+            "pct": 26.3158
+          },
+          {
+            "id": "Seahorse",
+            "pct": 26.3158
+          },
+          {
+            "id": "Worm",
+            "pct": 26.3158
+          },
+          {
+            "id": "Junk Bay Kelp Cave 1",
+            "pct": 7.8947
+          },
+          {
+            "id": "Junk Bay Kelp Cave 2",
+            "pct": 7.8947
+          },
+          {
+            "id": "Kelp Jelly",
+            "pct": 5.2632
+          }
+        ],
+        "Lifeblood": [
+          {
+            "id": "Blue Jelly",
+            "pct": 62.5
+          },
+          {
+            "id": "Deep Worm",
+            "pct": 37.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "Bay Kelp Lower",
+      "spotName": "Bay Kelp Lower",
+      "mapZone": "KELP_FOREST",
+      "mapZoneName": "Drowned Depths",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Seahorse",
+            "pct": 28.5714
+          },
+          {
+            "id": "Worm",
+            "pct": 28.5714
+          },
+          {
+            "id": "Jelly",
+            "pct": 14.2857
+          },
+          {
+            "id": "Kelp Jelly",
+            "pct": 11.4286
+          },
+          {
+            "id": "Junk Bay Kelp Cave 1",
+            "pct": 8.5714
+          },
+          {
+            "id": "Junk Bay Kelp Cave 2",
+            "pct": 8.5714
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Seahorse",
+            "pct": 28.5714
+          },
+          {
+            "id": "Worm",
+            "pct": 28.5714
+          },
+          {
+            "id": "Jelly",
+            "pct": 14.2857
+          },
+          {
+            "id": "Kelp Jelly",
+            "pct": 11.4286
+          },
+          {
+            "id": "Junk Bay Kelp Cave 1",
+            "pct": 8.5714
+          },
+          {
+            "id": "Junk Bay Kelp Cave 2",
+            "pct": 8.5714
+          }
+        ],
+        "Lifeblood": [
+          {
+            "id": "Blue Jelly",
+            "pct": 55.5556
+          },
+          {
+            "id": "Deep Worm",
+            "pct": 44.4444
+          }
+        ]
+      }
+    },
+    {
+      "id": "Bay Kelp Upper",
+      "spotName": "Bay Kelp Upper",
+      "mapZone": "KELP_FOREST",
+      "mapZoneName": "Drowned Depths",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Jelly",
+            "pct": 25.0
+          },
+          {
+            "id": "Seahorse",
+            "pct": 25.0
+          },
+          {
+            "id": "Worm",
+            "pct": 25.0
+          },
+          {
+            "id": "Kelp Jelly",
+            "pct": 10.0
+          },
+          {
+            "id": "Junk Bay Kelp Cave 1",
+            "pct": 7.5
+          },
+          {
+            "id": "Junk Bay Kelp Cave 2",
+            "pct": 7.5
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Jelly",
+            "pct": 25.0
+          },
+          {
+            "id": "Seahorse",
+            "pct": 25.0
+          },
+          {
+            "id": "Worm",
+            "pct": 25.0
+          },
+          {
+            "id": "Kelp Jelly",
+            "pct": 10.0
+          },
+          {
+            "id": "Junk Bay Kelp Cave 1",
+            "pct": 7.5
+          },
+          {
+            "id": "Junk Bay Kelp Cave 2",
+            "pct": 7.5
+          }
+        ],
+        "Lifeblood": [
+          {
+            "id": "Blue Jelly",
+            "pct": 62.5
+          },
+          {
+            "id": "Deep Worm",
+            "pct": 37.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "Bay Kelp West",
+      "spotName": "Bay Kelp West",
+      "mapZone": "KELP_FOREST",
+      "mapZoneName": "Drowned Depths",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Kelp Jelly",
+            "pct": 27.7778
+          },
+          {
+            "id": "Seahorse",
+            "pct": 27.7778
+          },
+          {
+            "id": "Jelly",
+            "pct": 13.8889
+          },
+          {
+            "id": "Worm",
+            "pct": 13.8889
+          },
+          {
+            "id": "Junk Bay Kelp Cave 1",
+            "pct": 8.3333
+          },
+          {
+            "id": "Junk Bay Kelp Cave 2",
+            "pct": 8.3333
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Kelp Jelly",
+            "pct": 27.7778
+          },
+          {
+            "id": "Seahorse",
+            "pct": 27.7778
+          },
+          {
+            "id": "Jelly",
+            "pct": 13.8889
+          },
+          {
+            "id": "Worm",
+            "pct": 13.8889
+          },
+          {
+            "id": "Junk Bay Kelp Cave 1",
+            "pct": 8.3333
+          },
+          {
+            "id": "Junk Bay Kelp Cave 2",
+            "pct": 8.3333
+          }
+        ],
+        "Lifeblood": [
+          {
+            "id": "Blue Jelly",
+            "pct": 66.6667
+          },
+          {
+            "id": "Deep Worm",
+            "pct": 33.3333
+          }
+        ]
+      }
+    },
+    {
+      "id": "Bay Left",
+      "spotName": "Bay Left",
+      "mapZone": "PHARLOOM_BAY",
+      "mapZoneName": "Pharloom Bay",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Prawn Baby",
+            "pct": 38.4615
+          },
+          {
+            "id": "Sea Slug",
+            "pct": 38.4615
+          },
+          {
+            "id": "Junk Bay 1",
+            "pct": 11.5385
+          },
+          {
+            "id": "Junk Bay 2",
+            "pct": 11.5385
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Prawn Baby",
+            "pct": 38.4615
+          },
+          {
+            "id": "Sea Slug",
+            "pct": 38.4615
+          },
+          {
+            "id": "Junk Bay 1",
+            "pct": 11.5385
+          },
+          {
+            "id": "Junk Bay 2",
+            "pct": 11.5385
+          }
+        ]
+      }
+    },
+    {
+      "id": "Bay Mansion",
+      "spotName": "Bay Mansion",
+      "mapZone": "PHARLOOM_BAY",
+      "mapZoneName": "Pharloom Bay",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Cucumber",
+            "pct": 29.4118
+          },
+          {
+            "id": "Flit",
+            "pct": 29.4118
+          },
+          {
+            "id": "Prawn Baby",
+            "pct": 29.4118
+          },
+          {
+            "id": "Junk Bay 1",
+            "pct": 5.8824
+          },
+          {
+            "id": "Junk Bay 2",
+            "pct": 5.8824
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Cucumber",
+            "pct": 29.4118
+          },
+          {
+            "id": "Flit",
+            "pct": 29.4118
+          },
+          {
+            "id": "Prawn Baby",
+            "pct": 29.4118
+          },
+          {
+            "id": "Junk Bay 1",
+            "pct": 5.8824
+          },
+          {
+            "id": "Junk Bay 2",
+            "pct": 5.8824
+          }
+        ],
+        "Lifeblood": [
+          {
+            "id": "Blue Prawn",
+            "pct": 100.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "Bay Mansion Basement",
+      "spotName": "Bay Mansion Basement",
+      "mapZone": "PHARLOOM_BAY",
+      "mapZoneName": "Pharloom Bay",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Junk Bay 1",
+            "pct": 50.0
+          },
+          {
+            "id": "Junk Bay 2",
+            "pct": 50.0
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Junk Bay 1",
+            "pct": 50.0
+          },
+          {
+            "id": "Junk Bay 2",
+            "pct": 50.0
+          }
+        ],
+        "Lifeblood": [
+          {
+            "id": "Blue Prawn",
+            "pct": 100.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "Bay Pillars",
+      "spotName": "Bay Pillars",
+      "mapZone": "PHARLOOM_BAY",
+      "mapZoneName": "Pharloom Bay",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Cucumber",
+            "pct": 25.0
+          },
+          {
+            "id": "Red Crab",
+            "pct": 25.0
+          },
+          {
+            "id": "Spindle",
+            "pct": 25.0
+          },
+          {
+            "id": "Junk Bay 1",
+            "pct": 12.5
+          },
+          {
+            "id": "Junk Bay 2",
+            "pct": 12.5
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Cucumber",
+            "pct": 25.0
+          },
+          {
+            "id": "Red Crab",
+            "pct": 25.0
+          },
+          {
+            "id": "Spindle",
+            "pct": 25.0
+          },
+          {
+            "id": "Junk Bay 1",
+            "pct": 12.5
+          },
+          {
+            "id": "Junk Bay 2",
+            "pct": 12.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "Bay Reef Left",
+      "spotName": "Bay Reef Left",
+      "mapZone": "PHARLOOM_BAY",
+      "mapZoneName": "Pharloom Bay",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Hermit Basic",
+            "pct": 52.6316
+          },
+          {
+            "id": "Hermit Point",
+            "pct": 21.0526
+          },
+          {
+            "id": "Hermit Pod",
+            "pct": 15.7895
+          },
+          {
+            "id": "Junk Bay 1",
+            "pct": 5.2632
+          },
+          {
+            "id": "Junk Bay 2",
+            "pct": 5.2632
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Hermit Basic",
+            "pct": 52.6316
+          },
+          {
+            "id": "Hermit Point",
+            "pct": 21.0526
+          },
+          {
+            "id": "Hermit Pod",
+            "pct": 15.7895
+          },
+          {
+            "id": "Junk Bay 1",
+            "pct": 5.2632
+          },
+          {
+            "id": "Junk Bay 2",
+            "pct": 5.2632
+          }
+        ]
+      }
+    },
+    {
+      "id": "Bay Reef Mid",
+      "spotName": "Bay Reef Mid",
+      "mapZone": "PHARLOOM_BAY",
+      "mapZoneName": "Pharloom Bay",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Hermit Basic",
+            "pct": 29.6296
+          },
+          {
+            "id": "Hermit Point",
+            "pct": 29.6296
+          },
+          {
+            "id": "Hermit Pod",
+            "pct": 18.5185
+          },
+          {
+            "id": "Junk Bay 1",
+            "pct": 11.1111
+          },
+          {
+            "id": "Junk Bay 2",
+            "pct": 11.1111
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Hermit Basic",
+            "pct": 29.6296
+          },
+          {
+            "id": "Hermit Point",
+            "pct": 29.6296
+          },
+          {
+            "id": "Hermit Pod",
+            "pct": 18.5185
+          },
+          {
+            "id": "Junk Bay 1",
+            "pct": 11.1111
+          },
+          {
+            "id": "Junk Bay 2",
+            "pct": 11.1111
+          }
+        ]
+      }
+    },
+    {
+      "id": "Bay Reef Right",
+      "spotName": "Bay Reef Right",
+      "mapZone": "PHARLOOM_BAY",
+      "mapZoneName": "Pharloom Bay",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Hermit Point",
+            "pct": 47.619
+          },
+          {
+            "id": "Hermit Pod",
+            "pct": 23.8095
+          },
+          {
+            "id": "Hermit Basic",
+            "pct": 19.0476
+          },
+          {
+            "id": "Junk Bay 1",
+            "pct": 4.7619
+          },
+          {
+            "id": "Junk Bay 2",
+            "pct": 4.7619
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Hermit Point",
+            "pct": 47.619
+          },
+          {
+            "id": "Hermit Pod",
+            "pct": 23.8095
+          },
+          {
+            "id": "Hermit Basic",
+            "pct": 19.0476
+          },
+          {
+            "id": "Junk Bay 1",
+            "pct": 4.7619
+          },
+          {
+            "id": "Junk Bay 2",
+            "pct": 4.7619
+          }
+        ]
+      }
+    },
+    {
+      "id": "Bay Tavern",
+      "spotName": "Bay Tavern",
+      "mapZone": "PHARLOOM_BAY",
+      "mapZoneName": "Pharloom Bay",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Sea Slug",
+            "pct": 30.303
+          },
+          {
+            "id": "Urchin",
+            "pct": 30.303
+          },
+          {
+            "id": "Junk Bay 1",
+            "pct": 15.1515
+          },
+          {
+            "id": "Spindle",
+            "pct": 15.1515
+          },
+          {
+            "id": "Junk Bay 2",
+            "pct": 9.0909
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Sea Slug",
+            "pct": 30.303
+          },
+          {
+            "id": "Urchin",
+            "pct": 30.303
+          },
+          {
+            "id": "Junk Bay 1",
+            "pct": 15.1515
+          },
+          {
+            "id": "Spindle",
+            "pct": 15.1515
+          },
+          {
+            "id": "Junk Bay 2",
+            "pct": 9.0909
+          }
+        ]
+      }
+    },
+    {
+      "id": "Bay Town",
+      "spotName": "Bay Town",
+      "mapZone": "PHARLOOM_BAY",
+      "mapZoneName": "Pharloom Bay",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Prawn Baby",
+            "pct": 32.2581
+          },
+          {
+            "id": "Sea Slug",
+            "pct": 32.2581
+          },
+          {
+            "id": "Sea Crab",
+            "pct": 16.129
+          },
+          {
+            "id": "Junk Bay 1",
+            "pct": 9.6774
+          },
+          {
+            "id": "Junk Bay 2",
+            "pct": 9.6774
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Prawn Baby",
+            "pct": 32.2581
+          },
+          {
+            "id": "Sea Slug",
+            "pct": 32.2581
+          },
+          {
+            "id": "Sea Crab",
+            "pct": 16.129
+          },
+          {
+            "id": "Junk Bay 1",
+            "pct": 9.6774
+          },
+          {
+            "id": "Junk Bay 2",
+            "pct": 9.6774
+          }
+        ]
+      }
+    },
+    {
+      "id": "Bay Twins",
+      "spotName": "Bay Twins",
+      "mapZone": "PHARLOOM_BAY",
+      "mapZoneName": "Pharloom Bay",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Spindle",
+            "pct": 27.7778
+          },
+          {
+            "id": "Prawn Baby",
+            "pct": 22.2222
+          },
+          {
+            "id": "Sea Slug",
+            "pct": 22.2222
+          },
+          {
+            "id": "Junk Bay 1",
+            "pct": 13.8889
+          },
+          {
+            "id": "Junk Bay 2",
+            "pct": 13.8889
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Spindle",
+            "pct": 27.7778
+          },
+          {
+            "id": "Prawn Baby",
+            "pct": 22.2222
+          },
+          {
+            "id": "Sea Slug",
+            "pct": 22.2222
+          },
+          {
+            "id": "Junk Bay 1",
+            "pct": 13.8889
+          },
+          {
+            "id": "Junk Bay 2",
+            "pct": 13.8889
+          }
+        ]
+      }
+    },
+    {
+      "id": "Bonegrave",
+      "spotName": "Bonegrave",
+      "mapZone": "BONETOWN_GRAVEYARD",
+      "mapZoneName": "Bonegrave",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Dragonfly",
+            "pct": 25.641
+          },
+          {
+            "id": "Junk Moss 1",
+            "pct": 12.8205
+          },
+          {
+            "id": "Moss",
+            "pct": 12.8205
+          },
+          {
+            "id": "Bone Worm Tiny",
+            "pct": 7.6923
+          },
+          {
+            "id": "Junk Pilgrim 1",
+            "pct": 7.6923
+          },
+          {
+            "id": "Junk Pilgrim 2",
+            "pct": 7.6923
+          },
+          {
+            "id": "Junk Pilgrim 3",
+            "pct": 7.6923
+          },
+          {
+            "id": "Junk Pilgrim 4",
+            "pct": 7.6923
+          },
+          {
+            "id": "Rosary Small",
+            "pct": 7.6923
+          },
+          {
+            "id": "Rosary String Frayed",
+            "pct": 2.5641
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Dragonfly",
+            "pct": 25.641
+          },
+          {
+            "id": "Junk Moss 1",
+            "pct": 12.8205
+          },
+          {
+            "id": "Moss",
+            "pct": 12.8205
+          },
+          {
+            "id": "Bone Worm Tiny",
+            "pct": 7.6923
+          },
+          {
+            "id": "Junk Pilgrim 1",
+            "pct": 7.6923
+          },
+          {
+            "id": "Junk Pilgrim 2",
+            "pct": 7.6923
+          },
+          {
+            "id": "Junk Pilgrim 3",
+            "pct": 7.6923
+          },
+          {
+            "id": "Junk Pilgrim 4",
+            "pct": 7.6923
+          },
+          {
+            "id": "Rosary Small",
+            "pct": 7.6923
+          },
+          {
+            "id": "Rosary String Frayed",
+            "pct": 2.5641
+          }
+        ]
+      }
+    },
+    {
+      "id": "Citadel Fountain",
+      "spotName": "Citadel Fountain",
+      "mapZone": "CITY_OF_SONG",
+      "mapZoneName": "The Citadel",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Rosary Small",
+            "pct": 43.4783
+          },
+          {
+            "id": "Junk Citadel 1",
+            "pct": 13.0435
+          },
+          {
+            "id": "Junk Citadel 2",
+            "pct": 13.0435
+          },
+          {
+            "id": "Junk Citadel 3",
+            "pct": 13.0435
+          },
+          {
+            "id": "Rosary Medium",
+            "pct": 13.0435
+          },
+          {
+            "id": "Rosary Large",
+            "pct": 4.3478
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Rosary Small",
+            "pct": 43.4783
+          },
+          {
+            "id": "Junk Citadel 1",
+            "pct": 13.0435
+          },
+          {
+            "id": "Junk Citadel 2",
+            "pct": 13.0435
+          },
+          {
+            "id": "Junk Citadel 3",
+            "pct": 13.0435
+          },
+          {
+            "id": "Rosary Medium",
+            "pct": 13.0435
+          },
+          {
+            "id": "Rosary Large",
+            "pct": 4.3478
+          }
+        ]
+      }
+    },
+    {
+      "id": "Citadel Junk Only",
+      "spotName": "Citadel Junk Only",
+      "mapZone": "CITY_OF_SONG",
+      "mapZoneName": "The Citadel",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Junk Citadel 1",
+            "pct": 33.3333
+          },
+          {
+            "id": "Junk Citadel 2",
+            "pct": 33.3333
+          },
+          {
+            "id": "Junk Citadel 3",
+            "pct": 33.3333
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Junk Citadel 1",
+            "pct": 33.3333
+          },
+          {
+            "id": "Junk Citadel 2",
+            "pct": 33.3333
+          },
+          {
+            "id": "Junk Citadel 3",
+            "pct": 33.3333
+          }
+        ]
+      }
+    },
+    {
+      "id": "Citadel Spa",
+      "spotName": "Citadel Spa",
+      "mapZone": "BATHHOUSE",
+      "mapZoneName": "Citadel Spa",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Junk Citadel 1",
+            "pct": 21.7391
+          },
+          {
+            "id": "Junk Citadel 2",
+            "pct": 21.7391
+          },
+          {
+            "id": "Junk Citadel 3",
+            "pct": 21.7391
+          },
+          {
+            "id": "Rosary Small",
+            "pct": 21.7391
+          },
+          {
+            "id": "Rosary Medium",
+            "pct": 10.8696
+          },
+          {
+            "id": "Rosary Large",
+            "pct": 2.1739
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Junk Citadel 1",
+            "pct": 21.7391
+          },
+          {
+            "id": "Junk Citadel 2",
+            "pct": 21.7391
+          },
+          {
+            "id": "Junk Citadel 3",
+            "pct": 21.7391
+          },
+          {
+            "id": "Rosary Small",
+            "pct": 21.7391
+          },
+          {
+            "id": "Rosary Medium",
+            "pct": 10.8696
+          },
+          {
+            "id": "Rosary Large",
+            "pct": 2.1739
+          }
+        ]
+      }
+    },
+    {
+      "id": "Citadel Towers High",
+      "spotName": "Citadel Towers High",
+      "mapZone": "HANG",
+      "mapZoneName": "High Halls",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Spindle Gold",
+            "pct": 30.303
+          },
+          {
+            "id": "Angel",
+            "pct": 24.2424
+          },
+          {
+            "id": "Rosary Medium",
+            "pct": 18.1818
+          },
+          {
+            "id": "Junk Citadel 1",
+            "pct": 9.0909
+          },
+          {
+            "id": "Junk Citadel 2",
+            "pct": 9.0909
+          },
+          {
+            "id": "Rosary Large",
+            "pct": 6.0606
+          },
+          {
+            "id": "Rosary String Medium",
+            "pct": 3.0303
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Spindle Gold",
+            "pct": 30.303
+          },
+          {
+            "id": "Angel",
+            "pct": 24.2424
+          },
+          {
+            "id": "Rosary Medium",
+            "pct": 18.1818
+          },
+          {
+            "id": "Junk Citadel 1",
+            "pct": 9.0909
+          },
+          {
+            "id": "Junk Citadel 2",
+            "pct": 9.0909
+          },
+          {
+            "id": "Rosary Large",
+            "pct": 6.0606
+          },
+          {
+            "id": "Rosary String Medium",
+            "pct": 3.0303
+          }
+        ]
+      }
+    },
+    {
+      "id": "Citadel Towers Low",
+      "spotName": "Citadel Towers Low",
+      "mapZone": "HIGH_HALLS",
+      "mapZoneName": "Choral Chambers",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Spindle Gold",
+            "pct": 28.5714
+          },
+          {
+            "id": "Rosary Small",
+            "pct": 22.8571
+          },
+          {
+            "id": "Rosary Medium",
+            "pct": 14.2857
+          },
+          {
+            "id": "Angel",
+            "pct": 8.5714
+          },
+          {
+            "id": "Junk Citadel 2",
+            "pct": 8.5714
+          },
+          {
+            "id": "Junk Citadel 3",
+            "pct": 8.5714
+          },
+          {
+            "id": "Rosary Large",
+            "pct": 5.7143
+          },
+          {
+            "id": "Rosary String Frayed",
+            "pct": 2.8571
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Spindle Gold",
+            "pct": 28.5714
+          },
+          {
+            "id": "Rosary Small",
+            "pct": 22.8571
+          },
+          {
+            "id": "Rosary Medium",
+            "pct": 14.2857
+          },
+          {
+            "id": "Angel",
+            "pct": 8.5714
+          },
+          {
+            "id": "Junk Citadel 2",
+            "pct": 8.5714
+          },
+          {
+            "id": "Junk Citadel 3",
+            "pct": 8.5714
+          },
+          {
+            "id": "Rosary Large",
+            "pct": 5.7143
+          },
+          {
+            "id": "Rosary String Frayed",
+            "pct": 2.8571
+          }
+        ]
+      }
+    },
+    {
+      "id": "Greymoor Craw",
+      "spotName": "Greymoor Craw",
+      "mapZone": "CRAW_LAKE",
+      "mapZoneName": "Craw Lake",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Chunky",
+            "pct": 41.6667
+          },
+          {
+            "id": "Greyrag",
+            "pct": 20.8333
+          },
+          {
+            "id": "Redleaf",
+            "pct": 20.8333
+          },
+          {
+            "id": "Junk Grey 1",
+            "pct": 4.1667
+          },
+          {
+            "id": "Junk Grey 3",
+            "pct": 4.1667
+          },
+          {
+            "id": "Junk Grey 4",
+            "pct": 4.1667
+          },
+          {
+            "id": "Junk Grey 5",
+            "pct": 4.1667
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Chunky",
+            "pct": 41.6667
+          },
+          {
+            "id": "Greyrag",
+            "pct": 20.8333
+          },
+          {
+            "id": "Redleaf",
+            "pct": 20.8333
+          },
+          {
+            "id": "Junk Grey 1",
+            "pct": 4.1667
+          },
+          {
+            "id": "Junk Grey 3",
+            "pct": 4.1667
+          },
+          {
+            "id": "Junk Grey 4",
+            "pct": 4.1667
+          },
+          {
+            "id": "Junk Grey 5",
+            "pct": 4.1667
+          }
+        ]
+      }
+    },
+    {
+      "id": "Greymoor High",
+      "spotName": "Greymoor High",
+      "mapZone": "GREYMOOR",
+      "mapZoneName": "Greymoor",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Greyrag",
+            "pct": 28.5714
+          },
+          {
+            "id": "Redleaf",
+            "pct": 28.5714
+          },
+          {
+            "id": "Junk Grey 1",
+            "pct": 8.5714
+          },
+          {
+            "id": "Junk Grey 2",
+            "pct": 8.5714
+          },
+          {
+            "id": "Junk Grey 3",
+            "pct": 8.5714
+          },
+          {
+            "id": "Junk Grey 4",
+            "pct": 8.5714
+          },
+          {
+            "id": "Scuttler",
+            "pct": 8.5714
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Greyrag",
+            "pct": 28.5714
+          },
+          {
+            "id": "Redleaf",
+            "pct": 28.5714
+          },
+          {
+            "id": "Junk Grey 1",
+            "pct": 8.5714
+          },
+          {
+            "id": "Junk Grey 2",
+            "pct": 8.5714
+          },
+          {
+            "id": "Junk Grey 3",
+            "pct": 8.5714
+          },
+          {
+            "id": "Junk Grey 4",
+            "pct": 8.5714
+          },
+          {
+            "id": "Scuttler",
+            "pct": 8.5714
+          }
+        ]
+      }
+    },
+    {
+      "id": "Greymoor Low",
+      "spotName": "Greymoor Low",
+      "mapZone": "GREYMOOR",
+      "mapZoneName": "Greymoor",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Greyrag",
+            "pct": 33.3333
+          },
+          {
+            "id": "Redleaf",
+            "pct": 26.6667
+          },
+          {
+            "id": "Junk Grey 5",
+            "pct": 10.0
+          },
+          {
+            "id": "Junk Grey 1",
+            "pct": 6.6667
+          },
+          {
+            "id": "Junk Grey 2",
+            "pct": 6.6667
+          },
+          {
+            "id": "Junk Grey 4",
+            "pct": 6.6667
+          },
+          {
+            "id": "Scuttler",
+            "pct": 6.6667
+          },
+          {
+            "id": "Chunky",
+            "pct": 3.3333
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Greyrag",
+            "pct": 33.3333
+          },
+          {
+            "id": "Redleaf",
+            "pct": 26.6667
+          },
+          {
+            "id": "Junk Grey 5",
+            "pct": 10.0
+          },
+          {
+            "id": "Junk Grey 1",
+            "pct": 6.6667
+          },
+          {
+            "id": "Junk Grey 2",
+            "pct": 6.6667
+          },
+          {
+            "id": "Junk Grey 4",
+            "pct": 6.6667
+          },
+          {
+            "id": "Scuttler",
+            "pct": 6.6667
+          },
+          {
+            "id": "Chunky",
+            "pct": 3.3333
+          }
+        ]
+      }
+    },
+    {
+      "id": "Greymoor Wisp",
+      "spotName": "Greymoor Wisp",
+      "mapZone": "WISP",
+      "mapZoneName": "Wisp Thicket",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Wispcroak",
+            "pct": 43.4783
+          },
+          {
+            "id": "Scuttler",
+            "pct": 34.7826
+          },
+          {
+            "id": "Junk Grey 5",
+            "pct": 13.0435
+          },
+          {
+            "id": "Redleaf",
+            "pct": 8.6957
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Wispcroak",
+            "pct": 43.4783
+          },
+          {
+            "id": "Scuttler",
+            "pct": 34.7826
+          },
+          {
+            "id": "Junk Grey 5",
+            "pct": 13.0435
+          },
+          {
+            "id": "Redleaf",
+            "pct": 8.6957
+          }
+        ]
+      }
+    },
+    {
+      "id": "Lava Cauldron",
+      "spotName": "Lava Cauldron",
+      "mapZone": "CAULDRON",
+      "mapZoneName": "The Cauldron",
+      "body": "lava",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Junk Citadel Cauldron 1",
+            "pct": 26.3158
+          },
+          {
+            "id": "Junk Citadel Cauldron 2",
+            "pct": 26.3158
+          },
+          {
+            "id": "Cauldron Bug",
+            "pct": 13.1579
+          },
+          {
+            "id": "Rosary Medium",
+            "pct": 13.1579
+          },
+          {
+            "id": "Shardswimmer",
+            "pct": 13.1579
+          },
+          {
+            "id": "Junk Citadel 3",
+            "pct": 7.8947
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Junk Citadel Cauldron 1",
+            "pct": 26.3158
+          },
+          {
+            "id": "Junk Citadel Cauldron 2",
+            "pct": 26.3158
+          },
+          {
+            "id": "Cauldron Bug",
+            "pct": 13.1579
+          },
+          {
+            "id": "Rosary Medium",
+            "pct": 13.1579
+          },
+          {
+            "id": "Shardswimmer",
+            "pct": 13.1579
+          },
+          {
+            "id": "Junk Citadel 3",
+            "pct": 7.8947
+          }
+        ]
+      }
+    },
+    {
+      "id": "Lava Cauldron Core",
+      "spotName": "Lava Cauldron Core",
+      "mapZone": "CAULDRON",
+      "mapZoneName": "The Cauldron",
+      "body": "lava",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Cauldron Bug",
+            "pct": 29.4118
+          },
+          {
+            "id": "Shardswimmer",
+            "pct": 29.4118
+          },
+          {
+            "id": "Rosary Medium",
+            "pct": 14.7059
+          },
+          {
+            "id": "Junk Citadel 3",
+            "pct": 8.8235
+          },
+          {
+            "id": "Junk Citadel Cauldron 1",
+            "pct": 8.8235
+          },
+          {
+            "id": "Junk Citadel Cauldron 2",
+            "pct": 8.8235
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Cauldron Bug",
+            "pct": 29.4118
+          },
+          {
+            "id": "Shardswimmer",
+            "pct": 29.4118
+          },
+          {
+            "id": "Rosary Medium",
+            "pct": 14.7059
+          },
+          {
+            "id": "Junk Citadel 3",
+            "pct": 8.8235
+          },
+          {
+            "id": "Junk Citadel Cauldron 1",
+            "pct": 8.8235
+          },
+          {
+            "id": "Junk Citadel Cauldron 2",
+            "pct": 8.8235
+          }
+        ]
+      }
+    },
+    {
+      "id": "Lava Dock High",
+      "spotName": "Lava Dock High",
+      "mapZone": "DOCKS",
+      "mapZoneName": "Deep Docks",
+      "body": "lava",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Junk Lava 1",
+            "pct": 25.0
+          },
+          {
+            "id": "Junk Lava Rock",
+            "pct": 25.0
+          },
+          {
+            "id": "Tarslug",
+            "pct": 20.0
+          },
+          {
+            "id": "Rock",
+            "pct": 12.5
+          },
+          {
+            "id": "Bone Basic",
+            "pct": 7.5
+          },
+          {
+            "id": "Bone Worm",
+            "pct": 7.5
+          },
+          {
+            "id": "Shard Pouch",
+            "pct": 2.5
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Junk Lava 1",
+            "pct": 25.0
+          },
+          {
+            "id": "Junk Lava Rock",
+            "pct": 25.0
+          },
+          {
+            "id": "Tarslug",
+            "pct": 20.0
+          },
+          {
+            "id": "Rock",
+            "pct": 12.5
+          },
+          {
+            "id": "Bone Basic",
+            "pct": 7.5
+          },
+          {
+            "id": "Bone Worm",
+            "pct": 7.5
+          },
+          {
+            "id": "Shard Pouch",
+            "pct": 2.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "Lava Dock Low",
+      "spotName": "Lava Dock Low",
+      "mapZone": "DOCKS",
+      "mapZoneName": "Deep Docks",
+      "body": "lava",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Rock Glow",
+            "pct": 28.5714
+          },
+          {
+            "id": "Tarslug",
+            "pct": 28.5714
+          },
+          {
+            "id": "Junk Lava 1",
+            "pct": 14.2857
+          },
+          {
+            "id": "Junk Lava Rock",
+            "pct": 14.2857
+          },
+          {
+            "id": "Rock",
+            "pct": 14.2857
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Rock Glow",
+            "pct": 28.5714
+          },
+          {
+            "id": "Tarslug",
+            "pct": 28.5714
+          },
+          {
+            "id": "Junk Lava 1",
+            "pct": 14.2857
+          },
+          {
+            "id": "Junk Lava Rock",
+            "pct": 14.2857
+          },
+          {
+            "id": "Rock",
+            "pct": 14.2857
+          }
+        ]
+      }
+    },
+    {
+      "id": "Lava Dock Mid",
+      "spotName": "Lava Dock Mid",
+      "mapZone": "DOCKS",
+      "mapZoneName": "Deep Docks",
+      "body": "lava",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Tarslug",
+            "pct": 26.3158
+          },
+          {
+            "id": "Rock",
+            "pct": 21.0526
+          },
+          {
+            "id": "Junk Lava 1",
+            "pct": 13.1579
+          },
+          {
+            "id": "Junk Lava Rock",
+            "pct": 13.1579
+          },
+          {
+            "id": "Rock Glow",
+            "pct": 13.1579
+          },
+          {
+            "id": "Shard Pouch",
+            "pct": 13.1579
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Tarslug",
+            "pct": 26.3158
+          },
+          {
+            "id": "Rock",
+            "pct": 21.0526
+          },
+          {
+            "id": "Junk Lava 1",
+            "pct": 13.1579
+          },
+          {
+            "id": "Junk Lava Rock",
+            "pct": 13.1579
+          },
+          {
+            "id": "Rock Glow",
+            "pct": 13.1579
+          },
+          {
+            "id": "Shard Pouch",
+            "pct": 13.1579
+          }
+        ]
+      }
+    },
+    {
+      "id": "Lava Fields Left",
+      "spotName": "Lava Fields Left",
+      "mapZone": "WILDS",
+      "mapZoneName": "Far Fields",
+      "body": "lava",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Junk Lava 1",
+            "pct": 27.7778
+          },
+          {
+            "id": "Junk Lava Rock",
+            "pct": 27.7778
+          },
+          {
+            "id": "Bone Urchin",
+            "pct": 13.8889
+          },
+          {
+            "id": "Rock",
+            "pct": 13.8889
+          },
+          {
+            "id": "Bone Worm Tiny",
+            "pct": 11.1111
+          },
+          {
+            "id": "Tarslug",
+            "pct": 5.5556
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Junk Lava 1",
+            "pct": 27.7778
+          },
+          {
+            "id": "Junk Lava Rock",
+            "pct": 27.7778
+          },
+          {
+            "id": "Bone Urchin",
+            "pct": 13.8889
+          },
+          {
+            "id": "Rock",
+            "pct": 13.8889
+          },
+          {
+            "id": "Bone Worm Tiny",
+            "pct": 11.1111
+          },
+          {
+            "id": "Tarslug",
+            "pct": 5.5556
+          }
+        ]
+      }
+    },
+    {
+      "id": "Lava Fields Right",
+      "spotName": "Lava Fields Right",
+      "mapZone": "WILDS",
+      "mapZoneName": "Far Fields",
+      "body": "lava",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Bone Urchin",
+            "pct": 19.2308
+          },
+          {
+            "id": "Bone Worm Tiny",
+            "pct": 19.2308
+          },
+          {
+            "id": "Junk Lava 1",
+            "pct": 19.2308
+          },
+          {
+            "id": "Junk Lava Rock",
+            "pct": 19.2308
+          },
+          {
+            "id": "Shardswimmer",
+            "pct": 19.2308
+          },
+          {
+            "id": "Rock",
+            "pct": 3.8462
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Bone Urchin",
+            "pct": 19.2308
+          },
+          {
+            "id": "Bone Worm Tiny",
+            "pct": 19.2308
+          },
+          {
+            "id": "Junk Lava 1",
+            "pct": 19.2308
+          },
+          {
+            "id": "Junk Lava Rock",
+            "pct": 19.2308
+          },
+          {
+            "id": "Shardswimmer",
+            "pct": 19.2308
+          },
+          {
+            "id": "Rock",
+            "pct": 3.8462
+          }
+        ]
+      }
+    },
+    {
+      "id": "Lava Fields_Mid",
+      "spotName": "Lava Fields_Mid",
+      "mapZone": "WILDS",
+      "mapZoneName": "Far Fields",
+      "body": "lava",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Bone Urchin",
+            "pct": 19.2308
+          },
+          {
+            "id": "Bone Worm Tiny",
+            "pct": 19.2308
+          },
+          {
+            "id": "Junk Lava 1",
+            "pct": 19.2308
+          },
+          {
+            "id": "Junk Lava Rock",
+            "pct": 19.2308
+          },
+          {
+            "id": "Shardswimmer",
+            "pct": 19.2308
+          },
+          {
+            "id": "Rock",
+            "pct": 3.8462
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Bone Urchin",
+            "pct": 19.2308
+          },
+          {
+            "id": "Bone Worm Tiny",
+            "pct": 19.2308
+          },
+          {
+            "id": "Junk Lava 1",
+            "pct": 19.2308
+          },
+          {
+            "id": "Junk Lava Rock",
+            "pct": 19.2308
+          },
+          {
+            "id": "Shardswimmer",
+            "pct": 19.2308
+          },
+          {
+            "id": "Rock",
+            "pct": 3.8462
+          }
+        ]
+      }
+    },
+    {
+      "id": "Lava Marrow Left",
+      "spotName": "Lava Marrow Left",
+      "mapZone": "PATH_OF_BONE",
+      "mapZoneName": "The Marrow",
+      "body": "lava",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Bone Basic",
+            "pct": 28.5714
+          },
+          {
+            "id": "Bone Worm",
+            "pct": 17.8571
+          },
+          {
+            "id": "Junk Lava 1",
+            "pct": 17.8571
+          },
+          {
+            "id": "Junk Lava Rock",
+            "pct": 17.8571
+          },
+          {
+            "id": "Bone Worm Tiny",
+            "pct": 14.2857
+          },
+          {
+            "id": "Rock",
+            "pct": 3.5714
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Bone Basic",
+            "pct": 28.5714
+          },
+          {
+            "id": "Bone Worm",
+            "pct": 17.8571
+          },
+          {
+            "id": "Junk Lava 1",
+            "pct": 17.8571
+          },
+          {
+            "id": "Junk Lava Rock",
+            "pct": 17.8571
+          },
+          {
+            "id": "Bone Worm Tiny",
+            "pct": 14.2857
+          },
+          {
+            "id": "Rock",
+            "pct": 3.5714
+          }
+        ]
+      }
+    },
+    {
+      "id": "Lava Marrow Right",
+      "spotName": "Lava Marrow Right",
+      "mapZone": "PATH_OF_BONE",
+      "mapZoneName": "The Marrow",
+      "body": "lava",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Bone Worm",
+            "pct": 22.2222
+          },
+          {
+            "id": "Bone Worm Tiny",
+            "pct": 22.2222
+          },
+          {
+            "id": "Junk Lava Rock",
+            "pct": 22.2222
+          },
+          {
+            "id": "Junk Lava 1",
+            "pct": 13.8889
+          },
+          {
+            "id": "Bone Basic",
+            "pct": 11.1111
+          },
+          {
+            "id": "Rock",
+            "pct": 8.3333
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Bone Worm",
+            "pct": 22.2222
+          },
+          {
+            "id": "Bone Worm Tiny",
+            "pct": 22.2222
+          },
+          {
+            "id": "Junk Lava Rock",
+            "pct": 22.2222
+          },
+          {
+            "id": "Junk Lava 1",
+            "pct": 13.8889
+          },
+          {
+            "id": "Bone Basic",
+            "pct": 11.1111
+          },
+          {
+            "id": "Rock",
+            "pct": 8.3333
+          }
+        ]
+      }
+    },
+    {
+      "id": "Lava Marrow Weave",
+      "spotName": "Lava Marrow Weave",
+      "mapZone": "WEAVER_SHRINE",
+      "mapZoneName": "Weavenest Atla",
+      "body": "lava",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Junk Lava 1",
+            "pct": 22.7273
+          },
+          {
+            "id": "Junk Lava Rock",
+            "pct": 22.7273
+          },
+          {
+            "id": "Rock",
+            "pct": 22.7273
+          },
+          {
+            "id": "Bone Worm",
+            "pct": 13.6364
+          },
+          {
+            "id": "Bone Worm Tiny",
+            "pct": 13.6364
+          },
+          {
+            "id": "Rock Glow",
+            "pct": 4.5455
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Junk Lava 1",
+            "pct": 22.7273
+          },
+          {
+            "id": "Junk Lava Rock",
+            "pct": 22.7273
+          },
+          {
+            "id": "Rock",
+            "pct": 22.7273
+          },
+          {
+            "id": "Bone Worm",
+            "pct": 13.6364
+          },
+          {
+            "id": "Bone Worm Tiny",
+            "pct": 13.6364
+          },
+          {
+            "id": "Rock Glow",
+            "pct": 4.5455
+          }
+        ]
+      }
+    },
+    {
+      "id": "Memorium Shellwood",
+      "spotName": "Memorium Shellwood",
+      "mapZone": "ARBORIUM",
+      "mapZoneName": "Memorium",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Pondskater",
+            "pct": 34.7826
+          },
+          {
+            "id": "Stick",
+            "pct": 21.7391
+          },
+          {
+            "id": "Scuttler",
+            "pct": 17.3913
+          },
+          {
+            "id": "Junk Shellwood 1",
+            "pct": 13.0435
+          },
+          {
+            "id": "Junk Shellwood 4",
+            "pct": 13.0435
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Pondskater",
+            "pct": 34.7826
+          },
+          {
+            "id": "Stick",
+            "pct": 21.7391
+          },
+          {
+            "id": "Scuttler",
+            "pct": 17.3913
+          },
+          {
+            "id": "Junk Shellwood 1",
+            "pct": 13.0435
+          },
+          {
+            "id": "Junk Shellwood 4",
+            "pct": 13.0435
+          }
+        ]
+      }
+    },
+    {
+      "id": "Memorium Verdania",
+      "spotName": "Memorium Verdania",
+      "mapZone": "ARBORIUM",
+      "mapZoneName": "Memorium",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Cloverleaf",
+            "pct": 47.619
+          },
+          {
+            "id": "Dragonfly",
+            "pct": 23.8095
+          },
+          {
+            "id": "Junk Moss 1",
+            "pct": 14.2857
+          },
+          {
+            "id": "Junk Moss 2",
+            "pct": 14.2857
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Cloverleaf",
+            "pct": 47.619
+          },
+          {
+            "id": "Dragonfly",
+            "pct": 23.8095
+          },
+          {
+            "id": "Junk Moss 1",
+            "pct": 14.2857
+          },
+          {
+            "id": "Junk Moss 2",
+            "pct": 14.2857
+          }
+        ]
+      }
+    },
+    {
+      "id": "Moss",
+      "spotName": "Moss",
+      "mapZone": "MOSS_CAVE",
+      "mapZoneName": "Moss Grotto",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Dragonfly",
+            "pct": 32.2581
+          },
+          {
+            "id": "Moss",
+            "pct": 19.3548
+          },
+          {
+            "id": "Junk Moss 1",
+            "pct": 16.129
+          },
+          {
+            "id": "Junk Moss 2",
+            "pct": 16.129
+          },
+          {
+            "id": "Bone Worm Tiny",
+            "pct": 9.6774
+          },
+          {
+            "id": "Rosary Small",
+            "pct": 6.4516
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Dragonfly",
+            "pct": 32.2581
+          },
+          {
+            "id": "Moss",
+            "pct": 19.3548
+          },
+          {
+            "id": "Junk Moss 1",
+            "pct": 16.129
+          },
+          {
+            "id": "Junk Moss 2",
+            "pct": 16.129
+          },
+          {
+            "id": "Bone Worm Tiny",
+            "pct": 9.6774
+          },
+          {
+            "id": "Rosary Small",
+            "pct": 6.4516
+          }
+        ]
+      }
+    },
+    {
+      "id": "Moss Crawl",
+      "spotName": "Moss Crawl",
+      "mapZone": "CRAWLSPACE",
+      "mapZoneName": "Wormways",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Bone Worm Tiny",
+            "pct": 29.6296
+          },
+          {
+            "id": "Moss",
+            "pct": 22.2222
+          },
+          {
+            "id": "Junk Moss 1",
+            "pct": 18.5185
+          },
+          {
+            "id": "Junk Moss 2",
+            "pct": 18.5185
+          },
+          {
+            "id": "Dragonfly",
+            "pct": 11.1111
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Bone Worm Tiny",
+            "pct": 29.6296
+          },
+          {
+            "id": "Moss",
+            "pct": 22.2222
+          },
+          {
+            "id": "Junk Moss 1",
+            "pct": 18.5185
+          },
+          {
+            "id": "Junk Moss 2",
+            "pct": 18.5185
+          },
+          {
+            "id": "Dragonfly",
+            "pct": 11.1111
+          }
+        ]
+      }
+    },
+    {
+      "id": "Moss Weave",
+      "spotName": "Moss Weave",
+      "mapZone": "WEAVER_SHRINE",
+      "mapZoneName": "Weavenest Atla",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Dragonfly",
+            "pct": 27.7778
+          },
+          {
+            "id": "Moss",
+            "pct": 16.6667
+          },
+          {
+            "id": "Junk Moss 1",
+            "pct": 13.8889
+          },
+          {
+            "id": "Junk Moss 2",
+            "pct": 13.8889
+          },
+          {
+            "id": "Scuttler",
+            "pct": 13.8889
+          },
+          {
+            "id": "Bone Worm Tiny",
+            "pct": 8.3333
+          },
+          {
+            "id": "Rosary Small",
+            "pct": 5.5556
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Dragonfly",
+            "pct": 27.7778
+          },
+          {
+            "id": "Moss",
+            "pct": 16.6667
+          },
+          {
+            "id": "Junk Moss 1",
+            "pct": 13.8889
+          },
+          {
+            "id": "Junk Moss 2",
+            "pct": 13.8889
+          },
+          {
+            "id": "Scuttler",
+            "pct": 13.8889
+          },
+          {
+            "id": "Bone Worm Tiny",
+            "pct": 8.3333
+          },
+          {
+            "id": "Rosary Small",
+            "pct": 5.5556
+          }
+        ]
+      }
+    },
+    {
+      "id": "Moss Weave Low",
+      "spotName": "Moss Weave Low",
+      "mapZone": "WEAVER_SHRINE",
+      "mapZoneName": "Weavenest Atla",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Servitor",
+            "pct": 45.4545
+          },
+          {
+            "id": "Dragonfly",
+            "pct": 36.3636
+          },
+          {
+            "id": "Junk Moss 1",
+            "pct": 9.0909
+          },
+          {
+            "id": "Junk Moss 2",
+            "pct": 9.0909
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Servitor",
+            "pct": 45.4545
+          },
+          {
+            "id": "Dragonfly",
+            "pct": 36.3636
+          },
+          {
+            "id": "Junk Moss 1",
+            "pct": 9.0909
+          },
+          {
+            "id": "Junk Moss 2",
+            "pct": 9.0909
+          }
+        ]
+      }
+    },
+    {
+      "id": "Peak Core",
+      "spotName": "Peak Core",
+      "mapZone": "ICECORE",
+      "mapZoneName": "Brightvein",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Grand Iceflake",
+            "pct": 41.6667
+          },
+          {
+            "id": "Iceflake",
+            "pct": 20.8333
+          },
+          {
+            "id": "Iceshard",
+            "pct": 20.8333
+          },
+          {
+            "id": "Junk Peak 1",
+            "pct": 8.3333
+          },
+          {
+            "id": "Junk Peak 2",
+            "pct": 8.3333
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Grand Iceflake",
+            "pct": 41.6667
+          },
+          {
+            "id": "Iceflake",
+            "pct": 20.8333
+          },
+          {
+            "id": "Iceshard",
+            "pct": 20.8333
+          },
+          {
+            "id": "Junk Peak 1",
+            "pct": 8.3333
+          },
+          {
+            "id": "Junk Peak 2",
+            "pct": 8.3333
+          }
+        ]
+      }
+    },
+    {
+      "id": "Peak High",
+      "spotName": "Peak High",
+      "mapZone": "PEAK",
+      "mapZoneName": "Mount Fay",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Iceflake",
+            "pct": 39.2157
+          },
+          {
+            "id": "Junk Peak 1",
+            "pct": 19.6078
+          },
+          {
+            "id": "Junk Peak 2",
+            "pct": 19.6078
+          },
+          {
+            "id": "Iceshard",
+            "pct": 11.7647
+          },
+          {
+            "id": "Grand Iceflake",
+            "pct": 9.8039
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Iceflake",
+            "pct": 39.2157
+          },
+          {
+            "id": "Junk Peak 1",
+            "pct": 19.6078
+          },
+          {
+            "id": "Junk Peak 2",
+            "pct": 19.6078
+          },
+          {
+            "id": "Iceshard",
+            "pct": 11.7647
+          },
+          {
+            "id": "Grand Iceflake",
+            "pct": 9.8039
+          }
+        ]
+      }
+    },
+    {
+      "id": "Peak Low",
+      "spotName": "Peak Low",
+      "mapZone": "PEAK",
+      "mapZoneName": "Mount Fay",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Iceshard",
+            "pct": 45.4545
+          },
+          {
+            "id": "Junk Peak 1",
+            "pct": 22.7273
+          },
+          {
+            "id": "Junk Peak 2",
+            "pct": 22.7273
+          },
+          {
+            "id": "Iceflake",
+            "pct": 9.0909
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Iceshard",
+            "pct": 45.4545
+          },
+          {
+            "id": "Junk Peak 1",
+            "pct": 22.7273
+          },
+          {
+            "id": "Junk Peak 2",
+            "pct": 22.7273
+          },
+          {
+            "id": "Iceflake",
+            "pct": 9.0909
+          }
+        ]
+      }
+    },
+    {
+      "id": "Peak Mid",
+      "spotName": "Peak Mid",
+      "mapZone": "PEAK",
+      "mapZoneName": "Mount Fay",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Iceshard",
+            "pct": 34.7826
+          },
+          {
+            "id": "Iceflake",
+            "pct": 21.7391
+          },
+          {
+            "id": "Junk Peak 1",
+            "pct": 21.7391
+          },
+          {
+            "id": "Junk Peak 2",
+            "pct": 21.7391
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Iceshard",
+            "pct": 34.7826
+          },
+          {
+            "id": "Iceflake",
+            "pct": 21.7391
+          },
+          {
+            "id": "Junk Peak 1",
+            "pct": 21.7391
+          },
+          {
+            "id": "Junk Peak 2",
+            "pct": 21.7391
+          }
+        ]
+      }
+    },
+    {
+      "id": "Shakra Master Cave",
+      "spotName": "Shakra Master Cave",
+      "mapZone": "SPRINTMASTER_CAVE",
+      "mapZoneName": "Frontier",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Junk Shakra Master Bead",
+            "pct": 55.5556
+          },
+          {
+            "id": "Long Kite",
+            "pct": 27.7778
+          },
+          {
+            "id": "Redwing",
+            "pct": 11.1111
+          },
+          {
+            "id": "Junk Swamp 2",
+            "pct": 5.5556
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Junk Shakra Master Bead",
+            "pct": 55.5556
+          },
+          {
+            "id": "Long Kite",
+            "pct": 27.7778
+          },
+          {
+            "id": "Redwing",
+            "pct": 11.1111
+          },
+          {
+            "id": "Junk Swamp 2",
+            "pct": 5.5556
+          }
+        ]
+      }
+    },
+    {
+      "id": "Shakra Master Cave Outer",
+      "spotName": "Shakra Master Cave Outer",
+      "mapZone": "SPRINTMASTER_CAVE",
+      "mapZoneName": "Frontier",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Long Kite",
+            "pct": 35.2941
+          },
+          {
+            "id": "Redwing",
+            "pct": 35.2941
+          },
+          {
+            "id": "Junk Shakra Master Bead",
+            "pct": 23.5294
+          },
+          {
+            "id": "Junk Swamp 2",
+            "pct": 5.8824
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Long Kite",
+            "pct": 35.2941
+          },
+          {
+            "id": "Redwing",
+            "pct": 35.2941
+          },
+          {
+            "id": "Junk Shakra Master Bead",
+            "pct": 23.5294
+          },
+          {
+            "id": "Junk Swamp 2",
+            "pct": 5.8824
+          }
+        ]
+      }
+    },
+    {
+      "id": "Shellwood High",
+      "spotName": "Shellwood High",
+      "mapZone": "SHELLWOOD_THICKET",
+      "mapZoneName": "Shellwood",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Kite",
+            "pct": 28.5714
+          },
+          {
+            "id": "Stick",
+            "pct": 28.5714
+          },
+          {
+            "id": "Junk Shellwood 1",
+            "pct": 8.5714
+          },
+          {
+            "id": "Junk Shellwood 2",
+            "pct": 8.5714
+          },
+          {
+            "id": "Junk Shellwood 3",
+            "pct": 8.5714
+          },
+          {
+            "id": "Junk Shellwood 4",
+            "pct": 8.5714
+          },
+          {
+            "id": "Scuttler",
+            "pct": 8.5714
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Kite",
+            "pct": 28.5714
+          },
+          {
+            "id": "Stick",
+            "pct": 28.5714
+          },
+          {
+            "id": "Junk Shellwood 1",
+            "pct": 8.5714
+          },
+          {
+            "id": "Junk Shellwood 2",
+            "pct": 8.5714
+          },
+          {
+            "id": "Junk Shellwood 3",
+            "pct": 8.5714
+          },
+          {
+            "id": "Junk Shellwood 4",
+            "pct": 8.5714
+          },
+          {
+            "id": "Scuttler",
+            "pct": 8.5714
+          }
+        ]
+      }
+    },
+    {
+      "id": "Shellwood Low",
+      "spotName": "Shellwood Low",
+      "mapZone": "SHELLWOOD_THICKET",
+      "mapZoneName": "Shellwood",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Pondskater",
+            "pct": 37.037
+          },
+          {
+            "id": "Kite",
+            "pct": 18.5185
+          },
+          {
+            "id": "Junk Shellwood 1",
+            "pct": 7.4074
+          },
+          {
+            "id": "Junk Shellwood 2",
+            "pct": 7.4074
+          },
+          {
+            "id": "Junk Shellwood 3",
+            "pct": 7.4074
+          },
+          {
+            "id": "Junk Shellwood 4",
+            "pct": 7.4074
+          },
+          {
+            "id": "Scuttler",
+            "pct": 7.4074
+          },
+          {
+            "id": "Stick",
+            "pct": 7.4074
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Pondskater",
+            "pct": 37.037
+          },
+          {
+            "id": "Kite",
+            "pct": 18.5185
+          },
+          {
+            "id": "Junk Shellwood 1",
+            "pct": 7.4074
+          },
+          {
+            "id": "Junk Shellwood 2",
+            "pct": 7.4074
+          },
+          {
+            "id": "Junk Shellwood 3",
+            "pct": 7.4074
+          },
+          {
+            "id": "Junk Shellwood 4",
+            "pct": 7.4074
+          },
+          {
+            "id": "Scuttler",
+            "pct": 7.4074
+          },
+          {
+            "id": "Stick",
+            "pct": 7.4074
+          }
+        ]
+      }
+    },
+    {
+      "id": "Shellwood Under",
+      "spotName": "Shellwood Under",
+      "mapZone": "SHELLWOOD_THICKET",
+      "mapZoneName": "Shellwood",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Pondskater",
+            "pct": 34.4828
+          },
+          {
+            "id": "Stick",
+            "pct": 34.4828
+          },
+          {
+            "id": "Scuttler",
+            "pct": 17.2414
+          },
+          {
+            "id": "Junk Shellwood 1",
+            "pct": 3.4483
+          },
+          {
+            "id": "Junk Shellwood 2",
+            "pct": 3.4483
+          },
+          {
+            "id": "Junk Shellwood 3",
+            "pct": 3.4483
+          },
+          {
+            "id": "Junk Shellwood 4",
+            "pct": 3.4483
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Pondskater",
+            "pct": 34.4828
+          },
+          {
+            "id": "Stick",
+            "pct": 34.4828
+          },
+          {
+            "id": "Scuttler",
+            "pct": 17.2414
+          },
+          {
+            "id": "Junk Shellwood 1",
+            "pct": 3.4483
+          },
+          {
+            "id": "Junk Shellwood 2",
+            "pct": 3.4483
+          },
+          {
+            "id": "Junk Shellwood 3",
+            "pct": 3.4483
+          },
+          {
+            "id": "Junk Shellwood 4",
+            "pct": 3.4483
+          }
+        ]
+      }
+    },
+    {
+      "id": "Slab",
+      "spotName": "Slab",
+      "mapZone": "THE_SLAB",
+      "mapZoneName": "The Slab",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Coral Nut",
+            "pct": 40.0
+          },
+          {
+            "id": "Junk Bell 1",
+            "pct": 20.0
+          },
+          {
+            "id": "Junk Bell 2",
+            "pct": 20.0
+          },
+          {
+            "id": "Scuttler",
+            "pct": 20.0
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Coral Nut",
+            "pct": 40.0
+          },
+          {
+            "id": "Junk Bell 1",
+            "pct": 20.0
+          },
+          {
+            "id": "Junk Bell 2",
+            "pct": 20.0
+          },
+          {
+            "id": "Scuttler",
+            "pct": 20.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "Swamp Aqueduct High",
+      "spotName": "Swamp Aqueduct High",
+      "mapZone": "AQUEDUCT",
+      "mapZoneName": "Putrified Ducts",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Mosquito Larva Spit",
+            "pct": 38.4615
+          },
+          {
+            "id": "Gourd",
+            "pct": 23.0769
+          },
+          {
+            "id": "Junk Swamp 1",
+            "pct": 11.5385
+          },
+          {
+            "id": "Junk Swamp 2",
+            "pct": 11.5385
+          },
+          {
+            "id": "Swamp Worm",
+            "pct": 11.5385
+          },
+          {
+            "id": "Goldsack",
+            "pct": 3.8462
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Mosquito Larva Spit",
+            "pct": 38.4615
+          },
+          {
+            "id": "Gourd",
+            "pct": 23.0769
+          },
+          {
+            "id": "Junk Swamp 1",
+            "pct": 11.5385
+          },
+          {
+            "id": "Junk Swamp 2",
+            "pct": 11.5385
+          },
+          {
+            "id": "Swamp Worm",
+            "pct": 11.5385
+          },
+          {
+            "id": "Goldsack",
+            "pct": 3.8462
+          }
+        ]
+      }
+    },
+    {
+      "id": "Swamp Aqueduct Low",
+      "spotName": "Swamp Aqueduct Low",
+      "mapZone": "AQUEDUCT",
+      "mapZoneName": "Putrified Ducts",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Mosquito Larva Spit",
+            "pct": 33.3333
+          },
+          {
+            "id": "Gourd",
+            "pct": 20.8333
+          },
+          {
+            "id": "Junk Swamp 1",
+            "pct": 12.5
+          },
+          {
+            "id": "Junk Swamp 2",
+            "pct": 12.5
+          },
+          {
+            "id": "Swamp Worm",
+            "pct": 12.5
+          },
+          {
+            "id": "Goldsack",
+            "pct": 8.3333
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Mosquito Larva Spit",
+            "pct": 33.3333
+          },
+          {
+            "id": "Gourd",
+            "pct": 20.8333
+          },
+          {
+            "id": "Junk Swamp 1",
+            "pct": 12.5
+          },
+          {
+            "id": "Junk Swamp 2",
+            "pct": 12.5
+          },
+          {
+            "id": "Swamp Worm",
+            "pct": 12.5
+          },
+          {
+            "id": "Goldsack",
+            "pct": 8.3333
+          }
+        ]
+      }
+    },
+    {
+      "id": "Swamp Bilewater High",
+      "spotName": "Swamp Bilewater High",
+      "mapZone": "SWAMP",
+      "mapZoneName": "Bilewater",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Mosquito Larva",
+            "pct": 35.7143
+          },
+          {
+            "id": "Swamp Worm",
+            "pct": 17.8571
+          },
+          {
+            "id": "Goldsack",
+            "pct": 14.2857
+          },
+          {
+            "id": "Junk Swamp 1",
+            "pct": 10.7143
+          },
+          {
+            "id": "Junk Swamp 2",
+            "pct": 10.7143
+          },
+          {
+            "id": "Junk Swamp 3",
+            "pct": 10.7143
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Mosquito Larva",
+            "pct": 35.7143
+          },
+          {
+            "id": "Swamp Worm",
+            "pct": 17.8571
+          },
+          {
+            "id": "Goldsack",
+            "pct": 14.2857
+          },
+          {
+            "id": "Junk Swamp 1",
+            "pct": 10.7143
+          },
+          {
+            "id": "Junk Swamp 2",
+            "pct": 10.7143
+          },
+          {
+            "id": "Junk Swamp 3",
+            "pct": 10.7143
+          }
+        ]
+      }
+    },
+    {
+      "id": "Swamp Bilewater Low",
+      "spotName": "Swamp Bilewater Low",
+      "mapZone": "SWAMP",
+      "mapZoneName": "Bilewater",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Mosquito Larva",
+            "pct": 36.3636
+          },
+          {
+            "id": "Swamp Worm",
+            "pct": 18.1818
+          },
+          {
+            "id": "Junk Swamp 1",
+            "pct": 10.9091
+          },
+          {
+            "id": "Junk Swamp 2",
+            "pct": 10.9091
+          },
+          {
+            "id": "Junk Swamp 3",
+            "pct": 10.9091
+          },
+          {
+            "id": "Mucklip",
+            "pct": 10.9091
+          },
+          {
+            "id": "Goldsack",
+            "pct": 1.8182
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Mosquito Larva",
+            "pct": 36.3636
+          },
+          {
+            "id": "Swamp Worm",
+            "pct": 18.1818
+          },
+          {
+            "id": "Junk Swamp 1",
+            "pct": 10.9091
+          },
+          {
+            "id": "Junk Swamp 2",
+            "pct": 10.9091
+          },
+          {
+            "id": "Junk Swamp 3",
+            "pct": 10.9091
+          },
+          {
+            "id": "Mucklip",
+            "pct": 10.9091
+          },
+          {
+            "id": "Goldsack",
+            "pct": 1.8182
+          }
+        ]
+      }
+    },
+    {
+      "id": "Swamp Bilewater Pens",
+      "spotName": "Swamp Bilewater Pens",
+      "mapZone": "DUSTPENS",
+      "mapZoneName": "Sinner\u2019s Road",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Muckbaby",
+            "pct": 62.5
+          },
+          {
+            "id": "Junk Swamp 1",
+            "pct": 12.5
+          },
+          {
+            "id": "Junk Swamp 2",
+            "pct": 12.5
+          },
+          {
+            "id": "Junk Swamp 3",
+            "pct": 12.5
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Muckbaby",
+            "pct": 62.5
+          },
+          {
+            "id": "Junk Swamp 1",
+            "pct": 12.5
+          },
+          {
+            "id": "Junk Swamp 2",
+            "pct": 12.5
+          },
+          {
+            "id": "Junk Swamp 3",
+            "pct": 12.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "Swamp Bilewater Pens Outer",
+      "spotName": "Swamp Bilewater Pens Outer",
+      "mapZone": "DUSTPENS",
+      "mapZoneName": "Sinner\u2019s Road",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Muckbaby",
+            "pct": 26.087
+          },
+          {
+            "id": "Swamp Worm",
+            "pct": 21.7391
+          },
+          {
+            "id": "Junk Swamp 1",
+            "pct": 13.0435
+          },
+          {
+            "id": "Junk Swamp 2",
+            "pct": 13.0435
+          },
+          {
+            "id": "Junk Swamp 3",
+            "pct": 13.0435
+          },
+          {
+            "id": "Mosquito Larva",
+            "pct": 13.0435
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Muckbaby",
+            "pct": 26.087
+          },
+          {
+            "id": "Swamp Worm",
+            "pct": 21.7391
+          },
+          {
+            "id": "Junk Swamp 1",
+            "pct": 13.0435
+          },
+          {
+            "id": "Junk Swamp 2",
+            "pct": 13.0435
+          },
+          {
+            "id": "Junk Swamp 3",
+            "pct": 13.0435
+          },
+          {
+            "id": "Mosquito Larva",
+            "pct": 13.0435
+          }
+        ]
+      }
+    },
+    {
+      "id": "Swamp Bilewater Weavehome",
+      "spotName": "Swamp Bilewater Weavehome",
+      "mapZone": "WEAVER_SHRINE",
+      "mapZoneName": "Weavenest Atla",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Servitor",
+            "pct": 34.4828
+          },
+          {
+            "id": "Mosquito Larva",
+            "pct": 27.5862
+          },
+          {
+            "id": "Swamp Worm",
+            "pct": 17.2414
+          },
+          {
+            "id": "Junk Swamp 1",
+            "pct": 6.8966
+          },
+          {
+            "id": "Junk Swamp 2",
+            "pct": 6.8966
+          },
+          {
+            "id": "Junk Swamp 3",
+            "pct": 6.8966
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Servitor",
+            "pct": 34.4828
+          },
+          {
+            "id": "Mosquito Larva",
+            "pct": 27.5862
+          },
+          {
+            "id": "Swamp Worm",
+            "pct": 17.2414
+          },
+          {
+            "id": "Junk Swamp 1",
+            "pct": 6.8966
+          },
+          {
+            "id": "Junk Swamp 2",
+            "pct": 6.8966
+          },
+          {
+            "id": "Junk Swamp 3",
+            "pct": 6.8966
+          }
+        ]
+      }
+    },
+    {
+      "id": "Swamp Bilewater Weavehome Salt",
+      "spotName": "Swamp Bilewater Weavehome Salt",
+      "mapZone": "WEAVER_SHRINE",
+      "mapZoneName": "Weavenest Atla",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Servitor",
+            "pct": 36.3636
+          },
+          {
+            "id": "Prawn Baby",
+            "pct": 22.7273
+          },
+          {
+            "id": "Sea Slug",
+            "pct": 22.7273
+          },
+          {
+            "id": "Junk Swamp 2",
+            "pct": 9.0909
+          },
+          {
+            "id": "Junk Swamp 3",
+            "pct": 9.0909
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Servitor",
+            "pct": 36.3636
+          },
+          {
+            "id": "Prawn Baby",
+            "pct": 22.7273
+          },
+          {
+            "id": "Sea Slug",
+            "pct": 22.7273
+          },
+          {
+            "id": "Junk Swamp 2",
+            "pct": 9.0909
+          },
+          {
+            "id": "Junk Swamp 3",
+            "pct": 9.0909
+          }
+        ]
+      }
+    },
+    {
+      "id": "Swamp Sinners High",
+      "spotName": "Swamp Sinners High",
+      "mapZone": "DUSTPENS",
+      "mapZoneName": "Sinner\u2019s Road",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Swamp Worm",
+            "pct": 29.4118
+          },
+          {
+            "id": "Mucklip",
+            "pct": 23.5294
+          },
+          {
+            "id": "Junk Swamp 1",
+            "pct": 14.7059
+          },
+          {
+            "id": "Junk Swamp 2",
+            "pct": 14.7059
+          },
+          {
+            "id": "Junk Swamp 3",
+            "pct": 14.7059
+          },
+          {
+            "id": "Scuttler",
+            "pct": 2.9412
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Swamp Worm",
+            "pct": 29.4118
+          },
+          {
+            "id": "Mucklip",
+            "pct": 23.5294
+          },
+          {
+            "id": "Junk Swamp 1",
+            "pct": 14.7059
+          },
+          {
+            "id": "Junk Swamp 2",
+            "pct": 14.7059
+          },
+          {
+            "id": "Junk Swamp 3",
+            "pct": 14.7059
+          },
+          {
+            "id": "Scuttler",
+            "pct": 2.9412
+          }
+        ]
+      }
+    },
+    {
+      "id": "Swamp Sinners Low",
+      "spotName": "Swamp Sinners Low",
+      "mapZone": "DUSTPENS",
+      "mapZoneName": "Sinner\u2019s Road",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Mucklip",
+            "pct": 30.303
+          },
+          {
+            "id": "Swamp Worm",
+            "pct": 18.1818
+          },
+          {
+            "id": "Junk Swamp 1",
+            "pct": 15.1515
+          },
+          {
+            "id": "Junk Swamp 2",
+            "pct": 15.1515
+          },
+          {
+            "id": "Junk Swamp 3",
+            "pct": 15.1515
+          },
+          {
+            "id": "Scuttler",
+            "pct": 6.0606
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Mucklip",
+            "pct": 30.303
+          },
+          {
+            "id": "Swamp Worm",
+            "pct": 18.1818
+          },
+          {
+            "id": "Junk Swamp 1",
+            "pct": 15.1515
+          },
+          {
+            "id": "Junk Swamp 2",
+            "pct": 15.1515
+          },
+          {
+            "id": "Junk Swamp 3",
+            "pct": 15.1515
+          },
+          {
+            "id": "Scuttler",
+            "pct": 6.0606
+          }
+        ]
+      }
+    },
+    {
+      "id": "Swamp Sinners Mid",
+      "spotName": "Swamp Sinners Mid",
+      "mapZone": "DUSTPENS",
+      "mapZoneName": "Sinner\u2019s Road",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Swamp Worm",
+            "pct": 35.7143
+          },
+          {
+            "id": "Mucklip",
+            "pct": 28.5714
+          },
+          {
+            "id": "Junk Swamp 1",
+            "pct": 10.7143
+          },
+          {
+            "id": "Junk Swamp 2",
+            "pct": 10.7143
+          },
+          {
+            "id": "Junk Swamp 3",
+            "pct": 10.7143
+          },
+          {
+            "id": "Scuttler",
+            "pct": 3.5714
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Swamp Worm",
+            "pct": 35.7143
+          },
+          {
+            "id": "Mucklip",
+            "pct": 28.5714
+          },
+          {
+            "id": "Junk Swamp 1",
+            "pct": 10.7143
+          },
+          {
+            "id": "Junk Swamp 2",
+            "pct": 10.7143
+          },
+          {
+            "id": "Junk Swamp 3",
+            "pct": 10.7143
+          },
+          {
+            "id": "Scuttler",
+            "pct": 3.5714
+          }
+        ]
+      }
+    },
+    {
+      "id": "White Lake",
+      "spotName": "White Lake",
+      "mapZone": "WHITELAKE",
+      "mapZoneName": "Pale Lake",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "White Flit",
+            "pct": 45.4545
+          },
+          {
+            "id": "Long Kite",
+            "pct": 22.7273
+          },
+          {
+            "id": "Redwing",
+            "pct": 22.7273
+          },
+          {
+            "id": "Junk Swamp 2",
+            "pct": 9.0909
+          }
+        ],
+        "Lava": [
+          {
+            "id": "White Flit",
+            "pct": 45.4545
+          },
+          {
+            "id": "Long Kite",
+            "pct": 22.7273
+          },
+          {
+            "id": "Redwing",
+            "pct": 22.7273
+          },
+          {
+            "id": "Junk Swamp 2",
+            "pct": 9.0909
+          }
+        ]
+      }
+    },
+    {
+      "id": "White Lake Descent",
+      "spotName": "White Lake Descent",
+      "mapZone": "WHITELAKE",
+      "mapZoneName": "Pale Lake",
+      "body": "water",
+      "tables": {
+        "Basic": [
+          {
+            "id": "Redwing",
+            "pct": 40.0
+          },
+          {
+            "id": "Long Kite",
+            "pct": 32.0
+          },
+          {
+            "id": "White Flit",
+            "pct": 20.0
+          },
+          {
+            "id": "Junk Swamp 2",
+            "pct": 8.0
+          }
+        ],
+        "Lava": [
+          {
+            "id": "Redwing",
+            "pct": 40.0
+          },
+          {
+            "id": "Long Kite",
+            "pct": 32.0
+          },
+          {
+            "id": "White Flit",
+            "pct": 20.0
+          },
+          {
+            "id": "Junk Swamp 2",
+            "pct": 8.0
+          }
+        ]
+      }
+    }
+  ]
+}

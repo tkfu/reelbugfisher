@@ -1,0 +1,2630 @@
+{
+  "pools": {
+    "Bay Blue Island": {
+      "total": 1,
+      "water": 1,
+      "lava": 0,
+      "scenes": [
+        "bay_island"
+      ],
+      "instances": [
+        {
+          "scene": "bay_island",
+          "go": "Surface Water Region (1)",
+          "kind": "water",
+          "x": 1397.9000000953674,
+          "y": 4.628133773803711
+        }
+      ]
+    },
+    "Bay Blue Island Basement": {
+      "total": 3,
+      "water": 3,
+      "lava": 0,
+      "scenes": [
+        "bay_island_basement",
+        "bay_island_basement_03"
+      ],
+      "instances": [
+        {
+          "scene": "bay_island_basement",
+          "go": "Surface Water Region (3)",
+          "kind": "water",
+          "x": 320.5,
+          "y": 5.1765594482421875
+        },
+        {
+          "scene": "bay_island_basement_03",
+          "go": "Surface Water Region (2)",
+          "kind": "water",
+          "x": -99.40777587890625,
+          "y": 5.1765594482421875
+        },
+        {
+          "scene": "bay_island_basement_03",
+          "go": "Surface Water Region (1)",
+          "kind": "water",
+          "x": 316.9922180175781,
+          "y": 5.1765594482421875
+        }
+      ]
+    },
+    "Bay Blue Island Left": {
+      "total": 1,
+      "water": 1,
+      "lava": 0,
+      "scenes": [
+        "bay_island"
+      ],
+      "instances": [
+        {
+          "scene": "bay_island",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": -313.6599974632263,
+          "y": 4.628133773803711
+        }
+      ]
+    },
+    "Bay Blue Island Right": {
+      "total": 1,
+      "water": 1,
+      "lava": 0,
+      "scenes": [
+        "bay_island"
+      ],
+      "instances": [
+        {
+          "scene": "bay_island",
+          "go": "Surface Water Region (2)",
+          "kind": "water",
+          "x": 290.50000619888306,
+          "y": 4.628133773803711
+        }
+      ]
+    },
+    "Bay Clam": {
+      "total": 1,
+      "water": 1,
+      "lava": 0,
+      "scenes": [
+        "bay_island_clam"
+      ],
+      "instances": [
+        {
+          "scene": "bay_island_clam",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 681.0800170898438,
+          "y": 4.628133773803711
+        }
+      ]
+    },
+    "Bay Fort": {
+      "total": 2,
+      "water": 2,
+      "lava": 0,
+      "scenes": [
+        "bay_fort_01",
+        "bay_fort_07"
+      ],
+      "instances": [
+        {
+          "scene": "bay_fort_01",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 681.0800170898438,
+          "y": 4.628133773803711
+        },
+        {
+          "scene": "bay_fort_07",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 681.0800170898438,
+          "y": 4.628133773803711
+        }
+      ]
+    },
+    "Bay Fort Inside": {
+      "total": 1,
+      "water": 1,
+      "lava": 0,
+      "scenes": [
+        "bay_fort_02"
+      ],
+      "instances": [
+        {
+          "scene": "bay_fort_02",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 34.20000076293945,
+          "y": 11.289999961853027
+        }
+      ]
+    },
+    "Bay Kelp Deep": {
+      "total": 1,
+      "water": 1,
+      "lava": 0,
+      "scenes": [
+        "bay_cave_10"
+      ],
+      "instances": [
+        {
+          "scene": "bay_cave_10",
+          "go": "Surface Water Region Normal",
+          "kind": "water",
+          "x": 42.790000915527344,
+          "y": 7.635000228881836
+        }
+      ]
+    },
+    "Bay Kelp Deep Boss": {
+      "total": 1,
+      "water": 1,
+      "lava": 0,
+      "scenes": [
+        "bay_cave_10"
+      ],
+      "instances": [
+        {
+          "scene": "bay_cave_10",
+          "go": "Surface Water Region Boss",
+          "kind": "water",
+          "x": 42.790000915527344,
+          "y": 7.635000228881836
+        }
+      ]
+    },
+    "Bay Kelp East": {
+      "total": 5,
+      "water": 5,
+      "lava": 0,
+      "scenes": [
+        "bay_cave_02",
+        "bay_cave_11"
+      ],
+      "instances": [
+        {
+          "scene": "bay_cave_02",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 124.5,
+          "y": 7.7299909591674805
+        },
+        {
+          "scene": "bay_cave_11",
+          "go": "Surface Water Region (5)",
+          "kind": "water",
+          "x": 67.55172729492188,
+          "y": 36.97999954223633
+        },
+        {
+          "scene": "bay_cave_11",
+          "go": "Surface Water Region (7)",
+          "kind": "water",
+          "x": 7.181732177734375,
+          "y": 29.799999237060547
+        },
+        {
+          "scene": "bay_cave_11",
+          "go": "Surface Water Region (6)",
+          "kind": "water",
+          "x": 100.3253173828125,
+          "y": 44.72999954223633
+        },
+        {
+          "scene": "bay_cave_11",
+          "go": "Surface Water Region (1)",
+          "kind": "water",
+          "x": 36.03173828125,
+          "y": 4.940000534057617
+        }
+      ]
+    },
+    "Bay Kelp Entrance": {
+      "total": 1,
+      "water": 1,
+      "lava": 0,
+      "scenes": [
+        "bay_cave_01"
+      ],
+      "instances": [
+        {
+          "scene": "bay_cave_01",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 15.38421630859375,
+          "y": 27.819177627563477
+        }
+      ]
+    },
+    "Bay Kelp Lower": {
+      "total": 7,
+      "water": 7,
+      "lava": 0,
+      "scenes": [
+        "bay_cave_07",
+        "bay_cave_12",
+        "bay_cave_sub"
+      ],
+      "instances": [
+        {
+          "scene": "bay_cave_07",
+          "go": "Surface Water Region (1)",
+          "kind": "water",
+          "x": 91.57379722595215,
+          "y": 4.08648681640625
+        },
+        {
+          "scene": "bay_cave_07",
+          "go": "Surface Water Region (1)",
+          "kind": "water",
+          "x": 120.04758644104004,
+          "y": 36.93999981880188
+        },
+        {
+          "scene": "bay_cave_12",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 30.579999923706055,
+          "y": 7.989999771118164
+        },
+        {
+          "scene": "bay_cave_12",
+          "go": "Surface Water Region (1)",
+          "kind": "water",
+          "x": 49.82899856567383,
+          "y": 56.4900016784668
+        },
+        {
+          "scene": "bay_cave_12",
+          "go": "Surface Water Region (3)",
+          "kind": "water",
+          "x": 6.5,
+          "y": 32.65999984741211
+        },
+        {
+          "scene": "bay_cave_12",
+          "go": "Surface Water Region (2)",
+          "kind": "water",
+          "x": 10.8100004196167,
+          "y": 98.0
+        },
+        {
+          "scene": "bay_cave_sub",
+          "go": "Surface Water Region (1)",
+          "kind": "water",
+          "x": 21.258108139038086,
+          "y": 8.546486377716064
+        }
+      ]
+    },
+    "Bay Kelp Upper": {
+      "total": 6,
+      "water": 6,
+      "lava": 0,
+      "scenes": [
+        "bay_cave_01",
+        "bay_cave_04",
+        "bay_cave_05"
+      ],
+      "instances": [
+        {
+          "scene": "bay_cave_01",
+          "go": "Surface Water Region (2)",
+          "kind": "water",
+          "x": 97.72874450683594,
+          "y": 26.61170196533203
+        },
+        {
+          "scene": "bay_cave_04",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 155.8800048828125,
+          "y": 1.4500000476837158
+        },
+        {
+          "scene": "bay_cave_05",
+          "go": "Surface Water Region (2)",
+          "kind": "water",
+          "x": 53.72999954223633,
+          "y": 23.860000610351562
+        },
+        {
+          "scene": "bay_cave_05",
+          "go": "Surface Water Region (3)",
+          "kind": "water",
+          "x": 20.1200008392334,
+          "y": 40.619998931884766
+        },
+        {
+          "scene": "bay_cave_05",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 84.91999816894531,
+          "y": 12.989999771118164
+        },
+        {
+          "scene": "bay_cave_05",
+          "go": "Surface Water Region (4)",
+          "kind": "water",
+          "x": 171.97000122070312,
+          "y": 21.170001983642578
+        }
+      ]
+    },
+    "Bay Kelp West": {
+      "total": 5,
+      "water": 5,
+      "lava": 0,
+      "scenes": [
+        "bay_cave_03",
+        "bay_cave_06",
+        "bay_cave_08"
+      ],
+      "instances": [
+        {
+          "scene": "bay_cave_03",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 133.61143493652344,
+          "y": 2.0900001525878906
+        },
+        {
+          "scene": "bay_cave_03",
+          "go": "Surface Water Region (1)",
+          "kind": "water",
+          "x": 59.49943542480469,
+          "y": 3.859999656677246
+        },
+        {
+          "scene": "bay_cave_06",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 26.22559928894043,
+          "y": 2.125237427651882
+        },
+        {
+          "scene": "bay_cave_08",
+          "go": "Surface Water Region (1)",
+          "kind": "water",
+          "x": 97.19821634881305,
+          "y": 11.60253381729126
+        },
+        {
+          "scene": "bay_cave_08",
+          "go": "Surface Water Region (1)",
+          "kind": "water",
+          "x": 0.3332218207410733,
+          "y": 11.60253381729126
+        }
+      ]
+    },
+    "Bay Left": {
+      "total": 4,
+      "water": 4,
+      "lava": 0,
+      "scenes": [
+        "bay_01",
+        "bay_03",
+        "bay_04"
+      ],
+      "instances": [
+        {
+          "scene": "bay_01",
+          "go": "Surface Water Region (1)",
+          "kind": "water",
+          "x": -2.700000047683716,
+          "y": 6.128133773803711
+        },
+        {
+          "scene": "bay_03",
+          "go": "Surface Water Region (1)",
+          "kind": "water",
+          "x": 17.209999084472656,
+          "y": 17.09000015258789
+        },
+        {
+          "scene": "bay_04",
+          "go": "Surface Water Region (1)",
+          "kind": "water",
+          "x": 164.69000244140625,
+          "y": 6.300000190734863
+        },
+        {
+          "scene": "bay_04",
+          "go": "Surface Water Region (2)",
+          "kind": "water",
+          "x": 241.55999755859375,
+          "y": 7.296000003814697
+        }
+      ]
+    },
+    "Bay Mansion": {
+      "total": 1,
+      "water": 1,
+      "lava": 0,
+      "scenes": [
+        "bay_mansion"
+      ],
+      "instances": [
+        {
+          "scene": "bay_mansion",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 681.0800170898438,
+          "y": 4.628133773803711
+        }
+      ]
+    },
+    "Bay Mansion Basement": {
+      "total": 2,
+      "water": 2,
+      "lava": 0,
+      "scenes": [
+        "bay_mansion_basement"
+      ],
+      "instances": [
+        {
+          "scene": "bay_mansion_basement",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 19.58155059814453,
+          "y": 15.802079439163208
+        },
+        {
+          "scene": "bay_mansion_basement",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 83.06575775146484,
+          "y": 15.802079439163208
+        }
+      ]
+    },
+    "Bay Open Sea": {
+      "total": 1,
+      "water": 1,
+      "lava": 0,
+      "scenes": [
+        "bay_open_sea"
+      ],
+      "instances": [
+        {
+          "scene": "bay_open_sea",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 681.0800170898438,
+          "y": 4.628133773803711
+        }
+      ]
+    },
+    "Bay Pillars": {
+      "total": 1,
+      "water": 1,
+      "lava": 0,
+      "scenes": [
+        "bay_island_pillars"
+      ],
+      "instances": [
+        {
+          "scene": "bay_island_pillars",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 698.980016708374,
+          "y": 5.228133797645569
+        }
+      ]
+    },
+    "Bay Raft": {
+      "total": 1,
+      "water": 1,
+      "lava": 0,
+      "scenes": [
+        "bay_raft"
+      ],
+      "instances": [
+        {
+          "scene": "bay_raft",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 681.0800170898438,
+          "y": 4.628133773803711
+        }
+      ]
+    },
+    "Bay Reef Left": {
+      "total": 1,
+      "water": 1,
+      "lava": 0,
+      "scenes": [
+        "bay_island_test"
+      ],
+      "instances": [
+        {
+          "scene": "bay_island_test",
+          "go": "Surface Water Region Left",
+          "kind": "water",
+          "x": -487.0,
+          "y": 4.628133773803711
+        }
+      ]
+    },
+    "Bay Reef Mid": {
+      "total": 1,
+      "water": 1,
+      "lava": 0,
+      "scenes": [
+        "bay_island_test"
+      ],
+      "instances": [
+        {
+          "scene": "bay_island_test",
+          "go": "Surface Water Region Mid",
+          "kind": "water",
+          "x": 472.29998779296875,
+          "y": 4.628133773803711
+        }
+      ]
+    },
+    "Bay Reef Right": {
+      "total": 1,
+      "water": 1,
+      "lava": 0,
+      "scenes": [
+        "bay_island_test"
+      ],
+      "instances": [
+        {
+          "scene": "bay_island_test",
+          "go": "Surface Water Region Right",
+          "kind": "water",
+          "x": 1560.0,
+          "y": 4.628133773803711
+        }
+      ]
+    },
+    "Bay Tavern": {
+      "total": 1,
+      "water": 1,
+      "lava": 0,
+      "scenes": [
+        "bay_island_tavern"
+      ],
+      "instances": [
+        {
+          "scene": "bay_island_tavern",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 681.0800170898438,
+          "y": 4.628133773803711
+        }
+      ]
+    },
+    "Bay Town": {
+      "total": 1,
+      "water": 1,
+      "lava": 0,
+      "scenes": [
+        "bay_01"
+      ],
+      "instances": [
+        {
+          "scene": "bay_01",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 911.1900024414062,
+          "y": 6.128133773803711
+        }
+      ]
+    },
+    "Bay Treasure Island": {
+      "total": 1,
+      "water": 1,
+      "lava": 0,
+      "scenes": [
+        "bay_treasure_island"
+      ],
+      "instances": [
+        {
+          "scene": "bay_treasure_island",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 681.0800170898438,
+          "y": 53.23813438415527
+        }
+      ]
+    },
+    "Bay Twins": {
+      "total": 1,
+      "water": 1,
+      "lava": 0,
+      "scenes": [
+        "bay_island_twins"
+      ],
+      "instances": [
+        {
+          "scene": "bay_island_twins",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 681.0800170898438,
+          "y": 4.628133773803711
+        }
+      ]
+    },
+    "Bonegrave": {
+      "total": 1,
+      "water": 1,
+      "lava": 0,
+      "scenes": [
+        "bonegrave"
+      ],
+      "instances": [
+        {
+          "scene": "bonegrave",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 263.6600036621094,
+          "y": 4.989999771118164
+        }
+      ]
+    },
+    "Citadel Fountain": {
+      "total": 3,
+      "water": 3,
+      "lava": 0,
+      "scenes": [
+        "under_07b"
+      ],
+      "instances": [
+        {
+          "scene": "under_07b",
+          "go": "Surface Water Region (3)",
+          "kind": "water",
+          "x": 86.68000030517578,
+          "y": 84.90000247955322
+        },
+        {
+          "scene": "under_07b",
+          "go": "Surface Water Region (1)",
+          "kind": "water",
+          "x": 86.68000030517578,
+          "y": 86.39000034332275
+        },
+        {
+          "scene": "under_07b",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 83.2300033569336,
+          "y": 81.20999908447266
+        }
+      ]
+    },
+    "Citadel Junk Only": {
+      "total": 3,
+      "water": 3,
+      "lava": 0,
+      "scenes": [
+        "hang_01",
+        "song_07"
+      ],
+      "instances": [
+        {
+          "scene": "hang_01",
+          "go": "Surface Water Region (2)",
+          "kind": "water",
+          "x": 55.84000015258789,
+          "y": 58.470001220703125
+        },
+        {
+          "scene": "hang_01",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 37.22999954223633,
+          "y": 9.300000190734863
+        },
+        {
+          "scene": "song_07",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 19.190000534057617,
+          "y": 1.8700000047683716
+        }
+      ]
+    },
+    "Citadel Spa": {
+      "total": 2,
+      "water": 2,
+      "lava": 0,
+      "scenes": [
+        "song_10"
+      ],
+      "instances": [
+        {
+          "scene": "song_10",
+          "go": "Surface Water Region (1)",
+          "kind": "water",
+          "x": 91.45999908447266,
+          "y": 49.83599853515625
+        },
+        {
+          "scene": "song_10",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 68.51000213623047,
+          "y": 49.83599853515625
+        }
+      ]
+    },
+    "Citadel Towers High": {
+      "total": 5,
+      "water": 5,
+      "lava": 0,
+      "scenes": [
+        "hang_09",
+        "hang_13"
+      ],
+      "instances": [
+        {
+          "scene": "hang_09",
+          "go": "Surface Water Region (1)",
+          "kind": "water",
+          "x": 90.63999938964844,
+          "y": 28.139999389648438
+        },
+        {
+          "scene": "hang_09",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 60.5,
+          "y": 13.220000267028809
+        },
+        {
+          "scene": "hang_13",
+          "go": "Surface Water Region (2)",
+          "kind": "water",
+          "x": 79.16999816894531,
+          "y": 19.6200008392334
+        },
+        {
+          "scene": "hang_13",
+          "go": "Surface Water Region (3)",
+          "kind": "water",
+          "x": 118.83000183105469,
+          "y": 52.81999969482422
+        },
+        {
+          "scene": "hang_13",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 14.598748207092285,
+          "y": 1.4900000095367432
+        }
+      ]
+    },
+    "Citadel Towers Low": {
+      "total": 4,
+      "water": 4,
+      "lava": 0,
+      "scenes": [
+        "hang_02",
+        "hang_03",
+        "hang_10"
+      ],
+      "instances": [
+        {
+          "scene": "hang_02",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 84.08000183105469,
+          "y": 22.829999923706055
+        },
+        {
+          "scene": "hang_02",
+          "go": "Surface Water Region (1)",
+          "kind": "water",
+          "x": 20.389999389648438,
+          "y": 2.509999990463257
+        },
+        {
+          "scene": "hang_03",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 18.850000381469727,
+          "y": 4.25
+        },
+        {
+          "scene": "hang_10",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 50.900001525878906,
+          "y": 4.28000020980835
+        }
+      ]
+    },
+    "Flea Spa": {
+      "total": 1,
+      "water": 1,
+      "lava": 0,
+      "scenes": [
+        "room_caravan_spa"
+      ],
+      "instances": [
+        {
+          "scene": "room_caravan_spa",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 17.399999618530273,
+          "y": 5.480000019073486
+        }
+      ]
+    },
+    "Greymoor Craw": {
+      "total": 2,
+      "water": 2,
+      "lava": 0,
+      "scenes": [
+        "greymoor_15",
+        "greymoor_15b"
+      ],
+      "instances": [
+        {
+          "scene": "greymoor_15",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 48.900001525878906,
+          "y": 6.96999979019165
+        },
+        {
+          "scene": "greymoor_15b",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 149.99253845214844,
+          "y": 7.019999980926514
+        }
+      ]
+    },
+    "Greymoor Craw Room": {
+      "total": 2,
+      "water": 2,
+      "lava": 0,
+      "scenes": [
+        "room_crowcourt_02"
+      ],
+      "instances": [
+        {
+          "scene": "room_crowcourt_02",
+          "go": "Surface Water Region (1)",
+          "kind": "water",
+          "x": 66.19999694824219,
+          "y": 71.87999725341797
+        },
+        {
+          "scene": "room_crowcourt_02",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": -13.90999984741211,
+          "y": 18.719999313354492
+        }
+      ]
+    },
+    "Greymoor High": {
+      "total": 5,
+      "water": 5,
+      "lava": 0,
+      "scenes": [
+        "greymoor_03",
+        "greymoor_12",
+        "greymoor_13",
+        "greymoor_24"
+      ],
+      "instances": [
+        {
+          "scene": "greymoor_03",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 32.7400016784668,
+          "y": 8.105999946594238
+        },
+        {
+          "scene": "greymoor_12",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 109.4000015258789,
+          "y": 3.450000047683716
+        },
+        {
+          "scene": "greymoor_13",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 120.44999694824219,
+          "y": 3.109999895095825
+        },
+        {
+          "scene": "greymoor_13",
+          "go": "Surface Water Region (1)",
+          "kind": "water",
+          "x": 66.79000091552734,
+          "y": 3.109999895095825
+        },
+        {
+          "scene": "greymoor_24",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 30.959999084472656,
+          "y": 9.600000381469727
+        }
+      ]
+    },
+    "Greymoor Low": {
+      "total": 3,
+      "water": 3,
+      "lava": 0,
+      "scenes": [
+        "greymoor_08",
+        "greymoor_16",
+        "greymoor_21"
+      ],
+      "instances": [
+        {
+          "scene": "greymoor_08",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 139.4499969482422,
+          "y": 1.8029999732971191
+        },
+        {
+          "scene": "greymoor_16",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 65.87000274658203,
+          "y": 4.869998931884766
+        },
+        {
+          "scene": "greymoor_21",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 43.77000045776367,
+          "y": 7.072999954223633
+        }
+      ]
+    },
+    "Greymoor Wisp": {
+      "total": 1,
+      "water": 1,
+      "lava": 0,
+      "scenes": [
+        "wisp_02"
+      ],
+      "instances": [
+        {
+          "scene": "wisp_02",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 124.41000366210938,
+          "y": 10.739999771118164
+        }
+      ]
+    },
+    "Lava": {
+      "total": 8,
+      "water": 0,
+      "lava": 8,
+      "scenes": [
+        "abyss_03",
+        "bone_east_lavachallenge",
+        "dock_03d",
+        "dock_05",
+        "dock_08",
+        "dock_09",
+        "weave_08"
+      ],
+      "instances": [
+        {
+          "scene": "abyss_03",
+          "go": "Lava Box",
+          "kind": "lava",
+          "x": 0.0,
+          "y": 61.869998931884766
+        },
+        {
+          "scene": "bone_east_lavachallenge",
+          "go": "Lava Box",
+          "kind": "lava",
+          "x": 32.36999988555908,
+          "y": 2.3500000834465027
+        },
+        {
+          "scene": "bone_east_lavachallenge",
+          "go": "Lava Box",
+          "kind": "lava",
+          "x": 17.5,
+          "y": 2.4499878883361816
+        },
+        {
+          "scene": "dock_03d",
+          "go": "Lava Box",
+          "kind": "lava",
+          "x": 79.5999984741211,
+          "y": 2.490000009536743
+        },
+        {
+          "scene": "dock_05",
+          "go": "Lava Box",
+          "kind": "lava",
+          "x": 133.5399932861328,
+          "y": 4.260000228881836
+        },
+        {
+          "scene": "dock_08",
+          "go": "Lava Box",
+          "kind": "lava",
+          "x": 97.19999694824219,
+          "y": 3.4100000858306885
+        },
+        {
+          "scene": "dock_09",
+          "go": "Lava Box",
+          "kind": "lava",
+          "x": 34.40999984741211,
+          "y": 6.119999885559082
+        },
+        {
+          "scene": "weave_08",
+          "go": "Lava Box",
+          "kind": "lava",
+          "x": 80.9000015258789,
+          "y": 4.800000190734863
+        }
+      ]
+    },
+    "Lava Cauldron": {
+      "total": 3,
+      "water": 0,
+      "lava": 3,
+      "scenes": [
+        "under_13",
+        "under_19",
+        "under_19b"
+      ],
+      "instances": [
+        {
+          "scene": "under_13",
+          "go": "Lava Box",
+          "kind": "lava",
+          "x": 31.849933624267578,
+          "y": 8.050000190734863
+        },
+        {
+          "scene": "under_19",
+          "go": "Lava Box (1)",
+          "kind": "lava",
+          "x": 68.27899932861328,
+          "y": 8.050000190734863
+        },
+        {
+          "scene": "under_19b",
+          "go": "Lava Box (1)",
+          "kind": "lava",
+          "x": 100.5,
+          "y": 5.119999885559082
+        }
+      ]
+    },
+    "Lava Cauldron Core": {
+      "total": 1,
+      "water": 0,
+      "lava": 1,
+      "scenes": [
+        "under_18"
+      ],
+      "instances": [
+        {
+          "scene": "under_18",
+          "go": "Lava Box",
+          "kind": "lava",
+          "x": 50.2599983215332,
+          "y": 9.390000343322754
+        }
+      ]
+    },
+    "Lava Dock High": {
+      "total": 2,
+      "water": 0,
+      "lava": 2,
+      "scenes": [
+        "bone_east_01",
+        "bone_east_12"
+      ],
+      "instances": [
+        {
+          "scene": "bone_east_01",
+          "go": "Lava Box",
+          "kind": "lava",
+          "x": 21.248933792114258,
+          "y": 3.8499999046325684
+        },
+        {
+          "scene": "bone_east_12",
+          "go": "Lava Box",
+          "kind": "lava",
+          "x": 97.19999694824219,
+          "y": 3.4100000858306885
+        }
+      ]
+    },
+    "Lava Dock Low": {
+      "total": 4,
+      "water": 0,
+      "lava": 4,
+      "scenes": [
+        "dock_11",
+        "dock_12",
+        "dock_13",
+        "dock_15"
+      ],
+      "instances": [
+        {
+          "scene": "dock_11",
+          "go": "Lava Box",
+          "kind": "lava",
+          "x": 40.40999984741211,
+          "y": 0.6299999952316284
+        },
+        {
+          "scene": "dock_12",
+          "go": "Lava Box",
+          "kind": "lava",
+          "x": 36.41468048095703,
+          "y": 18.610000610351562
+        },
+        {
+          "scene": "dock_13",
+          "go": "Lava Box",
+          "kind": "lava",
+          "x": 12.555390357971191,
+          "y": 2.6600000858306885
+        },
+        {
+          "scene": "dock_15",
+          "go": "Lava Box",
+          "kind": "lava",
+          "x": 14.869999885559082,
+          "y": 4.059999942779541
+        }
+      ]
+    },
+    "Lava Dock Mid": {
+      "total": 5,
+      "water": 0,
+      "lava": 5,
+      "scenes": [
+        "dock_02",
+        "dock_02b",
+        "dock_03c",
+        "dock_04",
+        "room_forge"
+      ],
+      "instances": [
+        {
+          "scene": "dock_02",
+          "go": "Lava Box",
+          "kind": "lava",
+          "x": 100.5,
+          "y": 2.490000009536743
+        },
+        {
+          "scene": "dock_02b",
+          "go": "Lava Box",
+          "kind": "lava",
+          "x": 45.5,
+          "y": 1.899999976158142
+        },
+        {
+          "scene": "dock_03c",
+          "go": "Lava Box",
+          "kind": "lava",
+          "x": 79.5999984741211,
+          "y": 2.302999973297119
+        },
+        {
+          "scene": "dock_04",
+          "go": "Lava Box",
+          "kind": "lava",
+          "x": 10.579999923706055,
+          "y": 3.75
+        },
+        {
+          "scene": "room_forge",
+          "go": "Lava Box",
+          "kind": "lava",
+          "x": 133.5399932861328,
+          "y": 5.0
+        }
+      ]
+    },
+    "Lava Fields Left": {
+      "total": 3,
+      "water": 0,
+      "lava": 3,
+      "scenes": [
+        "bone_east_02",
+        "bone_east_02b",
+        "bone_east_07"
+      ],
+      "instances": [
+        {
+          "scene": "bone_east_02",
+          "go": "Lava Box",
+          "kind": "lava",
+          "x": 69.10157012939453,
+          "y": 2.119999885559082
+        },
+        {
+          "scene": "bone_east_02b",
+          "go": "Lava Box",
+          "kind": "lava",
+          "x": 69.10157012939453,
+          "y": 1.6799999475479126
+        },
+        {
+          "scene": "bone_east_07",
+          "go": "Lava Box",
+          "kind": "lava",
+          "x": 18.97036361694336,
+          "y": 5.0
+        }
+      ]
+    },
+    "Lava Fields Right": {
+      "total": 3,
+      "water": 0,
+      "lava": 3,
+      "scenes": [
+        "bone_east_14",
+        "bone_east_14b"
+      ],
+      "instances": [
+        {
+          "scene": "bone_east_14",
+          "go": "Lava Box",
+          "kind": "lava",
+          "x": 144.6999969482422,
+          "y": 5.940000057220459
+        },
+        {
+          "scene": "bone_east_14b",
+          "go": "Lava Box",
+          "kind": "lava",
+          "x": 4.800000190734863,
+          "y": 5.119999885559082
+        },
+        {
+          "scene": "bone_east_14b",
+          "go": "Lava Box (1)",
+          "kind": "lava",
+          "x": 406.20001220703125,
+          "y": 5.119999885559082
+        }
+      ]
+    },
+    "Lava Fields_Mid": {
+      "total": 2,
+      "water": 0,
+      "lava": 2,
+      "scenes": [
+        "bone_east_08",
+        "bone_east_09"
+      ],
+      "instances": [
+        {
+          "scene": "bone_east_08",
+          "go": "Lava Box",
+          "kind": "lava",
+          "x": 62.70000076293945,
+          "y": 5.0
+        },
+        {
+          "scene": "bone_east_09",
+          "go": "Lava Box",
+          "kind": "lava",
+          "x": 39.05466079711914,
+          "y": 3.930000066757202
+        }
+      ]
+    },
+    "Lava Marrow Left": {
+      "total": 2,
+      "water": 0,
+      "lava": 2,
+      "scenes": [
+        "bone_02",
+        "bone_16"
+      ],
+      "instances": [
+        {
+          "scene": "bone_02",
+          "go": "Lava Box",
+          "kind": "lava",
+          "x": 65.44000244140625,
+          "y": 3.740000009536743
+        },
+        {
+          "scene": "bone_16",
+          "go": "Lava Box",
+          "kind": "lava",
+          "x": 62.279998779296875,
+          "y": 8.670000076293945
+        }
+      ]
+    },
+    "Lava Marrow Right": {
+      "total": 2,
+      "water": 0,
+      "lava": 2,
+      "scenes": [
+        "bone_09",
+        "dock_16"
+      ],
+      "instances": [
+        {
+          "scene": "bone_09",
+          "go": "Lava Box",
+          "kind": "lava",
+          "x": 80.5,
+          "y": 1.5
+        },
+        {
+          "scene": "dock_16",
+          "go": "Lava Box",
+          "kind": "lava",
+          "x": 32.006019592285156,
+          "y": 4.508832931518555
+        }
+      ]
+    },
+    "Lava Marrow Weave": {
+      "total": 1,
+      "water": 0,
+      "lava": 1,
+      "scenes": [
+        "weave_05b"
+      ],
+      "instances": [
+        {
+          "scene": "weave_05b",
+          "go": "Lava Box",
+          "kind": "lava",
+          "x": 203.83999633789062,
+          "y": 1.3200000524520874
+        }
+      ]
+    },
+    "Memorium Shellwood": {
+      "total": 3,
+      "water": 3,
+      "lava": 0,
+      "scenes": [
+        "arborium_05"
+      ],
+      "instances": [
+        {
+          "scene": "arborium_05",
+          "go": "Surface Water Region (1)",
+          "kind": "water",
+          "x": 23.479999542236328,
+          "y": 5.9493560791015625
+        },
+        {
+          "scene": "arborium_05",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 108.33999633789062,
+          "y": 5.944032192230225
+        },
+        {
+          "scene": "arborium_05",
+          "go": "Surface Water Region (2)",
+          "kind": "water",
+          "x": 48.75,
+          "y": 5.9493560791015625
+        }
+      ]
+    },
+    "Memorium Verdania": {
+      "total": 1,
+      "water": 1,
+      "lava": 0,
+      "scenes": [
+        "arborium_09"
+      ],
+      "instances": [
+        {
+          "scene": "arborium_09",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 53.099998474121094,
+          "y": 78.80000305175781
+        }
+      ]
+    },
+    "Moss": {
+      "total": 1,
+      "water": 1,
+      "lava": 0,
+      "scenes": [
+        "tut_02"
+      ],
+      "instances": [
+        {
+          "scene": "tut_02",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 36.75,
+          "y": 9.539999961853027
+        }
+      ]
+    },
+    "Moss Crawl": {
+      "total": 1,
+      "water": 1,
+      "lava": 0,
+      "scenes": [
+        "crawl_02"
+      ],
+      "instances": [
+        {
+          "scene": "crawl_02",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 11.744468688964844,
+          "y": 1.7400000095367432
+        }
+      ]
+    },
+    "Moss Weave": {
+      "total": 2,
+      "water": 2,
+      "lava": 0,
+      "scenes": [
+        "weave_11"
+      ],
+      "instances": [
+        {
+          "scene": "weave_11",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 15.609999656677246,
+          "y": 3.5
+        },
+        {
+          "scene": "weave_11",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 83.73800086975098,
+          "y": 2.9636945724487305
+        }
+      ]
+    },
+    "Moss Weave Low": {
+      "total": 4,
+      "water": 4,
+      "lava": 0,
+      "scenes": [
+        "weave_03",
+        "weave_07"
+      ],
+      "instances": [
+        {
+          "scene": "weave_03",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 47.77000045776367,
+          "y": 4.409999847412109
+        },
+        {
+          "scene": "weave_03",
+          "go": "Surface Water Region (1)",
+          "kind": "water",
+          "x": 234.99000549316406,
+          "y": 3.1600000858306885
+        },
+        {
+          "scene": "weave_03",
+          "go": "Surface Water Region (2)",
+          "kind": "water",
+          "x": 125.48999786376953,
+          "y": 1.3700000047683716
+        },
+        {
+          "scene": "weave_07",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 22.149999618530273,
+          "y": 101.94000244140625
+        }
+      ]
+    },
+    "No Reelbugs": {
+      "total": 2,
+      "water": 2,
+      "lava": 0,
+      "scenes": [
+        "belltown_room_spare",
+        "mosstown_02c"
+      ],
+      "instances": [
+        {
+          "scene": "belltown_room_spare",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 22.429999232292175,
+          "y": 12.843871772289276
+        },
+        {
+          "scene": "mosstown_02c",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 47.3184814453125,
+          "y": 4.229999542236328
+        }
+      ]
+    },
+    "Peak Core": {
+      "total": 1,
+      "water": 1,
+      "lava": 0,
+      "scenes": [
+        "peak_06"
+      ],
+      "instances": [
+        {
+          "scene": "peak_06",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 34.43000030517578,
+          "y": 3.4200000762939453
+        }
+      ]
+    },
+    "Peak High": {
+      "total": 1,
+      "water": 1,
+      "lava": 0,
+      "scenes": [
+        "peak_05e"
+      ],
+      "instances": [
+        {
+          "scene": "peak_05e",
+          "go": "Surface Water Region (2)",
+          "kind": "water",
+          "x": 104.22000122070312,
+          "y": 40.34700012207031
+        }
+      ]
+    },
+    "Peak Low": {
+      "total": 1,
+      "water": 1,
+      "lava": 0,
+      "scenes": [
+        "peak_02"
+      ],
+      "instances": [
+        {
+          "scene": "peak_02",
+          "go": "Surface Water Region (2)",
+          "kind": "water",
+          "x": 23.633999288082123,
+          "y": 4.577999114990234
+        }
+      ]
+    },
+    "Peak Mid": {
+      "total": 3,
+      "water": 3,
+      "lava": 0,
+      "scenes": [
+        "peak_04",
+        "peak_05c",
+        "peak_05e"
+      ],
+      "instances": [
+        {
+          "scene": "peak_04",
+          "go": "Surface Water Region (1)",
+          "kind": "water",
+          "x": 257.145628452301,
+          "y": 11.577999114990234
+        },
+        {
+          "scene": "peak_05c",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 235.30999755859375,
+          "y": 25.06999969482422
+        },
+        {
+          "scene": "peak_05e",
+          "go": "Surface Water Region (1)",
+          "kind": "water",
+          "x": 61.30583953857422,
+          "y": 4.3470001220703125
+        }
+      ]
+    },
+    "Shakra Master Cave": {
+      "total": 1,
+      "water": 1,
+      "lava": 0,
+      "scenes": [
+        "shadow_24"
+      ],
+      "instances": [
+        {
+          "scene": "shadow_24",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 278.29998779296875,
+          "y": 5.063000202178955
+        }
+      ]
+    },
+    "Shakra Master Cave Outer": {
+      "total": 2,
+      "water": 2,
+      "lava": 0,
+      "scenes": [
+        "shadow_24"
+      ],
+      "instances": [
+        {
+          "scene": "shadow_24",
+          "go": "Surface Water Region (1)",
+          "kind": "water",
+          "x": 188.05999755859375,
+          "y": 5.063000202178955
+        },
+        {
+          "scene": "shadow_24",
+          "go": "Surface Water Region (2)",
+          "kind": "water",
+          "x": 232.77000427246094,
+          "y": 10.979999542236328
+        }
+      ]
+    },
+    "Shellwood High": {
+      "total": 8,
+      "water": 8,
+      "lava": 0,
+      "scenes": [
+        "shellwood_11",
+        "shellwood_13",
+        "shellwood_14",
+        "shellwood_18",
+        "shellwood_19",
+        "shellwood_20",
+        "shellwood_26"
+      ],
+      "instances": [
+        {
+          "scene": "shellwood_11",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 73.5999984741211,
+          "y": 6.184000015258789
+        },
+        {
+          "scene": "shellwood_13",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 35.540000915527344,
+          "y": 2.75
+        },
+        {
+          "scene": "shellwood_14",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 22.34000015258789,
+          "y": 2.8399999141693115
+        },
+        {
+          "scene": "shellwood_18",
+          "go": "Surface Water Region (1)",
+          "kind": "water",
+          "x": 113.80999755859375,
+          "y": 5.773399353027344
+        },
+        {
+          "scene": "shellwood_19",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 35.81999969482422,
+          "y": 3.509999990463257
+        },
+        {
+          "scene": "shellwood_20",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 54.34000015258789,
+          "y": 5.619999885559082
+        },
+        {
+          "scene": "shellwood_26",
+          "go": "Surface Water Region (2)",
+          "kind": "water",
+          "x": 27.299999237060547,
+          "y": 96.87000274658203
+        },
+        {
+          "scene": "shellwood_26",
+          "go": "Surface Water Region (1)",
+          "kind": "water",
+          "x": 64.12999725341797,
+          "y": 55.95000076293945
+        }
+      ]
+    },
+    "Shellwood Low": {
+      "total": 4,
+      "water": 4,
+      "lava": 0,
+      "scenes": [
+        "shellwood_01",
+        "shellwood_02",
+        "shellwood_04b",
+        "shellwood_16"
+      ],
+      "instances": [
+        {
+          "scene": "shellwood_01",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 65.8499984741211,
+          "y": 2.8299999237060547
+        },
+        {
+          "scene": "shellwood_02",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 45.619998931884766,
+          "y": 3.609999895095825
+        },
+        {
+          "scene": "shellwood_04b",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 158.17999267578125,
+          "y": 2.4000000953674316
+        },
+        {
+          "scene": "shellwood_16",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 25.29736328125,
+          "y": 1.841954231262207
+        }
+      ]
+    },
+    "Shellwood Under": {
+      "total": 3,
+      "water": 3,
+      "lava": 0,
+      "scenes": [
+        "shellwood_25"
+      ],
+      "instances": [
+        {
+          "scene": "shellwood_25",
+          "go": "Surface Water Region (2)",
+          "kind": "water",
+          "x": 226.1699981689453,
+          "y": 8.779996871948242
+        },
+        {
+          "scene": "shellwood_25",
+          "go": "Surface Water Region (3)",
+          "kind": "water",
+          "x": 276.42999267578125,
+          "y": 8.9399995803833
+        },
+        {
+          "scene": "shellwood_25",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 106.66866302490234,
+          "y": 11.777999877929688
+        }
+      ]
+    },
+    "Slab": {
+      "total": 3,
+      "water": 3,
+      "lava": 0,
+      "scenes": [
+        "slab_03",
+        "slab_07",
+        "slab_12"
+      ],
+      "instances": [
+        {
+          "scene": "slab_03",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 14.239999771118164,
+          "y": 2.640000104904175
+        },
+        {
+          "scene": "slab_07",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 54.400001525878906,
+          "y": 3.930000066757202
+        },
+        {
+          "scene": "slab_12",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 28.760000228881836,
+          "y": 12.979999542236328
+        }
+      ]
+    },
+    "Sprintmaster Cave": {
+      "total": 1,
+      "water": 1,
+      "lava": 0,
+      "scenes": [
+        "sprintmaster_cave"
+      ],
+      "instances": [
+        {
+          "scene": "sprintmaster_cave",
+          "go": "Ankle Drip Region",
+          "kind": "water",
+          "x": 104.76918029785156,
+          "y": 8.470000267028809
+        }
+      ]
+    },
+    "Swamp Aqueduct High": {
+      "total": 3,
+      "water": 3,
+      "lava": 0,
+      "scenes": [
+        "aqueduct_01",
+        "aqueduct_05",
+        "aqueduct_06"
+      ],
+      "instances": [
+        {
+          "scene": "aqueduct_01",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 154.47822886220092,
+          "y": 2.438257151590733
+        },
+        {
+          "scene": "aqueduct_05",
+          "go": "Surface Water Region (1)",
+          "kind": "water",
+          "x": 28.440000534057617,
+          "y": 5.902705192565918
+        },
+        {
+          "scene": "aqueduct_06",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 125.79000091552734,
+          "y": 4.619999885559082
+        }
+      ]
+    },
+    "Swamp Aqueduct Low": {
+      "total": 3,
+      "water": 3,
+      "lava": 0,
+      "scenes": [
+        "aqueduct_03",
+        "aqueduct_04",
+        "aqueduct_08"
+      ],
+      "instances": [
+        {
+          "scene": "aqueduct_03",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 108.30000305175781,
+          "y": 2.438262939453125
+        },
+        {
+          "scene": "aqueduct_04",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 66.4000015258789,
+          "y": 7.960000038146973
+        },
+        {
+          "scene": "aqueduct_08",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 27.829999923706055,
+          "y": 1.399999976158142
+        }
+      ]
+    },
+    "Swamp Bilewater High": {
+      "total": 17,
+      "water": 17,
+      "lava": 0,
+      "scenes": [
+        "shadow_01",
+        "shadow_10",
+        "shadow_12",
+        "shadow_15",
+        "shadow_16",
+        "shadow_18",
+        "shadow_19",
+        "shadow_22"
+      ],
+      "instances": [
+        {
+          "scene": "shadow_01",
+          "go": "Surface Water Region (3)",
+          "kind": "water",
+          "x": 46.309967041015625,
+          "y": 2.8199996948242188
+        },
+        {
+          "scene": "shadow_10",
+          "go": "Surface Water Region (6)",
+          "kind": "water",
+          "x": 181.8699951171875,
+          "y": 1.9199999570846558
+        },
+        {
+          "scene": "shadow_10",
+          "go": "Surface Water Region (4)",
+          "kind": "water",
+          "x": 167.75,
+          "y": 25.200000762939453
+        },
+        {
+          "scene": "shadow_10",
+          "go": "Surface Water Region (2)",
+          "kind": "water",
+          "x": 125.69999694824219,
+          "y": 4.409999847412109
+        },
+        {
+          "scene": "shadow_10",
+          "go": "Surface Water Region (5)",
+          "kind": "water",
+          "x": 191.22999572753906,
+          "y": 42.380001068115234
+        },
+        {
+          "scene": "shadow_10",
+          "go": "Surface Water Region (7)",
+          "kind": "water",
+          "x": 101.9000015258789,
+          "y": 37.59000015258789
+        },
+        {
+          "scene": "shadow_10",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 41.95000076293945,
+          "y": 14.140000343322754
+        },
+        {
+          "scene": "shadow_10",
+          "go": "Surface Water Region (3)",
+          "kind": "water",
+          "x": 146.8000030517578,
+          "y": 1.9199999570846558
+        },
+        {
+          "scene": "shadow_10",
+          "go": "Surface Water Region (1)",
+          "kind": "water",
+          "x": 81.6500015258789,
+          "y": 4.409999847412109
+        },
+        {
+          "scene": "shadow_12",
+          "go": "Surface Water Region (8)",
+          "kind": "water",
+          "x": 104.98999786376953,
+          "y": 10.5600004196167
+        },
+        {
+          "scene": "shadow_12",
+          "go": "Surface Water Region (9)",
+          "kind": "water",
+          "x": 193.2899932861328,
+          "y": 5.170000076293945
+        },
+        {
+          "scene": "shadow_15",
+          "go": "Surface Water Region (3)",
+          "kind": "water",
+          "x": 32.5099983215332,
+          "y": 5.230000019073486
+        },
+        {
+          "scene": "shadow_16",
+          "go": "Surface Water Region (1)",
+          "kind": "water",
+          "x": 69.08000183105469,
+          "y": 6.130000114440918
+        },
+        {
+          "scene": "shadow_16",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 21.950441360473633,
+          "y": 3.130000114440918
+        },
+        {
+          "scene": "shadow_18",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 71.30000305175781,
+          "y": 7.900000095367432
+        },
+        {
+          "scene": "shadow_19",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 48.59000015258789,
+          "y": 5.480000019073486
+        },
+        {
+          "scene": "shadow_22",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 28.979999542236328,
+          "y": 5.150000095367432
+        }
+      ]
+    },
+    "Swamp Bilewater Junk Only": {
+      "total": 1,
+      "water": 1,
+      "lava": 0,
+      "scenes": [
+        "shadow_20"
+      ],
+      "instances": [
+        {
+          "scene": "shadow_20",
+          "go": "Surface Water Region - phantom undefeated",
+          "kind": "water",
+          "x": 7.059999942779541,
+          "y": 1.9780000448226929
+        }
+      ]
+    },
+    "Swamp Bilewater Low": {
+      "total": 27,
+      "water": 27,
+      "lava": 0,
+      "scenes": [
+        "bay_04",
+        "dust_09",
+        "shadow_02",
+        "shadow_03",
+        "shadow_04",
+        "shadow_04b",
+        "shadow_05",
+        "shadow_09",
+        "shadow_20",
+        "shadow_21",
+        "shadow_28"
+      ],
+      "instances": [
+        {
+          "scene": "bay_04",
+          "go": "Surface Water Region (4)",
+          "kind": "water",
+          "x": 25.950000762939453,
+          "y": 4.03000020980835
+        },
+        {
+          "scene": "bay_04",
+          "go": "Surface Water Region (3)",
+          "kind": "water",
+          "x": 99.72200012207031,
+          "y": 4.03000020980835
+        },
+        {
+          "scene": "dust_09",
+          "go": "Surface Water Region (1)",
+          "kind": "water",
+          "x": 23.760000228881836,
+          "y": 31.260000228881836
+        },
+        {
+          "scene": "dust_09",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 109.08000183105469,
+          "y": 4.119999885559082
+        },
+        {
+          "scene": "shadow_02",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 38.58000183105469,
+          "y": 20.863000869750977
+        },
+        {
+          "scene": "shadow_03",
+          "go": "Surface Water Region (1)",
+          "kind": "water",
+          "x": 47.209999084472656,
+          "y": 10.020000457763672
+        },
+        {
+          "scene": "shadow_03",
+          "go": "Surface Water Region (3)",
+          "kind": "water",
+          "x": 55.380001068115234,
+          "y": 29.020000457763672
+        },
+        {
+          "scene": "shadow_03",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 17.40999984741211,
+          "y": 15.079999923706055
+        },
+        {
+          "scene": "shadow_03",
+          "go": "Surface Water Region (2)",
+          "kind": "water",
+          "x": 90.11000061035156,
+          "y": 6.940000057220459
+        },
+        {
+          "scene": "shadow_04",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 35.00129567357362,
+          "y": 4.120002449398271
+        },
+        {
+          "scene": "shadow_04b",
+          "go": "Surface Water Region (1)",
+          "kind": "water",
+          "x": 78.18875312805176,
+          "y": 59.5028076171875
+        },
+        {
+          "scene": "shadow_04b",
+          "go": "Surface Water Region (2)",
+          "kind": "water",
+          "x": 106.81075286865234,
+          "y": 49.55610656738281
+        },
+        {
+          "scene": "shadow_04b",
+          "go": "Surface Water Region (3)",
+          "kind": "water",
+          "x": 164.6787567138672,
+          "y": 49.55610656738281
+        },
+        {
+          "scene": "shadow_05",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 56.784454345703125,
+          "y": 2.90000057220459
+        },
+        {
+          "scene": "shadow_05",
+          "go": "Surface Water Region (3)",
+          "kind": "water",
+          "x": 187.92999267578125,
+          "y": 32.30000305175781
+        },
+        {
+          "scene": "shadow_05",
+          "go": "Surface Water Region (1)",
+          "kind": "water",
+          "x": 96.57445526123047,
+          "y": 10.819999694824219
+        },
+        {
+          "scene": "shadow_05",
+          "go": "Surface Water Region (2)",
+          "kind": "water",
+          "x": 144.67445373535156,
+          "y": 10.819999694824219
+        },
+        {
+          "scene": "shadow_09",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 104.5,
+          "y": 51.150001525878906
+        },
+        {
+          "scene": "shadow_20",
+          "go": "Surface Water Region (3)",
+          "kind": "water",
+          "x": 212.22000122070312,
+          "y": 7.298999786376953
+        },
+        {
+          "scene": "shadow_20",
+          "go": "Surface Water Region (1)",
+          "kind": "water",
+          "x": 115.86000061035156,
+          "y": 26.510000228881836
+        },
+        {
+          "scene": "shadow_20",
+          "go": "Surface Water Region (4)",
+          "kind": "water",
+          "x": 186.77999877929688,
+          "y": 46.34000015258789
+        },
+        {
+          "scene": "shadow_20",
+          "go": "Surface Water Region - phantom defeated",
+          "kind": "water",
+          "x": 7.059999942779541,
+          "y": 1.9780000448226929
+        },
+        {
+          "scene": "shadow_20",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 62.439998626708984,
+          "y": 2.0199999809265137
+        },
+        {
+          "scene": "shadow_20",
+          "go": "Surface Water Region (2)",
+          "kind": "water",
+          "x": 157.25,
+          "y": 26.47800064086914
+        },
+        {
+          "scene": "shadow_21",
+          "go": "Surface Water Region (1)",
+          "kind": "water",
+          "x": 73.2300033569336,
+          "y": 1.5000076293945312
+        },
+        {
+          "scene": "shadow_21",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 14.128560066223145,
+          "y": 1.826632022857666
+        },
+        {
+          "scene": "shadow_28",
+          "go": "Surface Water Region (3)",
+          "kind": "water",
+          "x": 53.78113955259323,
+          "y": 2.9200000762939453
+        }
+      ]
+    },
+    "Swamp Bilewater Pens": {
+      "total": 2,
+      "water": 2,
+      "lava": 0,
+      "scenes": [
+        "shadow_13"
+      ],
+      "instances": [
+        {
+          "scene": "shadow_13",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 152.5,
+          "y": 14.270000457763672
+        },
+        {
+          "scene": "shadow_13",
+          "go": "Surface Water Region (1)",
+          "kind": "water",
+          "x": 265.1000061035156,
+          "y": 38.459999084472656
+        }
+      ]
+    },
+    "Swamp Bilewater Pens Outer": {
+      "total": 5,
+      "water": 5,
+      "lava": 0,
+      "scenes": [
+        "bay_06",
+        "shadow_08",
+        "shadow_11",
+        "shadow_27"
+      ],
+      "instances": [
+        {
+          "scene": "bay_06",
+          "go": "Surface Water Region (1)",
+          "kind": "water",
+          "x": 47.712196350097656,
+          "y": 6.90736722946167
+        },
+        {
+          "scene": "shadow_08",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 80.54499816894531,
+          "y": 2.619999885559082
+        },
+        {
+          "scene": "shadow_11",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 16.1299991607666,
+          "y": 5.360000133514404
+        },
+        {
+          "scene": "shadow_27",
+          "go": "Surface Water Region (2)",
+          "kind": "water",
+          "x": 181.80999755859375,
+          "y": 6.349999904632568
+        },
+        {
+          "scene": "shadow_27",
+          "go": "Surface Water Region (1)",
+          "kind": "water",
+          "x": 90.5199966430664,
+          "y": 6.349999904632568
+        }
+      ]
+    },
+    "Swamp Bilewater Weavehome": {
+      "total": 1,
+      "water": 1,
+      "lava": 0,
+      "scenes": [
+        "shadow_weavehome"
+      ],
+      "instances": [
+        {
+          "scene": "shadow_weavehome",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 73.19999694824219,
+          "y": 35.150001525878906
+        }
+      ]
+    },
+    "Swamp Bilewater Weavehome Salt": {
+      "total": 1,
+      "water": 1,
+      "lava": 0,
+      "scenes": [
+        "shadow_weavehome"
+      ],
+      "instances": [
+        {
+          "scene": "shadow_weavehome",
+          "go": "Surface Water Region (1)",
+          "kind": "water",
+          "x": 167.52000427246094,
+          "y": 35.02000045776367
+        }
+      ]
+    },
+    "Swamp Sinners High": {
+      "total": 4,
+      "water": 4,
+      "lava": 0,
+      "scenes": [
+        "dust_05",
+        "dust_06",
+        "wisp_07"
+      ],
+      "instances": [
+        {
+          "scene": "dust_05",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 82.5,
+          "y": 2.7300000190734863
+        },
+        {
+          "scene": "dust_05",
+          "go": "Surface Water Region (2)",
+          "kind": "water",
+          "x": 342.7699890136719,
+          "y": 9.460000038146973
+        },
+        {
+          "scene": "dust_06",
+          "go": "Surface Water Region (1)",
+          "kind": "water",
+          "x": 16.600000381469727,
+          "y": 9.760000228881836
+        },
+        {
+          "scene": "wisp_07",
+          "go": "Surface Water Region (1)",
+          "kind": "water",
+          "x": 260.69000244140625,
+          "y": 3.859999895095825
+        }
+      ]
+    },
+    "Swamp Sinners Low": {
+      "total": 3,
+      "water": 3,
+      "lava": 0,
+      "scenes": [
+        "dust_02",
+        "dust_11",
+        "dust_barb"
+      ],
+      "instances": [
+        {
+          "scene": "dust_02",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 17.6079158782959,
+          "y": 2.200000047683716
+        },
+        {
+          "scene": "dust_11",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 32.97999954223633,
+          "y": 11.359999656677246
+        },
+        {
+          "scene": "dust_barb",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 17.6079158782959,
+          "y": 2.299999952316284
+        }
+      ]
+    },
+    "Swamp Sinners Mid": {
+      "total": 5,
+      "water": 5,
+      "lava": 0,
+      "scenes": [
+        "dust_04",
+        "dust_10"
+      ],
+      "instances": [
+        {
+          "scene": "dust_04",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 18.93000030517578,
+          "y": 19.25
+        },
+        {
+          "scene": "dust_04",
+          "go": "Surface Water Region (1)",
+          "kind": "water",
+          "x": 59.060001373291016,
+          "y": 21.81999969482422
+        },
+        {
+          "scene": "dust_10",
+          "go": "Surface Water Region (1)",
+          "kind": "water",
+          "x": 145.58999633789062,
+          "y": 35.63999938964844
+        },
+        {
+          "scene": "dust_10",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 111.68000030517578,
+          "y": 8.130000114440918
+        },
+        {
+          "scene": "dust_10",
+          "go": "Surface Water Region (2)",
+          "kind": "water",
+          "x": 110.06999969482422,
+          "y": 41.13999938964844
+        }
+      ]
+    },
+    "White Lake": {
+      "total": 2,
+      "water": 2,
+      "lava": 0,
+      "scenes": [
+        "aqueduct_05",
+        "aqueduct_05_festival"
+      ],
+      "instances": [
+        {
+          "scene": "aqueduct_05",
+          "go": "Surface Water Region NoFleaGames",
+          "kind": "water",
+          "x": 271.0399703979492,
+          "y": 5.081584930419922
+        },
+        {
+          "scene": "aqueduct_05_festival",
+          "go": "Surface Water Region NotPlaying",
+          "kind": "water",
+          "x": 271.03997802734375,
+          "y": 5.081584930419922
+        }
+      ]
+    },
+    "White Lake Descent": {
+      "total": 6,
+      "water": 6,
+      "lava": 0,
+      "scenes": [
+        "bay_05"
+      ],
+      "instances": [
+        {
+          "scene": "bay_05",
+          "go": "Surface Water Region (1)",
+          "kind": "water",
+          "x": 76.45999908447266,
+          "y": 84.58999633789062
+        },
+        {
+          "scene": "bay_05",
+          "go": "Surface Water Region (4)",
+          "kind": "water",
+          "x": 60.93000030517578,
+          "y": 55.439998626708984
+        },
+        {
+          "scene": "bay_05",
+          "go": "Surface Water Region",
+          "kind": "water",
+          "x": 36.84000015258789,
+          "y": 117.12000274658203
+        },
+        {
+          "scene": "bay_05",
+          "go": "Surface Water Region (2)",
+          "kind": "water",
+          "x": 32.119998931884766,
+          "y": 58.30000305175781
+        },
+        {
+          "scene": "bay_05",
+          "go": "Surface Water Region (5)",
+          "kind": "water",
+          "x": 107.91000366210938,
+          "y": 55.93000030517578
+        },
+        {
+          "scene": "bay_05",
+          "go": "Surface Water Region (3)",
+          "kind": "water",
+          "x": 7.570000171661377,
+          "y": 53.05000305175781
+        }
+      ]
+    }
+  },
+  "instanceCount": 261,
+  "unmappedScenes": [
+    "abyss_09"
+  ],
+  "notes": [
+    "abyss_09 (Abyss lava ascent) excluded \u2014 not shown on the pause map"
+  ]
+}
