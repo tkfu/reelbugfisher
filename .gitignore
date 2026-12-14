@@ -1,0 +1,9 @@
+node_modules
+dist
+.DS_Store
+*.local
+.vite
+scripts/.cache
+scripts/__pycache__
+__pycache__/
+*.pyc

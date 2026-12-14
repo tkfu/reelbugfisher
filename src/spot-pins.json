@@ -1,0 +1,1157 @@
+{
+  "spots": [
+    {
+      "id": "bay-blue-island-basement-1",
+      "pool": "Bay Blue Island Basement",
+      "lng": -0.23168744,
+      "lat": 0.75737289
+    },
+    {
+      "id": "bay-blue-island-basement-2",
+      "pool": "Bay Blue Island Basement",
+      "lng": -0.26403007,
+      "lat": 0.75737289
+    },
+    {
+      "id": "bay-blue-island-basement-3",
+      "pool": "Bay Blue Island Basement",
+      "lng": -0.24697439,
+      "lat": 0.75749922
+    },
+    {
+      "id": "bay-blue-island-left-1",
+      "pool": "Bay Blue Island Left",
+      "lng": -0.23618462,
+      "lat": 0.80348386
+    },
+    {
+      "id": "bay-blue-island-right-1",
+      "pool": "Bay Blue Island Right",
+      "lng": -0.19172068,
+      "lat": 0.80348386
+    },
+    {
+      "id": "bay-clam-1",
+      "pool": "Bay Clam",
+      "lng": -0.38934376,
+      "lat": 0.70660043
+    },
+    {
+      "id": "bay-fort-1",
+      "pool": "Bay Fort",
+      "lng": -0.22536408,
+      "lat": 0.67279368
+    },
+    {
+      "id": "bay-fort-2",
+      "pool": "Bay Fort",
+      "lng": -0.17644849,
+      "lat": 0.67314093
+    },
+    {
+      "id": "bay-fort-inside-1",
+      "pool": "Bay Fort Inside",
+      "lng": -0.20536553,
+      "lat": 0.67287951
+    },
+    {
+      "id": "bay-kelp-deep-1",
+      "pool": "Bay Kelp Deep",
+      "lng": -0.37070398904259605,
+      "lat": 0.757566686553659
+    },
+    {
+      "id": "bay-kelp-east-1",
+      "pool": "Bay Kelp East",
+      "lng": -0.3325574368359412,
+      "lat": 0.8043118110255136
+    },
+    {
+      "id": "bay-kelp-east-4",
+      "pool": "Bay Kelp East",
+      "lng": -0.29541750439642556,
+      "lat": 0.8145870565955136
+    },
+    {
+      "id": "bay-kelp-east-5",
+      "pool": "Bay Kelp East",
+      "lng": -0.30730853106871336,
+      "lat": 0.8073942213609513
+    },
+    {
+      "id": "bay-kelp-entrance-1",
+      "pool": "Bay Kelp Entrance",
+      "lng": -0.41410133,
+      "lat": 0.82614073
+    },
+    {
+      "id": "bay-kelp-lower-1",
+      "pool": "Bay Kelp Lower",
+      "lng": -0.32903433370620405,
+      "lat": 0.7833220030158117
+    },
+    {
+      "id": "bay-kelp-lower-2",
+      "pool": "Bay Kelp Lower",
+      "lng": -0.32228171937276784,
+      "lat": 0.7893400707320382
+    },
+    {
+      "id": "bay-kelp-lower-3",
+      "pool": "Bay Kelp Lower",
+      "lng": -0.34887505,
+      "lat": 0.77284593
+    },
+    {
+      "id": "bay-kelp-lower-4",
+      "pool": "Bay Kelp Lower",
+      "lng": -0.34723703321282073,
+      "lat": 0.7821477448910201
+    },
+    {
+      "id": "bay-kelp-upper-1",
+      "pool": "Bay Kelp Upper",
+      "lng": -0.4008929,
+      "lat": 0.82599759
+    },
+    {
+      "id": "bay-kelp-upper-2",
+      "pool": "Bay Kelp Upper",
+      "lng": -0.36353138519092454,
+      "lat": 0.7963856023526148
+    },
+    {
+      "id": "bay-kelp-upper-3",
+      "pool": "Bay Kelp Upper",
+      "lng": -0.38290845240862836,
+      "lat": 0.8081281282392325
+    },
+    {
+      "id": "bay-kelp-upper-4",
+      "pool": "Bay Kelp Upper",
+      "lng": -0.38936747481372436,
+      "lat": 0.8117976606401385
+    },
+    {
+      "id": "bay-kelp-upper-5",
+      "pool": "Bay Kelp Upper",
+      "lng": -0.3763026340392912,
+      "lat": 0.8060731886456693
+    },
+    {
+      "id": "bay-kelp-upper-6",
+      "pool": "Bay Kelp Upper",
+      "lng": -0.36030187398836233,
+      "lat": 0.8076877841279355
+    },
+    {
+      "id": "bay-kelp-west-1",
+      "pool": "Bay Kelp West",
+      "lng": -0.41549407984112463,
+      "lat": 0.7919835807044677
+    },
+    {
+      "id": "bay-kelp-west-2",
+      "pool": "Bay Kelp West",
+      "lng": -0.42855892061669465,
+      "lat": 0.7916900168143712
+    },
+    {
+      "id": "bay-kelp-west-3",
+      "pool": "Bay Kelp West",
+      "lng": -0.40037409557410797,
+      "lat": 0.7919835807044677
+    },
+    {
+      "id": "bay-kelp-west-4",
+      "pool": "Bay Kelp West",
+      "lng": -0.44789019,
+      "lat": 0.79024067
+    },
+    {
+      "id": "bay-kelp-west-5",
+      "pool": "Bay Kelp West",
+      "lng": -0.46552278,
+      "lat": 0.79027372
+    },
+    {
+      "id": "bay-left-1",
+      "pool": "Bay Left",
+      "lng": -0.52705599,
+      "lat": 0.68655337
+    },
+    {
+      "id": "bay-left-2",
+      "pool": "Bay Left",
+      "lng": -0.53690484,
+      "lat": 0.68763972
+    },
+    {
+      "id": "bay-left-3",
+      "pool": "Bay Left",
+      "lng": -0.56595801,
+      "lat": 0.69679226
+    },
+    {
+      "id": "bay-left-4",
+      "pool": "Bay Left",
+      "lng": -0.55246995,
+      "lat": 0.69695019
+    },
+    {
+      "id": "bay-mansion-1",
+      "pool": "Bay Mansion",
+      "lng": -0.44999879,
+      "lat": 0.71633795
+    },
+    {
+      "id": "bay-mansion-basement-2",
+      "pool": "Bay Mansion Basement",
+      "lng": -0.44536394,
+      "lat": 0.70715477
+    },
+    {
+      "id": "bay-pillars-1",
+      "pool": "Bay Pillars",
+      "lng": -0.3289,
+      "lat": 0.71208
+    },
+    {
+      "id": "bay-reef-left-1",
+      "pool": "Bay Reef Left",
+      "lng": -0.45566558,
+      "lat": 0.68019426
+    },
+    {
+      "id": "bay-reef-mid-1",
+      "pool": "Bay Reef Mid",
+      "lng": -0.41691895,
+      "lat": 0.68006075
+    },
+    {
+      "id": "bay-reef-right-1",
+      "pool": "Bay Reef Right",
+      "lng": -0.36518622,
+      "lat": 0.67986161
+    },
+    {
+      "id": "bay-tavern-1",
+      "pool": "Bay Tavern",
+      "lng": -0.29304232,
+      "lat": 0.72577441
+    },
+    {
+      "id": "bay-town-1",
+      "pool": "Bay Town",
+      "lng": -0.50572069,
+      "lat": 0.6861431
+    },
+    {
+      "id": "bay-twins-1",
+      "pool": "Bay Twins",
+      "lng": -0.26995629,
+      "lat": 0.69532508
+    },
+    {
+      "id": "bonegrave-1",
+      "pool": "Bonegrave",
+      "lng": -0.96448286,
+      "lat": 0.55490592
+    },
+    {
+      "id": "citadel-fountain-3",
+      "pool": "Citadel Fountain",
+      "lng": -0.803180950892795,
+      "lat": 0.7107566067794977
+    },
+    {
+      "id": "citadel-junk-only-2",
+      "pool": "Citadel Junk Only",
+      "lng": -0.8141227304246001,
+      "lat": 0.7670363239452485
+    },
+    {
+      "id": "citadel-junk-only-3",
+      "pool": "Citadel Junk Only",
+      "lng": -0.787817257638352,
+      "lat": 0.734013232475931
+    },
+    {
+      "id": "citadel-spa-1",
+      "pool": "Citadel Spa",
+      "lng": -0.7964344245945654,
+      "lat": 0.7402854966260008
+    },
+    {
+      "id": "citadel-spa-2",
+      "pool": "Citadel Spa",
+      "lng": -0.8001289363349997,
+      "lat": 0.7402854966260008
+    },
+    {
+      "id": "citadel-towers-high-1",
+      "pool": "Citadel Towers High",
+      "lng": -0.7755659836522568,
+      "lat": 0.79030716586918
+    },
+    {
+      "id": "citadel-towers-high-3",
+      "pool": "Citadel Towers High",
+      "lng": -0.7729607980591595,
+      "lat": 0.8017688761486141
+    },
+    {
+      "id": "citadel-towers-high-5",
+      "pool": "Citadel Towers High",
+      "lng": -0.7809500338770476,
+      "lat": 0.7963853495298849
+    },
+    {
+      "id": "citadel-towers-low-1",
+      "pool": "Citadel Towers Low",
+      "lng": -0.8019651976590865,
+      "lat": 0.7833606593683982
+    },
+    {
+      "id": "citadel-towers-low-3",
+      "pool": "Citadel Towers Low",
+      "lng": -0.7896339858522197,
+      "lat": 0.7817976938149513
+    },
+    {
+      "id": "citadel-towers-low-4",
+      "pool": "Citadel Towers Low",
+      "lng": -0.7786922063639565,
+      "lat": 0.7821450195433499
+    },
+    {
+      "id": "greymoor-craw-1",
+      "pool": "Greymoor Craw",
+      "lng": -0.6052874456794655,
+      "lat": 0.6224542351827296
+    },
+    {
+      "id": "greymoor-craw-2",
+      "pool": "Greymoor Craw",
+      "lng": -0.5828992061093174,
+      "lat": 0.6227329105127382
+    },
+    {
+      "id": "greymoor-high-1",
+      "pool": "Greymoor High",
+      "lng": -0.7015307221814737,
+      "lat": 0.6258912297969061
+    },
+    {
+      "id": "greymoor-high-2",
+      "pool": "Greymoor High",
+      "lng": -0.6649292019382074,
+      "lat": 0.6308144884502838
+    },
+    {
+      "id": "greymoor-high-3",
+      "pool": "Greymoor High",
+      "lng": -0.6613991060748106,
+      "lat": 0.6260770132029592
+    },
+    {
+      "id": "greymoor-high-4",
+      "pool": "Greymoor High",
+      "lng": -0.6734757498194028,
+      "lat": 0.6254267711686623
+    },
+    {
+      "id": "greymoor-low-1",
+      "pool": "Greymoor Low",
+      "lng": -0.74394072,
+      "lat": 0.61003043
+    },
+    {
+      "id": "greymoor-low-2",
+      "pool": "Greymoor Low",
+      "lng": -0.72900618,
+      "lat": 0.60694069
+    },
+    {
+      "id": "greymoor-wisp-1",
+      "pool": "Greymoor Wisp",
+      "lng": -0.7604386122938536,
+      "lat": 0.6526606068171645
+    },
+    {
+      "id": "lava-cauldron-1",
+      "pool": "Lava Cauldron",
+      "lng": -0.748964690676388,
+      "lat": 0.6753192091858438
+    },
+    {
+      "id": "lava-cauldron-2",
+      "pool": "Lava Cauldron",
+      "lng": -0.7319441448033217,
+      "lat": 0.6746245412342944
+    },
+    {
+      "id": "lava-cauldron-3",
+      "pool": "Lava Cauldron",
+      "lng": -0.7249969832226668,
+      "lat": 0.6793135479822752
+    },
+    {
+      "id": "lava-cauldron-core-1",
+      "pool": "Lava Cauldron Core",
+      "lng": -0.73139686,
+      "lat": 0.68430529
+    },
+    {
+      "id": "lava-dock-high-1",
+      "pool": "Lava Dock High",
+      "lng": -0.739448311444022,
+      "lat": 0.5539749202443573
+    },
+    {
+      "id": "lava-dock-high-2",
+      "pool": "Lava Dock High",
+      "lng": -0.7210000743045555,
+      "lat": 0.5541312539266272
+    },
+    {
+      "id": "lava-dock-low-1",
+      "pool": "Lava Dock Low",
+      "lng": -0.7149027756220789,
+      "lat": 0.5103576658020188
+    },
+    {
+      "id": "lava-dock-low-2",
+      "pool": "Lava Dock Low",
+      "lng": -0.6944221055780133,
+      "lat": 0.5180180659537399
+    },
+    {
+      "id": "lava-dock-low-3",
+      "pool": "Lava Dock Low",
+      "lng": -0.7346017407029706,
+      "lat": 0.5136406955639501
+    },
+    {
+      "id": "lava-dock-low-4",
+      "pool": "Lava Dock Low",
+      "lng": -0.7288171239729877,
+      "lat": 0.519112408080332
+    },
+    {
+      "id": "lava-dock-mid-1",
+      "pool": "Lava Dock Mid",
+      "lng": -0.6868133,
+      "lat": 0.53307565
+    },
+    {
+      "id": "lava-dock-mid-2",
+      "pool": "Lava Dock Mid",
+      "lng": -0.67475338,
+      "lat": 0.53248173
+    },
+    {
+      "id": "lava-dock-mid-3",
+      "pool": "Lava Dock Mid",
+      "lng": -0.65214078,
+      "lat": 0.53282673
+    },
+    {
+      "id": "lava-dock-mid-4",
+      "pool": "Lava Dock Mid",
+      "lng": -0.73286769,
+      "lat": 0.528501
+    },
+    {
+      "id": "lava-dock-mid-5",
+      "pool": "Lava Dock Mid",
+      "lng": -0.7138083886399897,
+      "lat": 0.543187886217126
+    },
+    {
+      "id": "lava-fields-left-1",
+      "pool": "Lava Fields Left",
+      "lng": -0.6549613014408067,
+      "lat": 0.5538891090810978
+    },
+    {
+      "id": "lava-fields-left-2",
+      "pool": "Lava Fields Left",
+      "lng": -0.6926409736821313,
+      "lat": 0.5540607624348439
+    },
+    {
+      "id": "lava-fields-left-3",
+      "pool": "Lava Fields Left",
+      "lng": -0.6394380420562698,
+      "lat": 0.5443641713384295
+    },
+    {
+      "id": "lava-fields-right-1",
+      "pool": "Lava Fields Right",
+      "lng": -0.5615504320648199,
+      "lat": 0.5414036640783024
+    },
+    {
+      "id": "lava-fields-right-2",
+      "pool": "Lava Fields Right",
+      "lng": -0.5847800701255323,
+      "lat": 0.5412897983866714
+    },
+    {
+      "id": "lava-fields-right-3",
+      "pool": "Lava Fields Right",
+      "lng": -0.5398011140558765,
+      "lat": 0.5416313954448242
+    },
+    {
+      "id": "lava-fields-mid-1",
+      "pool": "Lava Fields_Mid",
+      "lng": -0.6215603304118531,
+      "lat": 0.5442503057016523
+    },
+    {
+      "id": "lava-fields-mid-2",
+      "pool": "Lava Fields_Mid",
+      "lng": -0.6008358493974981,
+      "lat": 0.5409482013104423
+    },
+    {
+      "id": "lava-marrow-left-1",
+      "pool": "Lava Marrow Left",
+      "lng": -0.8349907647225621,
+      "lat": 0.5575859620235946
+    },
+    {
+      "id": "lava-marrow-left-2",
+      "pool": "Lava Marrow Left",
+      "lng": -0.8124445273952006,
+      "lat": 0.5569096068936261
+    },
+    {
+      "id": "lava-marrow-right-1",
+      "pool": "Lava Marrow Right",
+      "lng": -0.77711466,
+      "lat": 0.5583355
+    },
+    {
+      "id": "lava-marrow-right-2",
+      "pool": "Lava Marrow Right",
+      "lng": -0.7639701171417812,
+      "lat": 0.5510478591936874
+    },
+    {
+      "id": "lava-marrow-weave-1",
+      "pool": "Lava Marrow Weave",
+      "lng": -0.8416546647618475,
+      "lat": 0.5373894671401018
+    },
+    {
+      "id": "memorium-shellwood-1",
+      "pool": "Memorium Shellwood",
+      "lng": -0.7073474240012558,
+      "lat": 0.7851979557892577
+    },
+    {
+      "id": "memorium-verdania-1",
+      "pool": "Memorium Verdania",
+      "lng": -0.728149753885873,
+      "lat": 0.7842232097045354
+    },
+    {
+      "id": "moss-1",
+      "pool": "Moss",
+      "lng": -0.94216688,
+      "lat": 0.53585237
+    },
+    {
+      "id": "moss-crawl-1",
+      "pool": "Moss Crawl",
+      "lng": -0.95692976,
+      "lat": 0.57601924
+    },
+    {
+      "id": "moss-weave-1",
+      "pool": "Moss Weave",
+      "lng": -0.90251311,
+      "lat": 0.53636733
+    },
+    {
+      "id": "moss-weave-2",
+      "pool": "Moss Weave",
+      "lng": -0.89255675,
+      "lat": 0.53653899
+    },
+    {
+      "id": "moss-weave-low-1",
+      "pool": "Moss Weave Low",
+      "lng": -0.93581541,
+      "lat": 0.52950118
+    },
+    {
+      "id": "moss-weave-low-2",
+      "pool": "Moss Weave Low",
+      "lng": -0.90646132,
+      "lat": 0.52898621
+    },
+    {
+      "id": "moss-weave-low-3",
+      "pool": "Moss Weave Low",
+      "lng": -0.92276915,
+      "lat": 0.52967283
+    },
+    {
+      "id": "moss-weave-low-4",
+      "pool": "Moss Weave Low",
+      "lng": -0.89152678,
+      "lat": 0.53224764
+    },
+    {
+      "id": "peak-core-1",
+      "pool": "Peak Core",
+      "lng": -0.9331390951107323,
+      "lat": 0.7758116348281163
+    },
+    {
+      "id": "peak-high-1",
+      "pool": "Peak High",
+      "lng": -0.9430096242857928,
+      "lat": 0.7728078350520775
+    },
+    {
+      "id": "peak-low-1",
+      "pool": "Peak Low",
+      "lng": -0.9324108175402728,
+      "lat": 0.7328669820335278
+    },
+    {
+      "id": "peak-mid-1",
+      "pool": "Peak Mid",
+      "lng": -0.9750371501673385,
+      "lat": 0.749361610080669
+    },
+    {
+      "id": "peak-mid-2",
+      "pool": "Peak Mid",
+      "lng": -0.9644693563317901,
+      "lat": 0.759247798328218
+    },
+    {
+      "id": "peak-mid-3",
+      "pool": "Peak Mid",
+      "lng": -0.9483331868981963,
+      "lat": 0.7660278220593142
+    },
+    {
+      "id": "shakra-master-cave-1",
+      "pool": "Shakra Master Cave",
+      "lng": -0.5061047780050387,
+      "lat": 0.7493210786715139
+    },
+    {
+      "id": "shakra-master-cave-outer-1",
+      "pool": "Shakra Master Cave Outer",
+      "lng": -0.5219834553725207,
+      "lat": 0.749235255321949
+    },
+    {
+      "id": "shakra-master-cave-outer-2",
+      "pool": "Shakra Master Cave Outer",
+      "lng": -0.514859508229506,
+      "lat": 0.7503509587320565
+    },
+    {
+      "id": "shellwood-high-1",
+      "pool": "Shellwood High",
+      "lng": -0.8670795750533671,
+      "lat": 0.6385455010270817
+    },
+    {
+      "id": "shellwood-high-2",
+      "pool": "Shellwood High",
+      "lng": -0.8184014110357793,
+      "lat": 0.6355729724738239
+    },
+    {
+      "id": "shellwood-high-3",
+      "pool": "Shellwood High",
+      "lng": -0.8508225546280244,
+      "lat": 0.6268411599825185
+    },
+    {
+      "id": "shellwood-high-5",
+      "pool": "Shellwood High",
+      "lng": -0.8798993968750892,
+      "lat": 0.6300923684732282
+    },
+    {
+      "id": "shellwood-high-6",
+      "pool": "Shellwood High",
+      "lng": -0.8410683423734042,
+      "lat": 0.6335293581004322
+    },
+    {
+      "id": "shellwood-high-8",
+      "pool": "Shellwood High",
+      "lng": -0.8383743218456061,
+      "lat": 0.6444905529706801
+    },
+    {
+      "id": "shellwood-low-1",
+      "pool": "Shellwood Low",
+      "lng": -0.81501834,
+      "lat": 0.61031678
+    },
+    {
+      "id": "shellwood-low-2",
+      "pool": "Shellwood Low",
+      "lng": -0.8399540531634386,
+      "lat": 0.6101199544285265
+    },
+    {
+      "id": "shellwood-low-3",
+      "pool": "Shellwood Low",
+      "lng": -0.8862168884326707,
+      "lat": 0.6116062261073125
+    },
+    {
+      "id": "shellwood-low-4",
+      "pool": "Shellwood Low",
+      "lng": -0.8563039708485576,
+      "lat": 0.6118849020003694
+    },
+    {
+      "id": "slab-1",
+      "pool": "Slab",
+      "lng": -0.8798108559800539,
+      "lat": 0.724795139400328
+    },
+    {
+      "id": "slab-2",
+      "pool": "Slab",
+      "lng": -0.8887372475819575,
+      "lat": 0.7251384346712371
+    },
+    {
+      "id": "swamp-aqueduct-high-1",
+      "pool": "Swamp Aqueduct High",
+      "lng": -0.6207834080531427,
+      "lat": 0.7739016010555986
+    },
+    {
+      "id": "swamp-aqueduct-high-2",
+      "pool": "Swamp Aqueduct High",
+      "lng": -0.5492474691027951,
+      "lat": 0.759397700612837
+    },
+    {
+      "id": "swamp-aqueduct-high-3",
+      "pool": "Swamp Aqueduct High",
+      "lng": -0.5687024499051745,
+      "lat": 0.76723939447551
+    },
+    {
+      "id": "swamp-aqueduct-low-1",
+      "pool": "Swamp Aqueduct Low",
+      "lng": -0.5806955063655153,
+      "lat": 0.7599109552578369
+    },
+    {
+      "id": "swamp-aqueduct-low-2",
+      "pool": "Swamp Aqueduct Low",
+      "lng": -0.62616705,
+      "lat": 0.7573571
+    },
+    {
+      "id": "swamp-aqueduct-low-3",
+      "pool": "Swamp Aqueduct Low",
+      "lng": -0.5953536864840316,
+      "lat": 0.7667952469999335
+    },
+    {
+      "id": "swamp-bilewater-high-1",
+      "pool": "Swamp Bilewater High",
+      "lng": -0.61055825,
+      "lat": 0.72385956
+    },
+    {
+      "id": "swamp-bilewater-high-10",
+      "pool": "Swamp Bilewater High",
+      "lng": -0.5664124595476778,
+      "lat": 0.7478139270740627
+    },
+    {
+      "id": "swamp-bilewater-high-13",
+      "pool": "Swamp Bilewater High",
+      "lng": -0.5975701467026227,
+      "lat": 0.7327089867259815
+    },
+    {
+      "id": "swamp-bilewater-high-14",
+      "pool": "Swamp Bilewater High",
+      "lng": -0.5934502736551224,
+      "lat": 0.7476429765291357
+    },
+    {
+      "id": "swamp-bilewater-high-15",
+      "pool": "Swamp Bilewater High",
+      "lng": -0.5382599937266264,
+      "lat": 0.7370001681958342
+    },
+    {
+      "id": "swamp-bilewater-high-16",
+      "pool": "Swamp Bilewater High",
+      "lng": -0.6366099455459562,
+      "lat": 0.7078947773985504
+    },
+    {
+      "id": "swamp-bilewater-high-3",
+      "pool": "Swamp Bilewater High",
+      "lng": -0.5586888448233935,
+      "lat": 0.7355411669491474
+    },
+    {
+      "id": "swamp-bilewater-high-7",
+      "pool": "Swamp Bilewater High",
+      "lng": -0.5749966756343952,
+      "lat": 0.7372576389382459
+    },
+    {
+      "id": "swamp-bilewater-low-10",
+      "pool": "Swamp Bilewater Low",
+      "lng": -0.6441164495517739,
+      "lat": 0.6791310061742024
+    },
+    {
+      "id": "swamp-bilewater-low-11",
+      "pool": "Swamp Bilewater Low",
+      "lng": -0.6353617193273067,
+      "lat": 0.6890008318502652
+    },
+    {
+      "id": "swamp-bilewater-low-12",
+      "pool": "Swamp Bilewater Low",
+      "lng": -0.6300085155749855,
+      "lat": 0.6874322167818292
+    },
+    {
+      "id": "swamp-bilewater-low-13",
+      "pool": "Swamp Bilewater Low",
+      "lng": -0.6205671398421657,
+      "lat": 0.6873463922699585
+    },
+    {
+      "id": "swamp-bilewater-low-14",
+      "pool": "Swamp Bilewater Low",
+      "lng": -0.6070979508556036,
+      "lat": 0.6668032354529743
+    },
+    {
+      "id": "swamp-bilewater-low-15",
+      "pool": "Swamp Bilewater Low",
+      "lng": -0.58046211,
+      "lat": 0.672235
+    },
+    {
+      "id": "swamp-bilewater-low-16",
+      "pool": "Swamp Bilewater Low",
+      "lng": -0.5921634110599712,
+      "lat": 0.6680047835714902
+    },
+    {
+      "id": "swamp-bilewater-low-18",
+      "pool": "Swamp Bilewater Low",
+      "lng": -0.56029094,
+      "lat": 0.67250587
+    },
+    {
+      "id": "swamp-bilewater-low-19",
+      "pool": "Swamp Bilewater Low",
+      "lng": -0.6257952787977672,
+      "lat": 0.6967376261587788
+    },
+    {
+      "id": "swamp-bilewater-low-2",
+      "pool": "Swamp Bilewater Low",
+      "lng": -0.57734992,
+      "lat": 0.69639604
+    },
+    {
+      "id": "swamp-bilewater-low-22",
+      "pool": "Swamp Bilewater Low",
+      "lng": -0.6540335753062152,
+      "lat": 0.695106963370776
+    },
+    {
+      "id": "swamp-bilewater-low-23",
+      "pool": "Swamp Bilewater Low",
+      "lng": -0.6360949614150115,
+      "lat": 0.6998273014735901
+    },
+    {
+      "id": "swamp-bilewater-low-25",
+      "pool": "Swamp Bilewater Low",
+      "lng": -0.5931013195307457,
+      "lat": 0.6922383869646893
+    },
+    {
+      "id": "swamp-bilewater-low-26",
+      "pool": "Swamp Bilewater Low",
+      "lng": -0.6037443249015553,
+      "lat": 0.6924100358103971
+    },
+    {
+      "id": "swamp-bilewater-low-27",
+      "pool": "Swamp Bilewater Low",
+      "lng": -0.57612341,
+      "lat": 0.6780701
+    },
+    {
+      "id": "swamp-bilewater-low-3",
+      "pool": "Swamp Bilewater Low",
+      "lng": -0.6810702421767303,
+      "lat": 0.6850655012055569
+    },
+    {
+      "id": "swamp-bilewater-low-4",
+      "pool": "Swamp Bilewater Low",
+      "lng": -0.6739462950324082,
+      "lat": 0.6791436033782645
+    },
+    {
+      "id": "swamp-bilewater-low-6",
+      "pool": "Swamp Bilewater Low",
+      "lng": -0.59494975,
+      "lat": 0.68564743
+    },
+    {
+      "id": "swamp-bilewater-low-7",
+      "pool": "Swamp Bilewater Low",
+      "lng": -0.59351866,
+      "lat": 0.68899997
+    },
+    {
+      "id": "swamp-bilewater-low-8",
+      "pool": "Swamp Bilewater Low",
+      "lng": -0.60055684,
+      "lat": 0.68655149
+    },
+    {
+      "id": "swamp-bilewater-low-9",
+      "pool": "Swamp Bilewater Low",
+      "lng": -0.58689968,
+      "lat": 0.68508844
+    },
+    {
+      "id": "swamp-bilewater-pens-1",
+      "pool": "Swamp Bilewater Pens",
+      "lng": -0.5803983380414479,
+      "lat": 0.7121131522426509
+    },
+    {
+      "id": "swamp-bilewater-pens-2",
+      "pool": "Swamp Bilewater Pens",
+      "lng": -0.55146654,
+      "lat": 0.71647196
+    },
+    {
+      "id": "swamp-bilewater-pens-outer-1",
+      "pool": "Swamp Bilewater Pens Outer",
+      "lng": -0.5498426129444454,
+      "lat": 0.7258449811459968
+    },
+    {
+      "id": "swamp-bilewater-pens-outer-2",
+      "pool": "Swamp Bilewater Pens Outer",
+      "lng": -0.5961911847515182,
+      "lat": 0.706889558388724
+    },
+    {
+      "id": "swamp-bilewater-pens-outer-3",
+      "pool": "Swamp Bilewater Pens Outer",
+      "lng": -0.56658183,
+      "lat": 0.72566245
+    },
+    {
+      "id": "swamp-bilewater-weavehome-1",
+      "pool": "Swamp Bilewater Weavehome",
+      "lng": -0.5453252968710558,
+      "lat": 0.6701573685483169
+    },
+    {
+      "id": "swamp-bilewater-weavehome-salt-1",
+      "pool": "Swamp Bilewater Weavehome Salt",
+      "lng": -0.5242109475055656,
+      "lat": 0.6702431933652235
+    },
+    {
+      "id": "swamp-sinners-high-1",
+      "pool": "Swamp Sinners High",
+      "lng": -0.66822114,
+      "lat": 0.66637177
+    },
+    {
+      "id": "swamp-sinners-high-2",
+      "pool": "Swamp Sinners High",
+      "lng": -0.6265881906799677,
+      "lat": 0.6669696982122844
+    },
+    {
+      "id": "swamp-sinners-high-4",
+      "pool": "Swamp Sinners High",
+      "lng": -0.6928773358688147,
+      "lat": 0.6583432114696421
+    },
+    {
+      "id": "swamp-sinners-low-1",
+      "pool": "Swamp Sinners Low",
+      "lng": -0.657367635440977,
+      "lat": 0.6426307614894284
+    },
+    {
+      "id": "swamp-sinners-low-2",
+      "pool": "Swamp Sinners Low",
+      "lng": -0.6113753616606061,
+      "lat": 0.6523946514438563
+    },
+    {
+      "id": "swamp-sinners-mid-1",
+      "pool": "Swamp Sinners Mid",
+      "lng": -0.6457703845891274,
+      "lat": 0.6521823931425956
+    },
+    {
+      "id": "swamp-sinners-mid-3",
+      "pool": "Swamp Sinners Mid",
+      "lng": -0.6625411704994235,
+      "lat": 0.6556062937739568
+    },
+    {
+      "id": "swamp-sinners-mid-4",
+      "pool": "Swamp Sinners Mid",
+      "lng": -0.6698400975059258,
+      "lat": 0.6508166842112644
+    },
+    {
+      "id": "white-lake-1",
+      "pool": "White Lake",
+      "lng": -0.5095936910162777,
+      "lat": 0.7594835237632651
+    },
+    {
+      "id": "white-lake-descent-5",
+      "pool": "White Lake Descent",
+      "lng": -0.4893677937721179,
+      "lat": 0.7570459206691851
+    },
+    {
+      "id": "white-lake-descent-6",
+      "pool": "White Lake Descent",
+      "lng": -0.4913418996071073,
+      "lat": 0.7463180079180205
+    },
+    {
+      "id": "Greymoor Low#3",
+      "pool": "Greymoor Low",
+      "lng": -0.66621245,
+      "lat": 0.62066709
+    },
+    {
+      "id": "Shellwood Under#1",
+      "pool": "Shellwood Under",
+      "lng": -0.84539324,
+      "lat": 0.60435933
+    },
+    {
+      "id": "Shellwood Under#2",
+      "pool": "Shellwood Under",
+      "lng": -0.81785801,
+      "lat": 0.60382209
+    },
+    {
+      "id": "Shellwood Under#3",
+      "pool": "Shellwood Under",
+      "lng": -0.83276733,
+      "lat": 0.60315053
+    },
+    {
+      "id": "Swamp Sinners Low#3",
+      "pool": "Swamp Sinners Low",
+      "lng": -0.6198039350066722,
+      "lat": 0.6521915318040072
+    }
+  ],
+  "labels": {
+    "Bay Blue Island Basement": "Gamorga (Basement)",
+    "Bay Blue Island Left": "Gamorga (Left)",
+    "Bay Blue Island Right": "Gamorga (Right)",
+    "Bay Clam": "Clambite Cove",
+    "Bay Fort": "Scourer's Fort",
+    "Bay Fort Inside": "Scourer's Fort (Inside)",
+    "Bay Kelp Deep": "Drowned Depths (Deep)",
+    "Bay Kelp East": "Drowned Depths (East)",
+    "Bay Kelp Entrance": "Drowned Depths (Entrance)",
+    "Bay Kelp Lower": "Drowned Depths (Lower)",
+    "Bay Kelp Upper": "Drowned Depths (Upper)",
+    "Bay Kelp West": "Drowned Depths (West)",
+    "Bay Left": "Pharloom Bay (Left)",
+    "Bay Mansion": "Saltbreak Manor",
+    "Bay Mansion Basement": "Saltbreak Manor (Basement)",
+    "Bay Pillars": "The Pillars",
+    "Bay Reef Left": "Sharpshoal Reef (Left)",
+    "Bay Reef Mid": "Sharpshoal Reef (Mid)",
+    "Bay Reef Right": "Sharpshoal Reef (Right)",
+    "Bay Tavern": "The Salty Shell",
+    "Bay Town": "Pharloom Bay (Town)",
+    "Bay Twins": "Twin Isles",
+    "Citadel Fountain": "Citadel Fountain",
+    "Citadel Junk Only": "Citadel Junk Pool",
+    "Citadel Spa": "Citadel Spa",
+    "Citadel Towers High": "High Halls (Upper)",
+    "Citadel Towers Low": "High Halls (Lower)",
+    "Greymoor Craw": "Greymoor Craw Lake",
+    "Greymoor High": "Greymoor (High)",
+    "Greymoor Low": "Greymoor (Low)",
+    "Greymoor Wisp": "Wisp Thicket",
+    "Lava Cauldron": "The Cauldron",
+    "Lava Cauldron Core": "The Cauldron (Clawline room)",
+    "Lava Dock High": "Deep Docks (Upper)",
+    "Lava Dock Low": "Deep Docks (Lower)",
+    "Lava Dock Mid": "Deep Docks (Mid)",
+    "Lava Fields Left": "Far Fields (Left)",
+    "Lava Fields Right": "Far Fields (Right)",
+    "Lava Fields_Mid": "Far Fields (Mid)",
+    "Lava Marrow Left": "The Marrow (Left)",
+    "Lava Marrow Right": "The Marrow (Right)",
+    "Lava Marrow Weave": "Weavenest Atla (Lava)",
+    "Memorium Shellwood": "Memorium (Shellwood)",
+    "Memorium Verdania": "Memorium (Verdania)",
+    "Moss": "Moss Grotto",
+    "Moss Crawl": "Wormways Entrance",
+    "Moss Weave": "Weavenest Atla (Upper)",
+    "Moss Weave Low": "Weavenest Atla (Lower)",
+    "Peak Core": "Brightvein (Interior)",
+    "Peak High": "Brightvein (Exterior)",
+    "Peak Low": "Mount Fay (Low)",
+    "Peak Mid": "Mount Fay (Mid)",
+    "Shakra Master Cave": "Shakra's Master Cave (End)",
+    "Shakra Master Cave Outer": "Shakra's Master Cave (Entrance)",
+    "Shellwood High": "Shellwood (High)",
+    "Shellwood Low": "Shellwood (Low)",
+    "Shellwood Under": "Shellwood (Under)",
+    "Slab": "The Slab",
+    "Swamp Aqueduct High": "Putrefied Ducts (Upper)",
+    "Swamp Aqueduct Low": "Putrefied Ducts (Lower)",
+    "Swamp Bilewater High": "Bilewater (Upper)",
+    "Swamp Bilewater Low": "Bilewater (Lower)",
+    "Swamp Bilewater Pens": "Bilewater (Slubberlug area)",
+    "Swamp Bilewater Pens Outer": "Bilewater (Mid)",
+    "Swamp Bilewater Weavehome": "Weavenest Murglin",
+    "Swamp Bilewater Weavehome Salt": "Weavenest Murglin (Saltwater)",
+    "Swamp Sinners High": "Sinner's Road (Upper)",
+    "Swamp Sinners Low": "Sinner's Road (Lower)",
+    "Swamp Sinners Mid": "Sinner's Road (Mid)",
+    "White Lake": "Pale Lake/Fleatopia",
+    "White Lake Descent": "Descent to Pharloom Bay"
+  }
+}
